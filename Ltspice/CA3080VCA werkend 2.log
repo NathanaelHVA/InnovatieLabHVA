@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
 Circuit: C:\InnovatieLabHVA\Ltspice\CA3080VCA werkend 2.net
-Start Time: Mon Nov 30 13:12:04 2026
+Start Time: Mon Nov 30 13:32:38 2026
 solver = Normal
 Maximum thread count: 22
 tnom = 27
@@ -69,7 +69,7 @@ Source Step = 88.8021%
 Source Step = 95.1941%
 Source stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.668 seconds.
+Total elapsed time: 0.681 seconds.
 
 Files loaded:
 C:\InnovatieLabHVA\Ltspice\CA3080VCA werkend 2.net
