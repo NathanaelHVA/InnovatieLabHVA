@@ -5133,25 +5133,25 @@
 			)
 		)
 	)
-	(footprint "Potentiometer_THT:Potentiometer_Piher_PT-10-H05_Horizontal"
+	(footprint "Esp32:Potmeter6pins"
 		(layer "F.Cu")
 		(uuid "419fba7d-3d15-4530-9450-78d7754e3c6b")
 		(at -15.715 -163.315)
-		(descr "Potentiometer, horizontal, Piher PT-10-H05, http://www.piher-nacesa.com/pdf/12-PT10v03.pdf")
-		(tags "Potentiometer horizontal Piher PT-10-H05")
 		(property "Reference" "R_Potentiometer_Trim1"
-			(at 0 -3.9 0)
+			(at 0 -10.16 0)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "2ca5fcc4-d9d2-4311-82ff-6c5c75749e03")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
 		(property "Value" "Potmeter/Spanningsdeler"
-			(at 0 8.9 0)
+			(at 0 -7.62 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "fa517fee-2289-4b3a-b08e-897b310ba734")
 			(effects
@@ -5163,31 +5163,23 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83bd9329-2581-4f7e-a396-7ccf90c5cce9")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" "Trim-potentiometer"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0a3420ba-9f0e-4948-975f-d6a8ae583a08")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "potentiometer/THT"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2d78cd75-0988-49fb-a3ed-8826070db781")
 			(effects
 				(font
 					(size 1 1)
@@ -5200,7 +5192,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "142cc537-d5d4-469b-a538-10f1e04c6151")
+			(uuid "ea220895-f22e-4e94-bd93-bd7f01796837")
 			(effects
 				(font
 					(size 1 1)
@@ -5213,7 +5205,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec9f0858-5d45-4bb3-bb44-e011ced85ef5")
+			(uuid "092adde5-5d4f-4070-bb1b-edb565bfd431")
 			(effects
 				(font
 					(size 1 1)
@@ -5226,7 +5218,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "67f0f1a1-2cfe-46cc-8611-cac6b3c321f1")
+			(uuid "871e9e97-09c2-4b3f-b921-7cd5f4495494")
 			(effects
 				(font
 					(size 1 1)
@@ -5244,163 +5236,22 @@
 				(pins "1" "3" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.11 -2.76)
-			(end 4.91 -2.76)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "55540ef4-5c08-4a92-a3f6-47530cb627c8")
-		)
-		(fp_line
-			(start -0.11 -1.396)
-			(end -0.11 -2.76)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "19fd68c8-e599-42f5-b886-ad6600a8c139")
-		)
-		(fp_line
-			(start -0.11 3.604)
-			(end -0.11 1.396)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "aa0c89d4-1cc0-4b34-bcf3-3a08b1037390")
-		)
-		(fp_line
-			(start -0.11 3.604)
-			(end -0.11 1.396)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ad9b9674-bfdf-4470-ad1a-4499cb2e0370")
-		)
-		(fp_line
-			(start -0.11 7.76)
-			(end -0.11 6.396)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "678363f0-9d23-4c10-9aae-454279cb0488")
-		)
-		(fp_line
-			(start 1.245 0.64)
-			(end 4.91 0.64)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f49653be-6113-424c-a4e7-906e9a5aee2f")
-		)
-		(fp_line
-			(start 4.91 -2.76)
-			(end 4.91 1.103)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "e0a87573-d857-4103-b643-40fc9c7d8e83")
-		)
-		(fp_line
-			(start 4.91 0.64)
-			(end 4.91 1.103)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a2f125cb-385f-49be-8ee9-82b2fa896996")
-		)
-		(fp_line
-			(start 4.91 3.897)
-			(end 4.91 4.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "d1e75b38-2a08-4c00-9995-4317116ad715")
-		)
-		(fp_line
-			(start 4.91 3.897)
-			(end 4.91 7.76)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "226f5584-035f-4f7a-aa0f-620f64b62aa6")
-		)
-		(fp_line
-			(start 4.91 4.36)
-			(end 1.245 4.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "65f415a5-ce42-4493-ab64-dda151967e4b")
-		)
-		(fp_line
-			(start 4.91 7.76)
-			(end -0.11 7.76)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "bc39e728-a911-4c43-a7a3-33dcedbbde6e")
-		)
 		(fp_rect
-			(start -1.42 -2.91)
-			(end 6.42 7.9)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "52bad357-4284-49fe-9bda-c1a26f6e6b5e")
-		)
-		(fp_rect
-			(start 0 -2.65)
-			(end 4.8 7.65)
+			(start -5.08 -20.32)
+			(end 5.08 2.54)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(fill no)
-			(layer "F.Fab")
-			(uuid "feb03806-7dc3-4d95-95f1-9595360eaa1d")
-		)
-		(fp_rect
-			(start 0 0.75)
-			(end 4.8 4.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "ad1e2712-abfe-43ae-befc-2605c009fdda")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.4 2.5 0)
+			(at 0 -5.08 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "4331a92b-fe3f-4f22-90b6-512e0a88cd18")
 			(effects
@@ -5410,51 +5261,70 @@
 				)
 			)
 		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "1" thru_hole roundrect
+			(at -2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "GND")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "e4cdbc6f-bbf2-42bd-885c-27552e75215f")
 		)
-		(pad "2" thru_hole circle
-			(at 5 2.5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "2" thru_hole roundrect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(U4-GPIO5)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "c4543d57-bfe2-4e5d-b372-2791ffa59c14")
 		)
-		(pad "3" thru_hole circle
-			(at 0 5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "3" thru_hole roundrect
+			(at 2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(R35-Pad1)")
 			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "91e8be5c-529d-4c55-a9ac-58d620231e22")
 		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Piher_PT-10-H05_Horizontal.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(pad "4" thru_hole roundrect
+			(at -2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "caf980fd-8981-4f14-96b7-2489ba0b1c4f")
 		)
+		(pad "5" thru_hole roundrect
+			(at 0 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "2a0978b4-4e79-48ff-8e2c-186c6244d669")
+		)
+		(pad "6" thru_hole roundrect
+			(at 2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "e1939f18-5bf1-46fe-a4b7-d993d8e8752e")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
@@ -8740,25 +8610,25 @@
 			)
 		)
 	)
-	(footprint "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+	(footprint "Esp32:Potmeter6pins"
 		(layer "F.Cu")
 		(uuid "72bde320-dd4f-4135-92df-38f2016c6683")
 		(at -59.455 -204.025)
-		(descr "Potentiometer, vertical, Piher PT-10-V10, http://www.piher-nacesa.com/pdf/12-PT10v03.pdf")
-		(tags "Potentiometer vertical Piher PT-10-V10")
 		(property "Reference" "RDecay1"
-			(at 5 -9.05 0)
+			(at 0 -10.16 0)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "1b7ddb8d-18c0-41c8-9f3d-ff26e594d633")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
 		(property "Value" "R_Potentiometer 100k"
-			(at 5 3.75 0)
+			(at 0 -7.62 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "ee9a69f3-ee59-480f-a045-15b350ebf299")
 			(effects
@@ -8770,31 +8640,23 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5b4650c7-d2ba-408d-84e7-6ebddcdde951")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" "Potentiometer"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e5ff6864-0190-4fd0-b8c7-ffbe172fd228")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "potentiometer/THT"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6798df54-775d-4ff1-9c9e-428deb3e40e5")
 			(effects
 				(font
 					(size 1 1)
@@ -8807,7 +8669,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2a51e580-70bb-406e-9fb6-5107c87417e3")
+			(uuid "81f025ce-18ce-4fc7-8d41-386cd6fd8bed")
 			(effects
 				(font
 					(size 1 1)
@@ -8820,7 +8682,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "24dd8948-51d3-41c6-8071-54091c027548")
+			(uuid "6b7e4110-7bba-4523-a240-48fd2ff9d71b")
 			(effects
 				(font
 					(size 1 1)
@@ -8833,7 +8695,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e6a1ff9-b881-4d4b-872d-d67b0d6dd4b1")
+			(uuid "69725d07-cbe8-46af-90a4-0c8e9c74e2f7")
 			(effects
 				(font
 					(size 1 1)
@@ -8851,76 +8713,22 @@
 				(pins "1" "3" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_arc
-			(start -0.108 -1.396)
-			(mid -0.258003 -2.50009)
-			(end -0.172 -3.611)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5f69ca17-c474-4ade-b13d-c83cae76be8c")
-		)
-		(fp_arc
-			(start 0.96 -6.019)
-			(mid 6.188516 -7.774112)
-			(end 10.11 -3.896)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "fe44d9e8-1290-431f-beeb-a1767ee86f16")
-		)
-		(fp_arc
-			(start 10.027 -1.1)
-			(mid 6.134659 2.486075)
-			(end 1.094 0.873)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a4d94b4e-74e6-4395-a35e-04a44ff7260f")
-		)
 		(fp_rect
-			(start -1.42 -8.05)
-			(end 11.42 2.75)
+			(start -5.08 -20.32)
+			(end 5.08 2.54)
 			(stroke
-				(width 0.05)
-				(type solid)
+				(width 0.1)
+				(type default)
 			)
 			(fill no)
-			(layer "F.CrtYd")
+			(layer "F.SilkS")
 			(uuid "7f135129-566a-49e1-9722-eb2373a17b56")
 		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 6.5 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "a7d8cecf-7034-4e3c-bf2d-1f63bade838b")
-		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 10.15 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "811f709a-0d2b-4fcc-bd2c-155c5ee82e89")
-		)
 		(fp_text user "${REFERENCE}"
-			(at 1.05 -2.65 90)
+			(at 0 -5.08 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "f785d705-6fc6-4a2b-8ccb-d244bea8c70b")
 			(effects
@@ -8930,51 +8738,70 @@
 				)
 			)
 		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "1" thru_hole roundrect
+			(at -2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(U1-DISCH)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "88f8adc9-d133-4c5a-b0a4-f1c47a78da4f")
 		)
-		(pad "2" thru_hole circle
-			(at 10 -2.5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "2" thru_hole roundrect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(U2A-+)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "63bda46a-0603-4e60-89a4-b75f33cdd4ff")
 		)
-		(pad "3" thru_hole circle
-			(at 0 -5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "3" thru_hole roundrect
+			(at 2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(R3-Pad2)")
 			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "4131fad5-67f7-4d29-9248-3067c5e70f30")
 		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Piher_PT-10-V10_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(pad "4" thru_hole roundrect
+			(at -2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "248a5551-af1c-48ee-9e09-912bad5afad0")
 		)
+		(pad "5" thru_hole roundrect
+			(at 0 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "3f7fc20a-3ff5-4a32-90ed-b5802390e2c6")
+		)
+		(pad "6" thru_hole roundrect
+			(at 2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "a508d211-c7a3-4df3-bf8b-326c8a9fdff5")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
@@ -9630,25 +9457,25 @@
 			)
 		)
 	)
-	(footprint "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+	(footprint "Esp32:Potmeter6pins"
 		(layer "F.Cu")
 		(uuid "7d062c13-b6df-47dc-8632-1794734b4788")
-		(at -59.455 -180.325)
-		(descr "Potentiometer, vertical, Piher PT-10-V10, http://www.piher-nacesa.com/pdf/12-PT10v03.pdf")
-		(tags "Potentiometer vertical Piher PT-10-V10")
+		(at -69.85 -177.8)
 		(property "Reference" "RSus1"
-			(at 5 -9.05 0)
+			(at 0 -10.16 0)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "fc825ee6-42db-4c25-b932-f74176181846")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
 		(property "Value" "R_Potentiometer 100k"
-			(at 5 3.75 0)
+			(at 0 -7.62 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "7677f1dd-b5cd-4c46-8e46-71557d4d463b")
 			(effects
@@ -9660,31 +9487,23 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fab0061a-5ebc-4fd0-a3ab-46055a52ef83")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" "Potentiometer"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bae0c340-68c8-45c0-98ce-f2086dec046b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "potentiometer/THT"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "1b74ae17-eb80-449d-a0b6-d7b22df2c8d2")
 			(effects
 				(font
 					(size 1 1)
@@ -9697,7 +9516,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b7d2271b-5bfa-4a46-9ad2-e9d73d273001")
+			(uuid "2392e552-3a2e-4c8d-89f1-5bb431cf1d82")
 			(effects
 				(font
 					(size 1 1)
@@ -9710,7 +9529,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cf3b1c8c-3fc6-45af-8b1d-0eee8d5e49d8")
+			(uuid "d23d352f-c30e-4b26-8546-8cb3fb0109df")
 			(effects
 				(font
 					(size 1 1)
@@ -9723,7 +9542,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c6b90a4a-a583-47b7-bf73-d93b2679c371")
+			(uuid "9ca4fbd6-f17f-4135-b794-07054a8c864f")
 			(effects
 				(font
 					(size 1 1)
@@ -9741,76 +9560,22 @@
 				(pins "1" "3" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_arc
-			(start -0.108 -1.396)
-			(mid -0.258003 -2.50009)
-			(end -0.172 -3.611)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8236b54f-bc27-4152-8492-c8e742f368ab")
-		)
-		(fp_arc
-			(start 0.96 -6.019)
-			(mid 6.188516 -7.774112)
-			(end 10.11 -3.896)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5a8b1597-e503-4e6f-8ac7-04cae09ba225")
-		)
-		(fp_arc
-			(start 10.027 -1.1)
-			(mid 6.134659 2.486075)
-			(end 1.094 0.873)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1b2ecdba-db6d-42a0-ab08-0847639c3065")
-		)
 		(fp_rect
-			(start -1.42 -8.05)
-			(end 11.42 2.75)
+			(start -5.08 -20.32)
+			(end 5.08 2.54)
 			(stroke
-				(width 0.05)
-				(type solid)
+				(width 0.1)
+				(type default)
 			)
 			(fill no)
-			(layer "F.CrtYd")
+			(layer "F.SilkS")
 			(uuid "32bc8838-59a3-43eb-8a27-559c00b4de33")
 		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 6.5 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "6c24a4f7-ebaf-4fde-96c3-e0a65f14f4a7")
-		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 10.15 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "84efe2f7-0838-457b-bc91-b4ccb5f50528")
-		)
 		(fp_text user "${REFERENCE}"
-			(at 1.05 -2.65 90)
+			(at 0 -5.08 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "8fb38d71-5b78-4685-a62f-4a1474debfb3")
 			(effects
@@ -9820,51 +9585,70 @@
 				)
 			)
 		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "1" thru_hole roundrect
+			(at -2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(R4-Pad2)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "00378ebb-c381-4cf3-a526-e5addf3b36a3")
 		)
-		(pad "2" thru_hole circle
-			(at 10 -2.5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "2" thru_hole roundrect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(D3-K)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "c9ff31f7-3cd2-4560-99bc-0c0e33bd139a")
 		)
-		(pad "3" thru_hole circle
-			(at 0 -5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "3" thru_hole roundrect
+			(at 2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "unconnected-(RSus1-Pad3)")
 			(pinfunction "3_3")
 			(pintype "passive+no_connect")
 			(uuid "5e51db6e-35f1-469c-8a1e-de32cda4d058")
 		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Piher_PT-10-V10_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(pad "4" thru_hole roundrect
+			(at -2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "88eaeb1e-bb5a-4774-8815-29fb94707cee")
 		)
+		(pad "5" thru_hole roundrect
+			(at 0 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "d7a16ca1-00cf-4358-a2f7-ba36f91dae2b")
+		)
+		(pad "6" thru_hole roundrect
+			(at 2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "75c1600b-5c85-4d80-a457-20bae2ba8bee")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -11143,25 +10927,25 @@
 			)
 		)
 	)
-	(footprint "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+	(footprint "Esp32:Potmeter6pins"
 		(layer "F.Cu")
 		(uuid "812da666-e999-430a-9019-bd7b415f0d11")
 		(at -59.455 -215.875)
-		(descr "Potentiometer, vertical, Piher PT-10-V10, http://www.piher-nacesa.com/pdf/12-PT10v03.pdf")
-		(tags "Potentiometer vertical Piher PT-10-V10")
 		(property "Reference" "RAtt1"
-			(at 5 -9.05 0)
+			(at 0 -10.16 0)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "95cfd4fa-6f89-4fc1-83ba-abc2a8e904cb")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
 		(property "Value" "R_Potentiometer 100k"
-			(at 5 3.75 0)
+			(at 0 -7.62 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "5a3325a1-19ce-42c5-8371-506c54dcec35")
 			(effects
@@ -11173,31 +10957,23 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6633dfd6-ab15-4c80-a3be-497153790189")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" "Potentiometer"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e624fe23-60c8-4ea6-ae13-b4a339cb1249")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "potentiometer/THT"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "572dbe3c-38c9-472b-b168-3b6b6acd98b4")
 			(effects
 				(font
 					(size 1 1)
@@ -11210,7 +10986,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "966c4bf6-d51d-47e5-8e43-aaafc6fa1490")
+			(uuid "af820ab6-c357-418b-b36f-80aa2a5c08e0")
 			(effects
 				(font
 					(size 1 1)
@@ -11223,7 +10999,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e928612f-76ff-4257-999a-f1b3d25b1540")
+			(uuid "d65b0a07-af0c-4b89-8ea5-69a809153eea")
 			(effects
 				(font
 					(size 1 1)
@@ -11236,7 +11012,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "072ed129-82f8-4d6d-814b-91d051273379")
+			(uuid "8ba418c2-4189-45c7-9d5c-77eebc401d74")
 			(effects
 				(font
 					(size 1 1)
@@ -11254,76 +11030,22 @@
 				(pins "1" "3" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_arc
-			(start -0.108 -1.396)
-			(mid -0.258003 -2.50009)
-			(end -0.172 -3.611)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1107b9e5-e5b5-4da0-85ec-bf2a7a4232ba")
-		)
-		(fp_arc
-			(start 0.96 -6.019)
-			(mid 6.188516 -7.774112)
-			(end 10.11 -3.896)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9d8a9555-e500-4a3e-bfbb-6cf8c64d93fc")
-		)
-		(fp_arc
-			(start 10.027 -1.1)
-			(mid 6.134659 2.486075)
-			(end 1.094 0.873)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f733ae73-ccbd-49bd-8e00-d7a150548f31")
-		)
 		(fp_rect
-			(start -1.42 -8.05)
-			(end 11.42 2.75)
+			(start -5.08 -20.32)
+			(end 5.08 2.54)
 			(stroke
-				(width 0.05)
-				(type solid)
+				(width 0.1)
+				(type default)
 			)
 			(fill no)
-			(layer "F.CrtYd")
+			(layer "F.SilkS")
 			(uuid "18218076-ba4e-49c0-950b-be6ffeecac38")
 		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 6.5 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "a5bd82cf-b86d-4721-834b-fae9cbe30d27")
-		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 10.15 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "8fbf886b-bafa-4356-b888-202a7de7bed1")
-		)
 		(fp_text user "${REFERENCE}"
-			(at 1.05 -2.65 90)
+			(at 0 -5.08 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "03e58fce-d414-40fc-b41c-05e750d21521")
 			(effects
@@ -11333,51 +11055,70 @@
 				)
 			)
 		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "1" thru_hole roundrect
+			(at -2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "unconnected-(RAtt1-Pad1)")
 			(pinfunction "1_1")
 			(pintype "passive+no_connect")
 			(uuid "e86508ad-661c-4f99-bbf1-60d5f794de3c")
 		)
-		(pad "2" thru_hole circle
-			(at 10 -2.5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "2" thru_hole roundrect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(D2-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "7a8075e2-c0b0-4b9d-9a5d-854d871db5e2")
 		)
-		(pad "3" thru_hole circle
-			(at 0 -5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "3" thru_hole roundrect
+			(at 2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(R2-Pad2)")
 			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "1052ae3e-c412-452b-ad86-dc0142b4b67c")
 		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Piher_PT-10-V10_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(pad "4" thru_hole roundrect
+			(at -2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "671daf0c-771e-4dcd-af4c-8f2b36b00858")
 		)
+		(pad "5" thru_hole roundrect
+			(at 0 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "de457326-33e8-4f2f-81ba-ea83d3101d57")
+		)
+		(pad "6" thru_hole roundrect
+			(at 2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "93553447-0137-48b5-8d80-ec39f7ab86cf")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
@@ -11600,7 +11341,7 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*")
-		(path "/35cffc21-9248-4604-98e5-688fe6252fca")
+		(path "/db54f49e-727a-4804-9e54-d5f8c1e61cbf")
 		(sheetname "/")
 		(sheetfile "Gehele PCB.kicad_sch")
 		(units
@@ -16085,25 +15826,25 @@
 			)
 		)
 	)
-	(footprint "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+	(footprint "Esp32:Potmeter6pins"
 		(layer "F.Cu")
 		(uuid "9fa6267d-5a67-4819-b83c-fc61e4585dfc")
 		(at -59.455 -239.575)
-		(descr "Potentiometer, vertical, Piher PT-10-V10, http://www.piher-nacesa.com/pdf/12-PT10v03.pdf")
-		(tags "Potentiometer vertical Piher PT-10-V10")
 		(property "Reference" "R45"
-			(at 5 -9.05 0)
+			(at 0 -10.16 0)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "88cd97eb-0452-440d-ad05-94cf82fd1449")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
 		(property "Value" "R_Variable"
-			(at 5 3.75 0)
+			(at 0 -7.62 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "3030a658-6310-4107-859e-c5b09fd02a05")
 			(effects
@@ -16115,31 +15856,23 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ea4abd98-c082-4ebe-aa5b-7590f52717bc")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" "Variable resistor"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5ad9130f-bc91-4bcf-92f3-16eb30655b5e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "potentiometer/THT"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7f086717-9270-4945-8475-0d64b83f1dd3")
 			(effects
 				(font
 					(size 1 1)
@@ -16157,76 +15890,22 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_arc
-			(start -0.108 -1.396)
-			(mid -0.258003 -2.50009)
-			(end -0.172 -3.611)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "edc4b72b-3a8d-4eae-aa33-237bbb2cc399")
-		)
-		(fp_arc
-			(start 0.96 -6.019)
-			(mid 6.188516 -7.774112)
-			(end 10.11 -3.896)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0ed13af5-d981-4194-bc3f-bebdfff3b3e8")
-		)
-		(fp_arc
-			(start 10.027 -1.1)
-			(mid 6.134659 2.486075)
-			(end 1.094 0.873)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a9c12d11-e51d-49a2-bf75-95da9a69e699")
-		)
 		(fp_rect
-			(start -1.42 -8.05)
-			(end 11.42 2.75)
+			(start -5.08 -20.32)
+			(end 5.08 2.54)
 			(stroke
-				(width 0.05)
-				(type solid)
+				(width 0.1)
+				(type default)
 			)
 			(fill no)
-			(layer "F.CrtYd")
+			(layer "F.SilkS")
 			(uuid "4cb74e2b-2eae-462d-ab77-dd71952fcf26")
 		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 6.5 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "10d1dee2-e11d-4fe5-8ae4-358378eaa5e4")
-		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 10.15 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "1ce27530-2f15-42b5-bb3a-dd89bba8e4df")
-		)
 		(fp_text user "${REFERENCE}"
-			(at 1.05 -2.65 90)
+			(at 0 -5.08 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "a55b3cb2-01d6-43ab-8486-c21eb5a22777")
 			(effects
@@ -16236,46 +15915,65 @@
 				)
 			)
 		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "1" thru_hole roundrect
+			(at -2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "/C1_VCF_OUT")
 			(pintype "passive")
 			(uuid "8b951ef0-310d-46a7-829c-6e2759af114b")
 		)
-		(pad "2" thru_hole circle
-			(at 10 -2.5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "2" thru_hole roundrect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(R44-Pad2)")
 			(pintype "passive")
 			(uuid "51f5a0d4-b0fe-47ce-8c0b-c1530e7d444e")
 		)
-		(pad "3" thru_hole circle
-			(at 0 -5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "3" thru_hole roundrect
+			(at 2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(uuid "f0243efe-4534-4a1d-971b-47e05fdcd682")
 		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Piher_PT-10-V10_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(pad "4" thru_hole roundrect
+			(at -2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "41323819-3dd1-4246-864e-a7aa48886b2a")
 		)
+		(pad "5" thru_hole roundrect
+			(at 0 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "e3adb9f3-7d4b-4fc1-a374-0cbab006617b")
+		)
+		(pad "6" thru_hole roundrect
+			(at 2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "8d591fbc-2ceb-4f26-9ce1-93ff45bbc013")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
@@ -23310,25 +23008,25 @@
 			)
 		)
 	)
-	(footprint "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+	(footprint "Esp32:Potmeter6pins"
 		(layer "F.Cu")
 		(uuid "e45edc73-b883-4395-80eb-268cb78347df")
 		(at -59.455 -227.725)
-		(descr "Potentiometer, vertical, Piher PT-10-V10, http://www.piher-nacesa.com/pdf/12-PT10v03.pdf")
-		(tags "Potentiometer vertical Piher PT-10-V10")
 		(property "Reference" "R48"
-			(at 5 -9.05 0)
+			(at 0 -10.16 0)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "ef986493-daa2-4828-9904-9220937451bf")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
 		(property "Value" "R_Variable"
-			(at 5 3.75 0)
+			(at 0 -7.62 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "6c553d98-ca97-4c34-bd9d-34b5e4c1aefa")
 			(effects
@@ -23340,31 +23038,23 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b5d196a2-b352-4d6d-843d-da7d50fa1439")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" "Variable resistor"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1d1d41d4-324b-4533-9b3b-eca6c0efde6b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "potentiometer/THT"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "33e6287d-29a4-4e1b-acc2-73c0f2cb0f1d")
 			(effects
 				(font
 					(size 1 1)
@@ -23382,76 +23072,22 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_arc
-			(start -0.108 -1.396)
-			(mid -0.258003 -2.50009)
-			(end -0.172 -3.611)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "15de8ddd-4320-4cc9-b244-7c2d551a1150")
-		)
-		(fp_arc
-			(start 0.96 -6.019)
-			(mid 6.188516 -7.774112)
-			(end 10.11 -3.896)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ad2dec36-1a5c-44db-bf49-dd64d55ff5a5")
-		)
-		(fp_arc
-			(start 10.027 -1.1)
-			(mid 6.134659 2.486075)
-			(end 1.094 0.873)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c6dd9be8-2112-402c-aa9a-37d588caae57")
-		)
 		(fp_rect
-			(start -1.42 -8.05)
-			(end 11.42 2.75)
+			(start -5.08 -20.32)
+			(end 5.08 2.54)
 			(stroke
-				(width 0.05)
-				(type solid)
+				(width 0.1)
+				(type default)
 			)
 			(fill no)
-			(layer "F.CrtYd")
+			(layer "F.SilkS")
 			(uuid "ee2e5c2f-803a-4495-8a6d-15e310b5aed4")
 		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 6.5 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "1e93812a-3dc7-4fe3-9bdd-fb952eea2e47")
-		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 10.15 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "813e261e-237a-466d-bb74-156e9ff4c1c5")
-		)
 		(fp_text user "${REFERENCE}"
-			(at 1.05 -2.65 90)
+			(at 0 -5.08 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "cd2f1b3e-b237-447c-9b46-27920f0ed5c9")
 			(effects
@@ -23461,46 +23097,65 @@
 				)
 			)
 		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "1" thru_hole roundrect
+			(at -2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "/C1_VCF_IN")
 			(pintype "passive")
 			(uuid "7206a351-f0f7-4593-88ad-208bbb9861f0")
 		)
-		(pad "2" thru_hole circle
-			(at 10 -2.5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "2" thru_hole roundrect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(R46-Pad2)")
 			(pintype "passive")
 			(uuid "19f2f4f2-9ff2-4273-8cf8-3fa499fda36f")
 		)
-		(pad "3" thru_hole circle
-			(at 0 -5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "3" thru_hole roundrect
+			(at 2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(uuid "d3641df4-a0c8-4483-9c45-ba758902aebc")
 		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Piher_PT-10-V10_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(pad "4" thru_hole roundrect
+			(at -2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "a980d024-aaa4-4581-a246-5f5e6ca5214d")
 		)
+		(pad "5" thru_hole roundrect
+			(at 0 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "48b8d9a8-9392-4ec1-ae0f-eb254d36839d")
+		)
+		(pad "6" thru_hole roundrect
+			(at 2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "a700d8d5-5d82-4cce-8a38-175d5f7ec2df")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
@@ -25619,25 +25274,25 @@
 			)
 		)
 	)
-	(footprint "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+	(footprint "Esp32:Potmeter6pins"
 		(layer "F.Cu")
 		(uuid "f78ff439-d444-4634-bab8-1cd4ad1d0a07")
 		(at -59.455 -192.175)
-		(descr "Potentiometer, vertical, Piher PT-10-V10, http://www.piher-nacesa.com/pdf/12-PT10v03.pdf")
-		(tags "Potentiometer vertical Piher PT-10-V10")
 		(property "Reference" "RRel1"
-			(at 5 -9.05 0)
+			(at 0 -10.16 0)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "8bd1b42e-889b-4372-bdcd-6c3376ccb449")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
 		(property "Value" "R_Potentiometer 100k"
-			(at 5 3.75 0)
+			(at 0 -7.62 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "d15704e3-61e4-4430-9e5b-050a1e8954b5")
 			(effects
@@ -25649,31 +25304,23 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "90fa35f7-a83e-45cd-89d8-11704b864180")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" "Potentiometer"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bac0ad06-a257-4641-964f-1ca6a6be4375")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "potentiometer/THT"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f25d8c06-303c-4762-b8e7-f98179eb811a")
 			(effects
 				(font
 					(size 1 1)
@@ -25686,7 +25333,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2727e7f4-a0ea-4f54-95cc-b8b298d3d65b")
+			(uuid "9f64f4af-de8b-44bd-b6f0-c0becf25ed7f")
 			(effects
 				(font
 					(size 1 1)
@@ -25699,7 +25346,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c56e766-8f6a-4f36-a6fe-22d19d25ba01")
+			(uuid "18fb6212-447d-4a7b-85e8-e1378e836500")
 			(effects
 				(font
 					(size 1 1)
@@ -25712,7 +25359,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "93f25653-2381-458e-ae68-12e9d0489b7b")
+			(uuid "0b8748fd-1cc9-4039-b761-2671522e473b")
 			(effects
 				(font
 					(size 1 1)
@@ -25730,76 +25377,22 @@
 				(pins "1" "3" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_arc
-			(start -0.108 -1.396)
-			(mid -0.258003 -2.50009)
-			(end -0.172 -3.611)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "fe669c87-16fa-4cb4-9e84-2ffb8c3b72df")
-		)
-		(fp_arc
-			(start 0.96 -6.019)
-			(mid 6.188516 -7.774112)
-			(end 10.11 -3.896)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "01c72502-e4a2-4beb-8c4c-3f62efebc6b3")
-		)
-		(fp_arc
-			(start 10.027 -1.1)
-			(mid 6.134659 2.486075)
-			(end 1.094 0.873)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7edfdac6-96c9-43e9-ace2-c5ddbe84d28e")
-		)
 		(fp_rect
-			(start -1.42 -8.05)
-			(end 11.42 2.75)
+			(start -5.08 -20.32)
+			(end 5.08 2.54)
 			(stroke
-				(width 0.05)
-				(type solid)
+				(width 0.1)
+				(type default)
 			)
 			(fill no)
-			(layer "F.CrtYd")
+			(layer "F.SilkS")
 			(uuid "ebd8605b-234f-478a-b127-1f594951e53b")
 		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 6.5 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "85096060-f7e2-4842-992b-4b47d02f632f")
-		)
-		(fp_circle
-			(center 5 -2.65)
-			(end 10.15 -2.65)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "6057113d-a6c3-47d4-95f9-3dcc229b1bf3")
-		)
 		(fp_text user "${REFERENCE}"
-			(at 1.05 -2.65 90)
+			(at 0 -5.08 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "79b6ae18-ec18-4779-8784-d9c5eecab732")
 			(effects
@@ -25809,51 +25402,70 @@
 				)
 			)
 		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "1" thru_hole roundrect
+			(at -2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(R5-Pad1)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "dacbaa1e-ff21-4229-ab23-9b3c7baee08f")
 		)
-		(pad "2" thru_hole circle
-			(at 10 -2.5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "2" thru_hole roundrect
+			(at 0 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "Net-(D4-K)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "6b99a924-7ac1-41a3-a573-c129eabe4aa5")
 		)
-		(pad "3" thru_hole circle
-			(at 0 -5)
-			(size 2.34 2.34)
-			(drill 1.3)
+		(pad "3" thru_hole roundrect
+			(at 2.54 0)
+			(size 1.7 1.7)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
 			(net "unconnected-(RRel1-Pad3)")
 			(pinfunction "3_3")
 			(pintype "passive+no_connect")
 			(uuid "95a8aa9b-ee59-45c3-a16f-17581e7d425e")
 		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Piher_PT-10-V10_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(pad "4" thru_hole roundrect
+			(at -2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "63de298a-9493-4ccc-b943-0d1599f57d35")
 		)
+		(pad "5" thru_hole roundrect
+			(at 0 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "de2618d2-3d28-46b1-b997-30859b080d20")
+		)
+		(pad "6" thru_hole roundrect
+			(at 2.54 -17.78)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15)
+			(uuid "83e32935-3919-4cf4-8de2-cc5fe64fbacd")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")

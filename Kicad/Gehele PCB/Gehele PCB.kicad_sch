@@ -15571,7 +15571,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+		(property "Footprint" "Esp32:Potmeter6pins"
 			(at 78.74 297.942 90)
 			(hide yes)
 			(show_name no)
@@ -19223,7 +19223,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-H05_Horizontal"
+		(property "Footprint" "Esp32:Potmeter6pins"
 			(at 796.29 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -20187,7 +20187,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+		(property "Footprint" "Esp32:Potmeter6pins"
 			(at 68.58 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -21841,7 +21841,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "47k"
 			(at 24.13 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25811,7 +25811,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+		(property "Footprint" "Esp32:Potmeter6pins"
 			(at 123.19 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -26285,7 +26285,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+		(property "Footprint" "Esp32:Potmeter6pins"
 			(at 35.56 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -29239,7 +29239,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+		(property "Footprint" "Esp32:Potmeter6pins"
 			(at 60.96 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -32580,7 +32580,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+		(property "Footprint" "Esp32:Potmeter6pins"
 			(at 50.8 315.722 90)
 			(hide yes)
 			(show_name no)
