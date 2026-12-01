@@ -7775,6 +7775,12 @@
 		(uuid "d1021d72-ebb6-44d6-8ad1-2ec41c6d4762")
 	)
 	(junction
+		(at 105.41 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d139493d-1a29-4a6a-a9e7-a12bcee01506")
+	)
+	(junction
 		(at 127 316.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7869,6 +7875,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e4663ff9-2429-4f21-9ebd-d5f14e02c524")
+	)
+	(junction
+		(at 105.41 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7449b4b-5468-4701-8513-2d5d132fdfb5")
 	)
 	(junction
 		(at 102.87 345.44)
@@ -7989,10 +8001,6 @@
 		(uuid "14e15587-c28c-499a-aece-8085bde4fb92")
 	)
 	(no_connect
-		(at 585.47 295.91)
-		(uuid "160eeac2-5604-4bd9-aa2f-d55553f7e0c1")
-	)
-	(no_connect
 		(at 601.98 260.35)
 		(uuid "1f7ae069-3caf-485c-8d03-619214412ad8")
 	)
@@ -8001,12 +8009,8 @@
 		(uuid "292b3d6c-8b3a-4a79-ba7c-8a6d5bc09e2d")
 	)
 	(no_connect
-		(at 586.74 298.45)
-		(uuid "376779c0-6413-4c8c-830d-8010e4ccdc21")
-	)
-	(no_connect
 		(at 585.47 300.99)
-		(uuid "6cf1ec83-56f5-46dc-a8bf-5d53ab7d10e8")
+		(uuid "50727d17-ca7a-4558-bb86-d86a58c560e8")
 	)
 	(no_connect
 		(at 72.39 30.48)
@@ -8051,6 +8055,10 @@
 	(no_connect
 		(at 629.92 123.19)
 		(uuid "d20e98cc-928f-4f68-8b36-49fb97333908")
+	)
+	(no_connect
+		(at 585.47 295.91)
+		(uuid "f99c0284-a669-4964-82ef-794aa95f2ab3")
 	)
 	(wire
 		(pts
@@ -9901,6 +9909,16 @@
 			(type default)
 		)
 		(uuid "532e55ee-af6b-4bab-b076-ab281435bee4")
+	)
+	(wire
+		(pts
+			(xy 105.41 149.86) (xy 105.41 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53b1de35-fc48-4029-992e-ccac452dbf43")
 	)
 	(wire
 		(pts
@@ -11764,6 +11782,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 149.86) (xy 97.79 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2c08437-d510-481d-a7b5-19765d7e8b7e")
+	)
+	(wire
+		(pts
 			(xy 278.13 50.8) (xy 278.13 58.42)
 		)
 		(stroke
@@ -11904,7 +11932,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 147.32) (xy 105.41 154.94)
+			(xy 105.41 147.32) (xy 105.41 149.86)
 		)
 		(stroke
 			(width 0)
@@ -13604,6 +13632,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 171.45) (xy 113.03 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1f452b3-aba7-435b-9aba-03438fff2ee2")
+	)
+	(wire
+		(pts
 			(xy 748.03 93.98) (xy 748.03 87.63)
 		)
 		(stroke
@@ -13764,7 +13802,7 @@
 	)
 	(wire
 		(pts
-			(xy 585.47 290.83) (xy 593.09 290.83)
+			(xy 585.47 290.83) (xy 600.71 290.83)
 		)
 		(stroke
 			(width 0)
@@ -13972,6 +14010,16 @@
 		)
 		(uuid "1113536a-6c6e-4ced-9412-b1487160d56a")
 	)
+	(label "VCA_OUT"
+		(at 586.7374 298.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11c5c63b-5b9d-456b-b834-e784bfceaef4")
+	)
 	(label "THRES"
 		(at 123.19 74.93 0)
 		(effects
@@ -14081,16 +14129,6 @@
 			(justify left bottom)
 		)
 		(uuid "2c077fab-d54e-46f5-af27-c8dd8b35550e")
-	)
-	(label "Vout"
-		(at 586.74 293.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2f7d19aa-88d7-41e7-b956-b260e59e1810")
 	)
 	(label "C2_2"
 		(at 233.68 302.26 0)
@@ -14391,6 +14429,16 @@
 			(justify left bottom)
 		)
 		(uuid "940bc0e6-57fe-40fc-a172-70f7693e923a")
+	)
+	(label "VCA_OUT"
+		(at 586.74 293.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "958dd1da-a829-4055-92c5-238a622e3827")
 	)
 	(label "C1_4"
 		(at 233.68 289.56 0)
@@ -15959,7 +16007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 181.102 182.88 90)
 			(hide yes)
 			(show_name no)
@@ -16960,6 +17008,84 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 113.03 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "184faee5-beff-40a9-b96c-2d773c201d9f")
+		(property "Reference" "#PWR047"
+			(at 113.03 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 113.03 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 113.03 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec5f2897-e631-4bec-9582-ed8d18d74bda")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -20989,6 +21115,87 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 109.22 170.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "552b3c38-38d2-46a2-b87e-befa11a5c277")
+		(property "Reference" "C76"
+			(at 110.998 166.878 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 112.014 173.482 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 113.03 169.2148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 109.22 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83cde4a3-1307-4bf6-b26a-f48ae3783885")
+		)
+		(pin "2"
+			(uuid "e9f4fa5b-b241-45c6-8f77-d7f350be2045")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "C76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 191.77 341.63 0)
 		(unit 1)
 		(body_style 1)
@@ -22815,6 +23022,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 101.6 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "712c3388-27a2-4b2c-b692-a85df50a4699")
+		(property "Reference" "C75"
+			(at 103.378 146.558 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 104.394 153.162 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 105.41 148.8948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 101.6 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8dcd3ea-e8c9-4003-81d0-8a9a90628e7f")
+		)
+		(pin "2"
+			(uuid "5d371cf4-f334-452d-b0ba-d8448016b85e")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "C75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 271.78 39.37 0)
 		(unit 1)
@@ -23401,7 +23689,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 142.24 105.918 90)
 			(hide yes)
 			(show_name no)
@@ -26271,6 +26559,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 96.52 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fb874d8-cbb5-49ed-9543-42c6a9f81760")
+		(property "Reference" "#PWR046"
+			(at 96.52 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 96.52 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9100be88-48c5-4db4-972d-946363c5678c")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_DPST_x2")
 		(at 802.64 160.02 0)
 		(mirror y)
@@ -26466,7 +26832,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 180.34 178.1048 0)
 			(hide yes)
 			(show_name no)
@@ -29375,7 +29741,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 593.09 290.83 0)
+		(at 600.71 290.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29383,10 +29749,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cbd33ded-e8dd-4a96-bb1d-0a561a9c3ad7")
 		(property "Reference" "#PWR021"
-			(at 593.09 297.18 0)
+			(at 600.71 297.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29397,7 +29762,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 593.09 295.91 0)
+			(at 600.71 295.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29407,7 +29772,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 593.09 290.83 0)
+			(at 600.71 290.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29418,7 +29783,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 593.09 290.83 0)
+			(at 600.71 290.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29429,7 +29794,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 593.09 290.83 0)
+			(at 600.71 290.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32130,7 +32495,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 66.04 300.0248 0)
 			(hide yes)
 			(show_name no)

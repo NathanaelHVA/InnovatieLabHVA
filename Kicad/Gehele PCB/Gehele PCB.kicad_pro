@@ -783,7 +783,7 @@
         "uuid": "2f633eb7-57cd-4a2e-a971-ae8796edfe65"
       }
     ],
-    "used_designators": "#PWR12-19,#PWR33,#PWR41,#PWR43-65,C3-5,C7,C9,C11-74,D3,J6-7,Q1-4,R5-18,R52,R54-64,RV1,Release1,SW1-3,U5,U9-10",
+    "used_designators": "#PWR12-19,#PWR33,#PWR41,#PWR43-65,C3-5,C7,C9,C11-76,D3,J6-7,Q1-4,R5-18,R52,R54-64,RV1,Release1,SW1-3,U5,U9-10",
     "variants": []
   },
   "sheets": [
