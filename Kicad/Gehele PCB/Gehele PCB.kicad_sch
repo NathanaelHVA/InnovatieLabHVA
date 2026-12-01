@@ -6844,6 +6844,16 @@
 		)
 		(uuid "9236c069-3309-4a2b-80bc-1b1c1cfe2d1a")
 	)
+	(text "deze moet nog aangesloten worden"
+		(exclude_from_sim no)
+		(at 829.31 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "99cbf48d-1eab-4be6-9069-6ddaed2ea4b5")
+	)
 	(text "ENVELOPE GENERATOR\n"
 		(exclude_from_sim no)
 		(at 101.346 17.526 0)
