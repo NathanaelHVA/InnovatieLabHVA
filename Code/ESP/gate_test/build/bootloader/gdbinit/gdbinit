@@ -1,0 +1,2 @@
+source C:/InnovatieLabHVA/Code/ESP/gate_test/build/bootloader/gdbinit/symbols
+source C:/InnovatieLabHVA/Code/ESP/gate_test/build/bootloader/gdbinit/connect

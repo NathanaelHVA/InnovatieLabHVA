@@ -1,0 +1,3 @@
+# Wordt alleen gebruikt als er nog geen sdkconfig is
+# ESP32-S3 N16R8: 16 MB flash
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y

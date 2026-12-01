@@ -666,7 +666,11 @@
         "uuid": "2f633eb7-57cd-4a2e-a971-ae8796edfe65"
       }
     ],
+<<<<<<< Updated upstream
     "used_designators": "#PWR33,#PWR43-55,C12-15,J6-7,R52,R54-56,SW2",
+=======
+    "used_designators": "#PWR12-19,#PWR33,#PWR43-62,C3-4,C12-70,D4,J6-7,Q1,Q3-4,R5-18,R52,R54-64,RRel1,SW2,U5,U9-10",
+>>>>>>> Stashed changes
     "variants": []
   },
   "sheets": [

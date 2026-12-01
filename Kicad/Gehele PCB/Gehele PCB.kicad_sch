@@ -5632,9 +5632,14 @@
 			)
 			(embedded_fonts no)
 		)
+<<<<<<< Updated upstream
 		(symbol "Transistor_BJT:BC847"
 			(pin_names
 				(offset 0)
+=======
+		(symbol "Transistor_FET:BS170"
+			(pin_names
+>>>>>>> Stashed changes
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -5653,7 +5658,11 @@
 					(justify left)
 				)
 			)
+<<<<<<< Updated upstream
 			(property "Value" "BC847"
+=======
+			(property "Value" "BS170"
+>>>>>>> Stashed changes
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5664,7 +5673,11 @@
 					(justify left)
 				)
 			)
+<<<<<<< Updated upstream
 			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+=======
+			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+>>>>>>> Stashed changes
 				(at 5.08 -1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5677,8 +5690,13 @@
 					(justify left)
 				)
 			)
+<<<<<<< Updated upstream
 			(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657"
 				(at 0 0 0)
+=======
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BS170-D.PDF"
+				(at 5.08 -3.81 0)
+>>>>>>> Stashed changes
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -5689,7 +5707,11 @@
 					(justify left)
 				)
 			)
+<<<<<<< Updated upstream
 			(property "Description" "0.1A Ic, 45V Vce, NPN Transistor, SOT-23"
+=======
+			(property "Description" "0.5A Id, 60V Vds, N-Channel MOSFET, TO-92"
+>>>>>>> Stashed changes
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5700,7 +5722,11 @@
 					)
 				)
 			)
+<<<<<<< Updated upstream
 			(property "Sim.Device" "NPN"
+=======
+			(property "ki_keywords" "N-Channel MOSFET"
+>>>>>>> Stashed changes
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5711,7 +5737,11 @@
 					)
 				)
 			)
+<<<<<<< Updated upstream
 			(property "Sim.Pins" "1=B 2=E 3=C"
+=======
+			(property "ki_fp_filters" "TO?92*"
+>>>>>>> Stashed changes
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5722,6 +5752,7 @@
 					)
 				)
 			)
+<<<<<<< Updated upstream
 			(property "ki_keywords" "NPN Small Signal Transistor"
 				(at 0 0 0)
 				(show_name no)
@@ -5773,6 +5804,14 @@
 					(center 1.27 0)
 					(radius 2.8194)
 					(stroke
+=======
+			(symbol "BS170_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+>>>>>>> Stashed changes
 						(width 0.254)
 						(type default)
 					)
@@ -5780,11 +5819,17 @@
 						(type none)
 					)
 				)
+<<<<<<< Updated upstream
 			)
 			(symbol "BC847_1_1"
 				(polyline
 					(pts
 						(xy 0.635 0.635) (xy 2.54 2.54)
+=======
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+>>>>>>> Stashed changes
 					)
 					(stroke
 						(width 0)
@@ -5796,7 +5841,47 @@
 				)
 				(polyline
 					(pts
+<<<<<<< Updated upstream
 						(xy 0.635 -0.635) (xy 2.54 -2.54)
+=======
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+>>>>>>> Stashed changes
 					)
 					(stroke
 						(width 0)
@@ -5808,7 +5893,11 @@
 				)
 				(polyline
 					(pts
+<<<<<<< Updated upstream
 						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+=======
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+>>>>>>> Stashed changes
 					)
 					(stroke
 						(width 0)
@@ -5818,10 +5907,100 @@
 						(type outline)
 					)
 				)
+<<<<<<< Updated upstream
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "B"
+=======
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BS170_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+>>>>>>> Stashed changes
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5836,10 +6015,17 @@
 						)
 					)
 				)
+<<<<<<< Updated upstream
 				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
 					(name "E"
+=======
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+>>>>>>> Stashed changes
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5855,9 +6041,15 @@
 					)
 				)
 				(pin passive line
+<<<<<<< Updated upstream
 					(at 2.54 5.08 270)
 					(length 2.54)
 					(name "C"
+=======
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+>>>>>>> Stashed changes
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7223,6 +7415,63 @@
 		(uuid "572d8c79-933c-4fd9-b890-2d42ab4a47ab")
 	)
 	(junction
+<<<<<<< Updated upstream
+=======
+		(at 72.39 337.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57ae2254-00e9-4464-9278-3f5e8bd6d9bf")
+	)
+	(junction
+		(at 207.01 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a0ba393-c094-4dae-a9f4-c7b5eba9cc8f")
+	)
+	(junction
+		(at 44.45 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5af6614e-5e60-4fa9-8fd3-17dcb981ac8b")
+	)
+	(junction
+		(at 161.29 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5dc1cbaa-9ab0-4e47-86ed-e45c427d29b8")
+	)
+	(junction
+		(at 67.31 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62e16bb4-6e38-4024-b76d-176ba0c52114")
+	)
+	(junction
+		(at 176.53 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "652a66b1-472c-4c2d-85de-439681d027b9")
+	)
+	(junction
+		(at 72.39 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6794775a-2af9-44a9-85fa-ef2c8a13dac8")
+	)
+	(junction
+		(at 120.65 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "687d90e7-32aa-4b66-8c85-39ef487fe1dc")
+	)
+	(junction
+		(at 80.01 337.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "689b7fde-9484-4d63-925b-f4c540f14b5c")
+	)
+	(junction
+>>>>>>> Stashed changes
 		(at 795.02 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7349,10 +7598,41 @@
 		(uuid "96ef2895-3971-46d6-b62d-73a51bfa5e07")
 	)
 	(junction
+<<<<<<< Updated upstream
 		(at 67.31 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "98e741b5-04f2-49b7-8fc7-9d557bc6e846")
+=======
+		(at 191.77 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a5877da-3918-4653-9e38-d4a06cb191ed")
+	)
+	(junction
+		(at 44.45 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c4d7c1b-089d-482d-9159-c3ee0de71af9")
+	)
+	(junction
+		(at 176.53 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e7ec070-42a6-4823-a910-9bee12d01071")
+	)
+	(junction
+		(at 153.67 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f2df56f-93e7-4f4c-b02b-8af7b030a218")
+	)
+	(junction
+		(at 36.83 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a01b4f18-ba95-4e11-ac67-8cb063b32bda")
+>>>>>>> Stashed changes
 	)
 	(junction
 		(at 795.02 160.02)
@@ -7631,10 +7911,51 @@
 		(uuid "f85ede98-1e76-4c40-bf51-1f36e8265130")
 	)
 	(junction
+<<<<<<< Updated upstream
 		(at 74.93 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fba56f2d-5ed5-4b6b-b019-18330ab4309d")
+=======
+		(at 146.05 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa283c25-8588-44a2-b1d5-21fa805dcac7")
+	)
+	(junction
+		(at 149.86 337.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fccb29f2-8243-4289-a88d-2d15e5d29e98")
+	)
+	(junction
+		(at 320.04 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdbb1202-20f9-4cb1-9183-f60b44ced8da")
+	)
+	(junction
+		(at 215.9 337.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe5d1c81-eeca-40b7-859f-8309b6d49d72")
+	)
+	(no_connect
+		(at 675.64 72.39)
+		(uuid "02498720-f5aa-4127-ad64-42f1be1adfea")
+	)
+	(no_connect
+		(at 676.91 77.47)
+		(uuid "0546c821-ab20-452c-9748-7058e49df2c3")
+	)
+	(no_connect
+		(at 629.92 77.47)
+		(uuid "08319483-76a2-4905-ad5b-9221b6763d7a")
+	)
+	(no_connect
+		(at 629.92 113.03)
+		(uuid "14e15587-c28c-499a-aece-8085bde4fb92")
+>>>>>>> Stashed changes
 	)
 	(no_connect
 		(at 585.47 295.91)
@@ -8026,12 +8347,17 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 60.96 39.37) (xy 80.01 39.37)
+=======
+			(xy 21.59 337.82) (xy 29.21 337.82)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+<<<<<<< Updated upstream
 		(uuid "0916d78b-1df4-4820-b953-ba0b569343be")
 	)
 	(wire
@@ -8067,6 +8393,13 @@
 	(wire
 		(pts
 			(xy 397.51 20.32) (xy 400.05 20.32)
+=======
+		(uuid "0902e9e7-4ad4-488d-ac1a-172127a2f60c")
+	)
+	(wire
+		(pts
+			(xy 285.75 67.31) (xy 288.29 67.31)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -8126,7 +8459,21 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 74.93 54.61) (xy 74.93 52.07)
+=======
+			(xy 176.53 354.33) (xy 184.15 354.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e3e5c01-7266-4250-b0ec-de84a7dcda15")
+	)
+	(wire
+		(pts
+			(xy 74.93 49.53) (xy 74.93 54.61)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -8616,13 +8963,31 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 74.93 49.53) (xy 74.93 52.07)
+=======
+			(xy 168.91 337.82) (xy 176.53 337.82)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+<<<<<<< Updated upstream
 		(uuid "26bd93c3-1c03-4dec-ba61-b6785a31608d")
+=======
+		(uuid "267ef3fa-5a8b-4403-8f95-d686c013987e")
+	)
+	(wire
+		(pts
+			(xy 199.39 345.44) (xy 207.01 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26bc3ae1-64d0-494e-9f79-187113c5bef7")
+>>>>>>> Stashed changes
 	)
 	(wire
 		(pts
@@ -8666,7 +9031,21 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 194.31 152.4) (xy 203.2 152.4)
+=======
+			(xy 107.95 97.79) (xy 106.68 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "284119cd-98d1-4dc1-8f80-e99ce575b460")
+	)
+	(wire
+		(pts
+			(xy 207.01 337.82) (xy 215.9 337.82)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -9316,16 +9695,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 52.07) (xy 74.93 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5109274b-3739-4de8-9713-a63a99e636c3")
-	)
-	(wire
-		(pts
 			(xy 811.53 76.2) (xy 807.72 76.2)
 		)
 		(stroke
@@ -9736,13 +10105,81 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 49.53 34.29) (xy 49.53 41.91)
+=======
+			(xy 80.01 354.33) (xy 87.63 354.33)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+<<<<<<< Updated upstream
 		(uuid "62b60755-ab58-48a7-9e1e-bf6f756de242")
+=======
+		(uuid "611bdaa7-b2fb-4eea-8681-8c33a4f72f2f")
+	)
+	(wire
+		(pts
+			(xy 135.89 152.4) (xy 135.89 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61b7d49d-af4a-434d-bf15-15077985bd07")
+	)
+	(wire
+		(pts
+			(xy 215.9 337.82) (xy 223.52 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "620db1d5-60c8-4c76-98f2-0bec5ab1d5bd")
+	)
+	(wire
+		(pts
+			(xy 57.15 354.33) (xy 64.77 354.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62a6d172-4174-4ae0-92c6-87f82b3fd0cb")
+	)
+	(wire
+		(pts
+			(xy 120.65 354.33) (xy 129.54 354.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62b86b9c-723e-42a6-86aa-2c343ef1e6f2")
+	)
+	(wire
+		(pts
+			(xy 107.95 82.55) (xy 102.87 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ce45c5-7d66-49b0-8d4c-ad71690df549")
+	)
+	(wire
+		(pts
+			(xy 80.01 361.95) (xy 87.63 361.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6401ecaf-a122-4be3-b46a-c79b4285901c")
+>>>>>>> Stashed changes
 	)
 	(wire
 		(pts
@@ -9862,7 +10299,21 @@
 			(width 0)
 			(type default)
 		)
+<<<<<<< Updated upstream
 		(uuid "6bcbc80c-da88-4fea-9446-924a90ef84f7")
+=======
+		(uuid "6b5576be-701d-4d3c-a686-6009416ec9be")
+	)
+	(wire
+		(pts
+			(xy 160.02 179.07) (xy 175.26 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6be42bb7-b98b-4d32-8e02-b67696220fb3")
+>>>>>>> Stashed changes
 	)
 	(wire
 		(pts
@@ -10246,13 +10697,21 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 73.66 90.17) (xy 67.31 90.17)
+=======
+			(xy 21.59 345.44) (xy 29.21 345.44)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+<<<<<<< Updated upstream
 		(uuid "7f51dec3-65fc-4a0a-8b62-334bde829a0c")
+=======
+		(uuid "7f673de6-12f3-4e4e-bb32-9a8e93b8ce87")
+>>>>>>> Stashed changes
 	)
 	(wire
 		(pts
@@ -10436,17 +10895,39 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 64.77 52.07) (xy 66.04 52.07)
+=======
+			(xy 115.57 162.56) (xy 119.38 162.56)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+<<<<<<< Updated upstream
 		(uuid "89adcd17-a5a6-4f5b-89dc-6d5d6297d3f9")
 	)
 	(wire
 		(pts
 			(xy 82.55 299.72) (xy 86.36 299.72)
+=======
+		(uuid "8933c58e-2936-469e-bff8-0cbaad71baaf")
+	)
+	(wire
+		(pts
+			(xy 118.11 201.93) (xy 113.03 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89866e71-e834-4a06-98e4-3ef1e7fb99b5")
+	)
+	(wire
+		(pts
+			(xy 102.87 300.99) (xy 106.68 300.99)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -10476,6 +10957,29 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
+=======
+			(xy 223.52 345.44) (xy 232.41 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af29dc9-e53a-454d-950c-0f91eafc19ad")
+	)
+	(wire
+		(pts
+			(xy 110.49 88.9) (xy 113.03 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b52e28d-b31f-40b7-b281-82b351fd4945")
+	)
+	(wire
+		(pts
+>>>>>>> Stashed changes
 			(xy 783.59 99.06) (xy 786.13 99.06)
 		)
 		(stroke
@@ -11316,7 +11820,21 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 96.52 199.39) (xy 96.52 200.66)
+=======
+			(xy 49.53 34.29) (xy 49.53 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8754042-c534-4803-b9ae-424c331fd713")
+	)
+	(wire
+		(pts
+			(xy 21.59 361.95) (xy 29.21 361.95)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -12116,13 +12634,31 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 60.96 46.99) (xy 60.96 48.26)
+=======
+			(xy 158.75 179.07) (xy 160.02 179.07)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+<<<<<<< Updated upstream
 		(uuid "dfb9c698-6bbb-424c-819b-a3dc889c69fe")
+=======
+		(uuid "df5a75fd-f4fd-497a-9320-90cfc5ad533b")
+	)
+	(wire
+		(pts
+			(xy 92.71 204.47) (xy 97.79 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe5d015-6837-4aad-b044-efb0424a3668")
+>>>>>>> Stashed changes
 	)
 	(wire
 		(pts
@@ -12516,6 +13052,39 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
+=======
+			(xy 67.31 90.17) (xy 73.66 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee7f7850-f308-4f3e-b12f-ab7443c34bae")
+	)
+	(wire
+		(pts
+			(xy 320.04 153.67) (xy 320.04 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eef3c28f-1f0e-4e4c-b505-5701af651341")
+	)
+	(wire
+		(pts
+			(xy 138.43 361.95) (xy 146.05 361.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef7dd4e9-3d26-477b-bbe7-9781787dc8a1")
+	)
+	(wire
+		(pts
+>>>>>>> Stashed changes
 			(xy 707.39 113.03) (xy 736.6 113.03)
 		)
 		(stroke
@@ -12726,6 +13295,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 97.79) (xy 116.84 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8303e6c-5acc-4630-9dfb-8681568031c8")
+	)
+	(wire
+		(pts
 			(xy 585.47 290.83) (xy 593.09 290.83)
 		)
 		(stroke
@@ -12844,6 +13423,39 @@
 		)
 		(uuid "fe893a6b-9811-423b-add5-96dafab18f4e")
 	)
+<<<<<<< Updated upstream
+=======
+	(wire
+		(pts
+			(xy 102.87 82.55) (xy 102.87 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff157aea-5a7f-452f-99f0-3a76bd11e4d1")
+	)
+	(wire
+		(pts
+			(xy 71.12 214.63) (xy 80.01 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff620ea9-b142-4e40-ac5c-cacbfe455d7e")
+	)
+	(label "C1_3"
+		(at 233.68 287.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04c35e7d-babd-454b-960c-200e8057d25a")
+	)
+>>>>>>> Stashed changes
 	(label "A0"
 		(at 652.78 255.27 0)
 		(effects
@@ -13019,8 +13631,53 @@
 		)
 		(uuid "3bed1488-5d76-46d2-ba9b-705c4797b71b")
 	)
+<<<<<<< Updated upstream
 	(label "THRES"
 		(at 146.05 36.83 180)
+=======
+	(label "C2_4"
+		(at 149.86 351.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "414b2df2-10a6-445e-ba18-3321ddad72ae")
+	)
+	(label "VCA_OUT"
+		(at 175.26 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4221ab71-aecd-46e1-807b-6e5b454ede10")
+	)
+	(label "THRES"
+		(at 116.84 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "48f073db-5495-4d2b-b086-e2b194ff92d8")
+	)
+	(label "Ninput"
+		(at 113.03 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "498acdb0-bc83-4428-bfa6-4ff5e3af3b71")
+	)
+	(label "THRES"
+		(at 111.76 33.02 180)
+>>>>>>> Stashed changes
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15552,8 +16209,13 @@
 		)
 	)
 	(symbol
+<<<<<<< Updated upstream
 		(lib_id "Device:R")
 		(at 69.85 52.07 90)
+=======
+		(lib_id "Amplifier_Operational:CA3080")
+		(at 107.95 162.56 0)
+>>>>>>> Stashed changes
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15562,9 +16224,15 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
+<<<<<<< Updated upstream
 		(uuid "1f890319-24b6-41fe-9d84-3000ed8df0f7")
 		(property "Reference" "R5"
 			(at 69.85 45.72 90)
+=======
+		(uuid "1f17294b-f5ce-4bf0-86b6-978f00788f85")
+		(property "Reference" "U9"
+			(at 118.11 156.1398 0)
+>>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15573,8 +16241,13 @@
 				)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Value" "100"
 			(at 69.85 48.26 90)
+=======
+		(property "Value" "CA3080"
+			(at 118.11 158.6798 0)
+>>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15583,8 +16256,112 @@
 				)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 69.85 53.848 90)
+=======
+		(property "Footprint" ""
+			(at 107.95 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.intersil.com/content/dam/Intersil/documents/ca30/ca3080-a.pdf"
+			(at 107.95 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2MHz, Operational Transconductance Amplifier (OTA), gM spread 2:1, DIP-8/SOIC-8"
+			(at 107.95 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "df20e359-b269-48c2-9e23-9ac07c1773dd")
+		)
+		(pin "5"
+			(uuid "7082de17-731e-47fb-ab2b-b51eb3e42e1c")
+		)
+		(pin "6"
+			(uuid "6494a6aa-2cae-4fbd-a484-8d3c3b021a3b")
+		)
+		(pin "4"
+			(uuid "9df2f44e-f392-4a83-b429-26a15b99277b")
+		)
+		(pin "1"
+			(uuid "3edf3341-92ec-429c-af55-f253248b92de")
+		)
+		(pin "2"
+			(uuid "7c6201d4-9d09-4933-be7d-7e1af1df1da3")
+		)
+		(pin "3"
+			(uuid "9f1d3951-82ba-463f-b598-67cda0e5696a")
+		)
+		(pin "7"
+			(uuid "d1a50c10-9f14-4efe-8da5-a03cba786527")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 153.67 358.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21277ff8-1be0-4313-9995-8220a94d9538")
+		(property "Reference" "C60"
+			(at 154.178 356.108 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1500pF"
+			(at 153.924 360.172 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
+			(at 154.6352 361.95 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15595,7 +16372,11 @@
 			)
 		)
 		(property "Datasheet" ""
+<<<<<<< Updated upstream
 			(at 69.85 52.07 0)
+=======
+			(at 153.67 358.14 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15605,8 +16386,13 @@
 				)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Description" "Resistor"
 			(at 69.85 52.07 0)
+=======
+		(property "Description" "Unpolarized capacitor"
+			(at 153.67 358.14 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15617,15 +16403,26 @@
 			)
 		)
 		(pin "1"
+<<<<<<< Updated upstream
 			(uuid "6d7db3c2-2d7d-4455-a1ac-bc405d5cc7a7")
 		)
 		(pin "2"
 			(uuid "b8918cfb-7101-480d-b299-d48bb1a0f7f6")
+=======
+			(uuid "68e6ffc5-9bbd-405a-89fa-1a2cf11718c1")
+		)
+		(pin "2"
+			(uuid "277c9255-7844-4bb5-b2cc-e83d4a2d5955")
+>>>>>>> Stashed changes
 		)
 		(instances
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+<<<<<<< Updated upstream
 					(reference "R5")
+=======
+					(reference "C60")
+>>>>>>> Stashed changes
 					(unit 1)
 				)
 			)
@@ -17356,7 +18153,7 @@
 				)
 			)
 		)
-		(property "Value" "R_Potentiometer 100k"
+		(property "Value" "R_Potentiometer 10k"
 			(at 68.58 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18250,6 +19047,172 @@
 		)
 	)
 	(symbol
+<<<<<<< Updated upstream
+=======
+		(lib_id "Device:C")
+		(at 138.43 341.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c9f33fb-38c6-41a1-b6f2-d2c5e9c1277a")
+		(property "Reference" "C31"
+			(at 138.684 339.598 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2200pF"
+			(at 138.938 343.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
+			(at 139.3952 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 138.43 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff6ae38d-4ebc-47eb-9717-dcd413da1a64")
+		)
+		(pin "2"
+			(uuid "2449c018-4d81-4b4b-b192-4dd3889b841c")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "C31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 135.89 208.28 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d72a0db-6f15-4f12-8362-dc0efa1b71f1")
+		(property "Reference" "R64"
+			(at 138.43 207.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10K"
+			(at 138.43 209.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 137.668 208.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 135.89 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e642f76c-3bdf-4497-866c-c99701cb0d68")
+		)
+		(pin "1"
+			(uuid "a215b0d2-3ec0-4ce0-8d31-6a703945590b")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "R64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+>>>>>>> Stashed changes
 		(lib_id "Device:R")
 		(at 806.45 190.5 90)
 		(unit 1)
@@ -20515,6 +21478,85 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 111.76 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81d5536f-97fd-4869-b105-86f9e7b924b4")
+		(property "Reference" "R5"
+			(at 111.506 92.202 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 111.76 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 111.76 99.568 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 111.76 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d337966-eeb8-445a-92c4-e378e4ebddb1")
+		)
+		(pin "2"
+			(uuid "219cce05-2bcf-42ab-9c6a-3fd4292c02c3")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 256.54 142.24 90)
 		(unit 1)
 		(body_style 1)
@@ -20666,6 +21708,122 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer")
+		(at 102.87 97.79 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84f42581-bfaf-45be-b5c7-aec5c8493aa6")
+		(property "Reference" "RRel1"
+			(at 102.87 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Potentiometer 10k"
+			(at 102.87 99.822 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-V10_Vertical"
+			(at 102.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 102.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 102.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "POT"
+			(at 102.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+			(at 102.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "00def011-9c0b-4d29-be78-72e2c5db5d83")
+		)
+		(pin "1"
+			(uuid "b460697d-088e-4879-867a-b1d1ed4f9aa8")
+		)
+		(pin "3"
+			(uuid "99ee199e-172d-4ae7-adaa-c02f8f5ad7fd")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "RRel1")
 					(unit 1)
 				)
 			)
@@ -21727,6 +22885,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 107.95 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93e7e297-7981-4a6e-afb8-2cde0959f76c")
+		(property "Reference" "#PWR013"
+			(at 107.95 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.95 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 107.95 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1951376-d8d7-4459-ac10-47c4f4dc5371")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 123.19 59.69 270)
 		(unit 1)
@@ -21748,7 +22984,7 @@
 				)
 			)
 		)
-		(property "Value" "R_Potentiometer 100k"
+		(property "Value" "R_Potentiometer 10k"
 			(at 123.19 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22141,7 +23377,7 @@
 				)
 			)
 		)
-		(property "Value" "R_Potentiometer 100k"
+		(property "Value" "R_Potentiometer 10k"
 			(at 35.56 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22397,8 +23633,13 @@
 		)
 	)
 	(symbol
+<<<<<<< Updated upstream
 		(lib_id "Transistor_BJT:BC847")
 		(at 87.63 181.61 0)
+=======
+		(lib_id "Transistor_FET:BS170")
+		(at 105.41 88.9 180)
+>>>>>>> Stashed changes
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22407,9 +23648,15 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
+<<<<<<< Updated upstream
 		(uuid "9bca42e9-7e10-4d41-888b-e893ce734a68")
 		(property "Reference" "Q3"
 			(at 92.71 180.3399 0)
+=======
+		(uuid "9b1ac8f4-c47c-4913-b568-23a52ade4859")
+		(property "Reference" "Q1"
+			(at 99.06 87.6299 0)
+>>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22419,8 +23666,13 @@
 				(justify left)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Value" "BC847"
 			(at 92.71 182.8799 0)
+=======
+		(property "Value" "BS170"
+			(at 99.06 90.1699 0)
+>>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22430,8 +23682,13 @@
 				(justify left)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Footprint" ""
 			(at 92.71 183.515 0)
+=======
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 100.33 86.995 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22443,8 +23700,13 @@
 				(justify left)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657"
 			(at 87.63 181.61 0)
+=======
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BS170-D.PDF"
+			(at 100.33 85.09 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22455,8 +23717,13 @@
 				(justify left)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Description" "0.1A Ic, 45V Vce, NPN Transistor, SOT-23"
 			(at 87.63 181.61 0)
+=======
+		(property "Description" "0.5A Id, 60V Vds, N-Channel MOSFET, TO-92"
+			(at 105.41 88.9 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22466,6 +23733,7 @@
 				)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Sim.Device" "NPN"
 			(at 87.63 181.61 0)
 			(hide yes)
@@ -22496,11 +23764,25 @@
 		)
 		(pin "3"
 			(uuid "ed86b23d-9654-43dc-9493-86a79dab5898")
+=======
+		(pin "2"
+			(uuid "b8b368d0-bee3-4cff-8e03-c516fe8e0a6f")
+		)
+		(pin "3"
+			(uuid "8817b34a-5ae0-43f4-81a6-8a24b7358e9a")
+		)
+		(pin "1"
+			(uuid "c6b81f51-bf58-43b9-b4d0-4b74c86a8eb5")
+>>>>>>> Stashed changes
 		)
 		(instances
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+<<<<<<< Updated upstream
 					(reference "Q3")
+=======
+					(reference "Q1")
+>>>>>>> Stashed changes
 					(unit 1)
 				)
 			)
@@ -24399,6 +25681,7 @@
 		)
 	)
 	(symbol
+<<<<<<< Updated upstream
 		(lib_id "Device:R")
 		(at 90.17 160.02 180)
 		(unit 1)
@@ -24594,6 +25877,8 @@
 		)
 	)
 	(symbol
+=======
+>>>>>>> Stashed changes
 		(lib_id "power:+3.3V")
 		(at 652.78 262.89 0)
 		(unit 1)
@@ -25445,8 +26730,13 @@
 				(justify right)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Value" "10uF"
 			(at 144.78 48.2599 0)
+=======
+		(property "Value" "100uF"
+			(at 110.49 44.4499 0)
+>>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
