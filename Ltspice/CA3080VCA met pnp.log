@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
 Circuit: C:\Users\tim_s\Documents\GitHub\InnovatieLabHVA\Ltspice\CA3080VCA met pnp.net
-Start Time: Mon Nov 30 15:16:37 2026
+Start Time: Tue Dec  1 12:40:07 2026
 solver = Normal
 Maximum thread count: 22
 tnom = 27
@@ -55,16 +55,9 @@ Source Step = 100%
 Source Step = 100%
 Source Step = 100%
 Source Step = 100%
-Source Step = 100%
-Source Step = 100%
-Source Step = 100%
-Source Step = 100%
-Source Step = 100%
-Source Step = 100%
-Source Step = 100%
 Source stepping succeeded in finding the operating point.
 
-Total elapsed time: 2.651 seconds.
+Total elapsed time: 2.757 seconds.
 
 Files loaded:
 C:\Users\tim_s\Documents\GitHub\InnovatieLabHVA\Ltspice\CA3080VCA met pnp.net
