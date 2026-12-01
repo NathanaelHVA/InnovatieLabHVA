@@ -90,13 +90,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "02d603f3-1680-4f07-80e3-1a47610efb86")
-		(at -5.635 -195.345)
+		(at -43.4 -217.525)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C24"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "82805ed4-f412-4ed0-8efe-6d22025d3cea")
+			(uuid "54911209-122b-4e06-86e8-5463dc7aa0a8")
 			(effects
 				(font
 					(size 1 1)
@@ -107,7 +107,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "b9f3f99d-297e-4e03-9113-47503123a073")
+			(uuid "37001f5d-38f8-4ed9-8ad5-451b86e03561")
 			(effects
 				(font
 					(size 1 1)
@@ -119,7 +119,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ae45cf69-4bb1-4ce7-8de0-42f12f6131b2")
+			(uuid "31e652a9-29d9-4977-aa74-49efabe34a0f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -130,7 +130,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4636ac6d-da6a-45ee-8ee2-6528fdbaa655")
+			(uuid "f595ecd1-63fb-4b35-b13d-703d10105016")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -406,13 +406,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "04a3d62b-0acb-484a-81f4-44850f03df30")
-		(at 8.765 -183.575)
+		(at -29 -205.755)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "67cf2786-2a48-48de-89c6-8754057d440d")
+			(uuid "518616ba-8e05-4884-b994-685f7efaad35")
 			(effects
 				(font
 					(size 1 1)
@@ -423,7 +423,7 @@
 		(property "Value" "100"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "f3948590-e191-40db-8050-81cf99970db9")
+			(uuid "46cc5a4d-76b8-46f3-b603-ff11ecdde9ab")
 			(effects
 				(font
 					(size 1 1)
@@ -435,7 +435,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a98f2df0-fac2-4312-a96f-5ca503e5c41f")
+			(uuid "908a25a6-20d5-488f-ae19-a635c7530cfb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -446,7 +446,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1ba0c4e0-020e-471d-a275-d7ed6849bc3a")
+			(uuid "41f27455-d337-42c9-b815-fbe55873d07c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -564,13 +564,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "07c43dd0-3535-4390-ae68-9ac5e28339e7")
-		(at -45.735 -156.095)
+		(at -83.5 -178.275)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C37"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "c715d242-b6fa-405a-882c-9c65d9583d33")
+			(uuid "43d14ee9-46de-46b3-9826-cc92e6768f6a")
 			(effects
 				(font
 					(size 1 1)
@@ -581,7 +581,7 @@
 		(property "Value" "2200pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "75446e58-e495-4475-923e-f1a9000742a2")
+			(uuid "92bdeeb4-3598-4516-89b0-03ab1194c853")
 			(effects
 				(font
 					(size 1 1)
@@ -593,7 +593,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "535f464a-309b-43dd-bdf3-486e2852c3c2")
+			(uuid "f6df74cd-e370-4464-9d90-1320931f9be3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -604,7 +604,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4368b9fc-8b86-40c8-a41f-fe150bcfb754")
+			(uuid "28751efb-1d0f-47bd-9c16-0a4786ea9cca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -744,13 +744,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "09087b8f-27d6-41eb-b19d-75dea66e7d0d")
-		(at -5.735 -131.125)
+		(at -43.5 -153.305)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R8"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "96ea5008-bb51-4cbe-bb64-5ff63470ad87")
+			(uuid "cb160a56-02a6-4cf9-a9bd-f949f925a415")
 			(effects
 				(font
 					(size 1 1)
@@ -761,7 +761,7 @@
 		(property "Value" "6.6K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "fef4582d-5927-48b2-ad21-b5e6016b43f3")
+			(uuid "15dcd776-8633-4f11-a9ca-4daec9d21733")
 			(effects
 				(font
 					(size 1 1)
@@ -773,7 +773,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d16c6870-2b90-4b4e-b265-8c9186749f3d")
+			(uuid "59a45a9e-541b-4028-8354-27ab6ce3ceb0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -784,7 +784,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "43f31107-a754-4256-b997-a84486917875")
+			(uuid "b351ece8-8de5-43c1-9abe-85a5ad5da428")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -902,13 +902,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "09f6c3fc-b2d6-4e73-a834-b9472874c606")
-		(at -15.255 -186.315)
+		(at -53.02 -208.495)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C6"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "afff2f7a-ab07-429f-8c16-3ea530a11130")
+			(uuid "e755810a-4c4a-43e0-bb41-7016e7ec753c")
 			(effects
 				(font
 					(size 1 1)
@@ -919,7 +919,7 @@
 		(property "Value" "100nf"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "681f6e5c-7bf6-4b5e-99a4-633679500b41")
+			(uuid "aef3dd55-446c-4d49-a6aa-3dfc07d1ab3c")
 			(effects
 				(font
 					(size 1 1)
@@ -931,7 +931,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "545b005c-09ea-43de-b361-dc10d1a3d07c")
+			(uuid "a8dda738-c25b-49bd-85d8-33bfc34f2eb9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -942,7 +942,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8c835dca-7f88-4b3e-b4af-64effc299e48")
+			(uuid "92a26a19-fc5e-43f5-b7cf-c900233c29ab")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1060,7 +1060,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0bf310af-1873-4988-b451-0b8948153fc5")
-		(at 233.0175 -141.22)
+		(at 89.5125 -164.3575)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C8"
@@ -1376,13 +1376,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1c72a7b9-5849-41af-9960-b72de7b1fa24")
-		(at 23.015 -174.725)
+		(at -14.75 -196.905)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R53"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "821f3f76-1712-4855-9962-05df66c4a9d7")
+			(uuid "b115d625-c489-4311-9528-463f31053c48")
 			(effects
 				(font
 					(size 1 1)
@@ -1393,7 +1393,7 @@
 		(property "Value" "10K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "a8583c5b-0a84-49de-a0f1-0bacfe57e07d")
+			(uuid "9f619123-bc74-4c44-bbc1-5d535eae88e3")
 			(effects
 				(font
 					(size 1 1)
@@ -1405,7 +1405,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "087eb0e0-8e47-4a0d-b33c-a9c52f7fce40")
+			(uuid "53cc6b6a-88b2-4ac3-868e-5371ddcb2210")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1416,7 +1416,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "27d93d24-bdb9-4f1c-bd81-fd740a1636c2")
+			(uuid "bf474317-796f-471e-9398-4f018018caf1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1691,13 +1691,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1e8f741b-5fc7-4ff8-89ce-301534bb904f")
-		(at -10.445 -183.305)
+		(at -48.21 -205.485)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C17"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "08826bd1-086f-4b33-9fb6-e3fd41106940")
+			(uuid "798c0129-878c-4e84-a431-af5e2e537ec7")
 			(effects
 				(font
 					(size 1 1)
@@ -1708,7 +1708,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "1abc1ff8-d41b-4cd8-83ca-719c3df28edc")
+			(uuid "13a793d7-93b7-4a2e-bdb6-bfa75a0712f2")
 			(effects
 				(font
 					(size 1 1)
@@ -1720,7 +1720,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4c698445-3d83-4ed7-bbe2-8a357e487b8c")
+			(uuid "ff364c73-570c-4783-9928-992e72e27c60")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1731,7 +1731,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "31070653-1592-4e22-9013-0e3d8b7b0342")
+			(uuid "86c06bcb-4b63-47b3-ba92-43f1ff2171a4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1849,13 +1849,13 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "1f461126-4b9a-427b-a91e-ca39799f20e5")
-		(at 18.215 -244.79)
+		(at -19.55 -266.97)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U2"
 			(at 0 -3.4 0)
 			(layer "F.SilkS")
-			(uuid "ce038922-c5e4-42b1-9e42-928fa4cba7b2")
+			(uuid "d7da21de-cd21-4492-963f-9686b49b9bd5")
 			(effects
 				(font
 					(size 1 1)
@@ -1866,7 +1866,7 @@
 		(property "Value" "MCP6022"
 			(at 0 3.4 0)
 			(layer "F.Fab")
-			(uuid "f8b32a1b-8af4-4922-8ab1-c692443d8df5")
+			(uuid "0f41035d-de75-4f35-8b86-76ae753931ab")
 			(effects
 				(font
 					(size 1 1)
@@ -1878,7 +1878,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d52adf8a-a5d2-4c17-a193-a73233040159")
+			(uuid "c204e4d8-5762-4d67-a4cc-c17dec13e68b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1889,7 +1889,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "de5b26f4-f143-4a8f-9af7-c83b119309e8")
+			(uuid "effdab9e-22cb-44f0-81ac-ad0be8d88061")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2237,13 +2237,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "2017156f-2f03-42c1-a233-c991272728a0")
-		(at -0.825 -171.265)
+		(at -38.59 -193.445)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C54"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "4419c451-70bc-4c5d-a0a5-4f04eb4baa15")
+			(uuid "b314d2d3-07bb-4d48-860d-1fe31d9e2954")
 			(effects
 				(font
 					(size 1 1)
@@ -2254,7 +2254,7 @@
 		(property "Value" "270pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "680ed110-3c65-481a-9b50-bc32021fd6f6")
+			(uuid "a76b0884-78b4-4a77-8532-42e335fde410")
 			(effects
 				(font
 					(size 1 1)
@@ -2266,7 +2266,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a01c4dc2-bfdc-4fbe-adcf-535de83be3e3")
+			(uuid "00025bdb-5716-4b42-a7f0-81d0c41295a5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2277,7 +2277,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cef250d5-cd87-4ad2-9ac0-b3c81e09f7ef")
+			(uuid "77361094-5e05-46c4-bb20-1992ccb67b8b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2395,7 +2395,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "246604be-95bc-49e5-b380-7888c0ad5000")
-		(at 168.49 -171.49)
+		(at 172.905 -171.445)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J4"
@@ -2658,13 +2658,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "24bb1f17-df6b-4fe7-a1d6-e94ca915a217")
-		(at 3.985 -192.335)
+		(at -33.78 -214.515)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C57"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "87a2582e-3dcd-4a41-96be-71a54bf8980d")
+			(uuid "7ee2cf55-be64-45b9-a88c-6494ae831857")
 			(effects
 				(font
 					(size 1 1)
@@ -2675,7 +2675,7 @@
 		(property "Value" "10pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "0aa0b42e-5ac5-414e-9e8d-99e08cff83ab")
+			(uuid "cae48edd-f29d-4598-ad69-612dceb0a1fb")
 			(effects
 				(font
 					(size 1 1)
@@ -2687,7 +2687,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dcb94486-cccc-48f5-921a-0e6cf26b6017")
+			(uuid "f5b1bbf5-4d88-4d8d-83ea-cfefb8b787e1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2698,7 +2698,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7226fbdb-3c33-4719-91ea-090a9d5283f5")
+			(uuid "82abeec6-c019-4788-a62a-113933bc7221")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2816,7 +2816,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "2647fd00-8090-4fd2-ae0f-5d9040cb4b37")
-		(at 247.795 -154.1475)
+		(at 104.29 -177.285)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R50"
@@ -2974,13 +2974,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "29b9fbee-03c9-4275-b636-bcd3033c2a97")
-		(at -45.735 -159.645)
+		(at -83.5 -181.825)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C36"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "33395e99-4c24-44a0-8512-f1a90c17820b")
+			(uuid "1f3619da-8741-48e5-a7c5-3591c2e5aa3c")
 			(effects
 				(font
 					(size 1 1)
@@ -2991,7 +2991,7 @@
 		(property "Value" "2200pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "2ef73b6b-b108-411e-8459-5e8d75fdf201")
+			(uuid "06e39d33-586e-4371-8ba0-53931f6bfb65")
 			(effects
 				(font
 					(size 1 1)
@@ -3003,7 +3003,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "854eaf0e-0ba0-4007-a829-c431b42899ea")
+			(uuid "67bd658b-e2a9-45c0-b981-c190b2c9a988")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3014,7 +3014,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "66d8e923-3065-401f-afd7-693d0383ef18")
+			(uuid "414bab59-6e3d-4624-b684-62cf55dadb2e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3312,13 +3312,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "2d9dda1d-b6ae-400d-91f5-27150a2f2a30")
-		(at 27.765 -171.775)
+		(at -10 -193.955)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R64"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "072d2ce5-55f9-4f47-82b8-fda737980aa0")
+			(uuid "1e9ec207-13e9-49ca-abb0-106524b2a11a")
 			(effects
 				(font
 					(size 1 1)
@@ -3329,7 +3329,7 @@
 		(property "Value" "10K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "68b99350-717d-4794-a4b9-089c72ad31bd")
+			(uuid "14b4d79a-0592-4a51-84d6-f27f0e39876f")
 			(effects
 				(font
 					(size 1 1)
@@ -3341,7 +3341,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cd2ee315-4d42-4a64-926f-69838cde5dd2")
+			(uuid "4f29146c-9e67-4a03-9d22-314036d2c4ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3352,7 +3352,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cabac18d-372b-41a4-a2ea-4ef7e9e484ad")
+			(uuid "bb76948b-f268-4ddb-871b-e4810033b068")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3469,13 +3469,13 @@
 	(footprint "Diode_THT:D_5W_P12.70mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2edca5ea-f801-47d4-85c9-546b29e94b45")
-		(at 24.615 -212.655)
+		(at -53.24 -244.23)
 		(descr "Diode, 5W series, Axial, Horizontal, pin pitch=12.7mm, length*diameter=8.9*3.7mm^2, http://www.diodes.com/_files/packages/8686949.gif")
 		(tags "Diode 5W series Axial Horizontal pin pitch 12.7mm  length 8.9mm diameter 3.7mm")
 		(property "Reference" "D3"
 			(at 6.35 -2.97 0)
 			(layer "F.SilkS")
-			(uuid "19e3959e-8b81-4b4d-8cde-29076c9485d9")
+			(uuid "37290309-1714-4dd1-b799-cb84e86ec4d1")
 			(effects
 				(font
 					(size 1 1)
@@ -3486,7 +3486,7 @@
 		(property "Value" "D"
 			(at 6.35 2.97 0)
 			(layer "F.Fab")
-			(uuid "9d31058e-11a3-4cae-840a-ac41240e9546")
+			(uuid "a75ec474-8d0d-4e8f-9466-554e3487f6e9")
 			(effects
 				(font
 					(size 1 1)
@@ -3498,7 +3498,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "05ed3bf3-922a-4587-a181-6a0a086a0799")
+			(uuid "f011598f-56f0-482c-994d-e12625e9f043")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3509,7 +3509,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2da1af0c-20c8-4053-bcff-d0a821dd11bd")
+			(uuid "ae9eec5e-48a0-4141-9bd2-bb19e2bef11d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4034,13 +4034,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "2f66bc3a-616b-4a01-b8f2-4b881210959a")
-		(at -10.445 -186.315)
+		(at -48.21 -208.495)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C16"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "8a96b2b1-68a5-4b77-bad9-e1ce33fb2d9f")
+			(uuid "160ae76d-0a43-4e28-8737-ba68196ee203")
 			(effects
 				(font
 					(size 1 1)
@@ -4051,7 +4051,7 @@
 		(property "Value" "270pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "16b536b5-ecb4-42c3-a5a3-f55e5d80c4d3")
+			(uuid "95934e35-e0aa-4e41-980b-39282e6de7a7")
 			(effects
 				(font
 					(size 1 1)
@@ -4063,7 +4063,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ae258a47-f149-4fe5-8315-d3317fcc064b")
+			(uuid "1420b229-17be-47e8-a7bd-d8eb17a1d85d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4074,7 +4074,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c74ca1c4-6342-4d36-83df-e663e381a87c")
+			(uuid "d9be4fe0-34d4-4fa0-adcd-e1827e41de38")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4192,13 +4192,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "30094d41-87eb-4b2a-aea7-e636f3306a97")
-		(at -37.185 -180.945)
+		(at -74.95 -203.125)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C38"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "8cdfd353-0075-4441-a639-8e60847d4715")
+			(uuid "f57bf492-8a7f-4f11-8965-fee4c9da1946")
 			(effects
 				(font
 					(size 1 1)
@@ -4209,7 +4209,7 @@
 		(property "Value" "1500pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "156ac370-f8bb-4aab-90db-86ddfcae6128")
+			(uuid "0f424a74-6545-4f20-a019-0cc4bcfa3119")
 			(effects
 				(font
 					(size 1 1)
@@ -4221,7 +4221,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ef580e4a-1116-45b0-a7ea-d1c929f7be25")
+			(uuid "d1a2cd86-f694-482b-9a04-9852644d3166")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4232,7 +4232,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3c6254f1-8118-407e-b89f-ca6d6a0390d9")
+			(uuid "d47c77da-6f45-4ab7-ac36-16f9636d4fd6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4372,7 +4372,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "316ba5f6-ab8a-43ac-8d66-5108e4d6fac2")
-		(at 234.04 -146.9825 90)
+		(at 90.535 -170.12 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C11"
@@ -4530,13 +4530,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "3520e9df-ce2d-48b1-883d-1f40ee04a2a2")
-		(at -10.445 -171.265)
+		(at -48.21 -193.445)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C22"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "01cd86e6-5042-4bf1-9d08-5a2817ea5fc0")
+			(uuid "61d2d973-3e14-4329-a94f-1f80e720c9e5")
 			(effects
 				(font
 					(size 1 1)
@@ -4547,7 +4547,7 @@
 		(property "Value" "270pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "254a7275-06c3-447d-995f-b45bfeea30ef")
+			(uuid "8a71b218-ba6f-41d1-b592-eead27ea3af5")
 			(effects
 				(font
 					(size 1 1)
@@ -4559,7 +4559,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3dad2e5e-62ef-461d-986e-c3517f01ba5b")
+			(uuid "ef6f78eb-c70b-4fc7-a430-9e9a666380b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4570,7 +4570,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "57c2b3ed-fb33-4a5d-af62-f299b5493439")
+			(uuid "a33cc0f1-4a90-4ff2-8366-7fcc04568771")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4688,13 +4688,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "37b832b6-f2fb-4f28-a336-49e2ba6910c5")
-		(at -0.825 -177.285)
+		(at -38.59 -199.465)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C51"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "a815e4d8-3eba-4114-a764-3474854f80b6")
+			(uuid "9db268a3-7db1-4fdc-b8d3-581dabe644d4")
 			(effects
 				(font
 					(size 1 1)
@@ -4705,7 +4705,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "84a9a4fd-d465-458b-a281-59118a36e9c4")
+			(uuid "1ccaadda-45bf-4f0b-8e95-7a19b170a00e")
 			(effects
 				(font
 					(size 1 1)
@@ -4717,7 +4717,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9a9db39d-384d-4900-9e8e-e455824b2c69")
+			(uuid "e180fc1a-aa57-4a5d-9e39-c27ea4e0ef5d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4728,7 +4728,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a91f5017-782d-4572-9beb-d0892d31511b")
+			(uuid "36d6c47d-6821-487b-9e52-af96690a8493")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4846,13 +4846,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "3949e088-0c81-4b59-868f-b9868be47776")
-		(at -28.635 -166.745)
+		(at -66.4 -188.925)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C67"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "b7e8201e-80c9-4d65-ae5d-41de094817bc")
+			(uuid "34a6d961-9f97-4c96-a70d-2f9d77332032")
 			(effects
 				(font
 					(size 1 1)
@@ -4863,7 +4863,7 @@
 		(property "Value" "15000pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "344fa20e-94b7-4af4-9477-441785529930")
+			(uuid "7933ca92-e4d0-4afa-88e2-6a6671bd449a")
 			(effects
 				(font
 					(size 1 1)
@@ -4875,7 +4875,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e4ce8f2e-f743-4385-8ff7-ac5610e992f7")
+			(uuid "d9a9a164-71bb-4bbf-b2d0-a2d68c560290")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4886,7 +4886,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "13c4fbb5-6005-46da-9bab-cf9eb54f574e")
+			(uuid "0b1aab8c-450d-4d6f-b7bb-7b68bac4d2f3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5026,13 +5026,13 @@
 	(footprint "Package_TO_SOT_THT:TO-92L_Inline_Wide"
 		(layer "F.Cu")
 		(uuid "3b13f2b1-3cf1-4772-8f07-21c4b3a546d1")
-		(at -1.835 -132.275)
+		(at -39.6 -154.455)
 		(descr "TO-92L leads in-line (large body variant of TO-92), also known as TO-226, wide, drill 0.75mm (see https://www.diodes.com/assets/Package-Files/TO92L.pdf and http://www.ti.com/lit/an/snoa059/snoa059.pdf)")
 		(tags "TO-92L Inline Wide transistor")
 		(property "Reference" "Q1"
 			(at 2.54 -3.56 0)
 			(layer "F.SilkS")
-			(uuid "3204cae5-5db3-4eba-89e1-c83ade17a5dd")
+			(uuid "71cb81c0-483c-4d2f-8269-0d096c352477")
 			(effects
 				(font
 					(size 1 1)
@@ -5043,7 +5043,7 @@
 		(property "Value" "BC557"
 			(at 2.54 2.79 0)
 			(layer "F.Fab")
-			(uuid "4decc694-c276-460c-bafd-af12b0fbf472")
+			(uuid "09badbcb-8230-4b9e-9bd4-aaf41d4f4102")
 			(effects
 				(font
 					(size 1 1)
@@ -5056,7 +5056,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2c7e3fb9-9d2b-4936-82e3-6bf148f042ca")
+			(uuid "d01dc34b-d38f-4004-857d-6f59434ae35e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5069,7 +5069,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4e9378f4-3b10-4050-b31a-1dc4151379b0")
+			(uuid "8c9f2014-8141-442d-ad2f-7af365018fb1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5433,13 +5433,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "41111599-2c4f-4f38-ab54-8dc270ef1ea6")
-		(at -5.635 -168.255)
+		(at -43.4 -190.435)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C43"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "01d1f2e5-0580-4994-808b-5a92c82dd7a2")
+			(uuid "546432c2-499a-4c1d-9d8a-bef7a706da5e")
 			(effects
 				(font
 					(size 1 1)
@@ -5450,7 +5450,7 @@
 		(property "Value" "270pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "1cc9c22b-d640-40d0-a7dd-f1fc4a5f020b")
+			(uuid "22ca6035-2e79-4175-bff4-6e8fcf792142")
 			(effects
 				(font
 					(size 1 1)
@@ -5462,7 +5462,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "74579624-d49d-4932-93db-bb0bf03556c1")
+			(uuid "5261d247-769d-4918-8b54-590e4eaaa1c6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5473,7 +5473,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e9c2557d-3d4f-4c39-997e-8347413c9f1f")
+			(uuid "5d2adc82-8242-42fd-a814-79b6c6374883")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5591,13 +5591,13 @@
 	(footprint "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
 		(layer "F.Cu")
 		(uuid "419fba7d-3d15-4530-9450-78d7754e3c6b")
-		(at -15.715 -163.315)
+		(at -53.48 -185.495)
 		(descr "113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf")
 		(tags "Potentiometer vertical Alps RK09K RK09D Single Snapin")
 		(property "Reference" "R_Potentiometer_Trim1"
 			(at 6.05 -5.15 0)
 			(layer "F.SilkS")
-			(uuid "2ca5fcc4-d9d2-4311-82ff-6c5c75749e03")
+			(uuid "c094b9c1-df16-4014-b035-e9beecb8b33b")
 			(effects
 				(font
 					(size 1 1)
@@ -5608,7 +5608,7 @@
 		(property "Value" "Potmeter/Spanningsdeler"
 			(at 6.05 10.15 0)
 			(layer "F.Fab")
-			(uuid "fa517fee-2289-4b3a-b08e-897b310ba734")
+			(uuid "097ff293-1a04-4dda-a71e-f7825296e062")
 			(effects
 				(font
 					(size 1 1)
@@ -5621,7 +5621,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "83bd9329-2581-4f7e-a396-7ccf90c5cce9")
+			(uuid "38517f09-02a8-4944-ad85-db46aebb7c99")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5634,7 +5634,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0a3420ba-9f0e-4948-975f-d6a8ae583a08")
+			(uuid "4832ea00-305e-47ba-9866-101fee4f42d4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5952,13 +5952,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "484b1e14-fc3b-480b-8f25-4f933d5000e8")
-		(at -5.735 -134.075)
+		(at -43.5 -156.255)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R6"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "22ea6c15-138e-4ae5-b5d7-156b9cd567ce")
+			(uuid "1cd52ac0-d5ea-4532-ba72-1db83957aeec")
 			(effects
 				(font
 					(size 1 1)
@@ -5969,7 +5969,7 @@
 		(property "Value" "1K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "a60ca723-8c37-4c4d-b0eb-2f81adab24ca")
+			(uuid "83698083-1338-40be-b1cb-84aa62449694")
 			(effects
 				(font
 					(size 1 1)
@@ -5981,7 +5981,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "70289a00-af7d-40f9-acdd-af9effb3ddca")
+			(uuid "3c59da5b-5a01-4c05-b271-73f889b84936")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5992,7 +5992,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a80501cb-f5a4-4dff-aa65-9e49e70492f6")
+			(uuid "9da74d5e-f70d-43b9-84c7-501f4c6bc351")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6116,7 +6116,7 @@
 		(property "Reference" "R29"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "bca182a3-df87-4fbf-99c7-cfa6e7a65335")
+			(uuid "949ec60e-ec02-4ae9-ba68-b402c864eae7")
 			(effects
 				(font
 					(size 1 1)
@@ -6127,7 +6127,7 @@
 		(property "Value" "10K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "ab100296-1d97-489f-aa03-5c2923fae183")
+			(uuid "280f2a9b-73b9-4f43-ba39-491f71958311")
 			(effects
 				(font
 					(size 1 1)
@@ -6139,7 +6139,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2e1cb10c-1284-4859-bf01-89429915112c")
+			(uuid "9f49fcf4-a0df-4572-8648-760177f6b350")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6150,7 +6150,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "499e232e-04ab-4790-8cca-b503d1d07b26")
+			(uuid "4d5b0cd1-e2d6-4b24-91b1-b99f1e4aa617")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6426,13 +6426,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "4d21b480-c3aa-4615-92a6-d7b795f5bdc3")
-		(at -5.635 -186.315)
+		(at -43.4 -208.495)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C28"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "e03a1602-c298-4e93-9a09-dbe777ab9d9b")
+			(uuid "f23ec77a-971d-4096-9666-e44f5efa7138")
 			(effects
 				(font
 					(size 1 1)
@@ -6443,7 +6443,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "de991569-895f-42fc-a058-23844d489343")
+			(uuid "663839a9-ebcb-4609-a4c9-13b7bf0ecfce")
 			(effects
 				(font
 					(size 1 1)
@@ -6455,7 +6455,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b75e2970-1f2f-4199-9bb8-e7f6cc1ac35e")
+			(uuid "39936260-f6aa-4741-876f-8e6dd0ac815e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6466,7 +6466,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1f159a48-00bb-4cbd-9525-f72c16535b7b")
+			(uuid "55f30617-caaf-4a73-894a-07d5615e50ed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6584,13 +6584,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "4e138417-16d3-4927-9f9d-bc08e69b8e6f")
-		(at -45.735 -166.745)
+		(at -83.5 -188.925)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C33"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "1f676e50-28c3-4df5-889f-54c3bf9b8f43")
+			(uuid "c53206b4-2d64-4895-b2ee-26f3a4d98318")
 			(effects
 				(font
 					(size 1 1)
@@ -6601,7 +6601,7 @@
 		(property "Value" "1500pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "7c52f4b8-6258-45fe-85c9-d4c856bd7066")
+			(uuid "605a6de1-f167-4f9f-a726-5ff33baab893")
 			(effects
 				(font
 					(size 1 1)
@@ -6613,7 +6613,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "efb49818-7515-464e-a8cc-96bcb1c1601f")
+			(uuid "18ef7259-a2e3-440c-8a7a-a9b63134ace8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6624,7 +6624,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5b01340a-f5a6-4aa2-ab46-baeb634ea6e2")
+			(uuid "30e2db33-ca79-4b63-9856-79881866d88a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6764,7 +6764,7 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "56cd542d-1367-40e1-a3d9-a095b2301534")
-		(at 228.06 -136.6)
+		(at 84.555 -159.7375)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U6"
@@ -7152,13 +7152,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "5809d76f-a232-420b-bb3d-42eadb40706a")
-		(at -45.735 -180.945)
+		(at -83.5 -203.125)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C21"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "c1b4ca6f-3ba6-4e13-8adf-fedb86851640")
+			(uuid "9a23787e-b43d-4933-8a1e-efd8be01e694")
 			(effects
 				(font
 					(size 1 1)
@@ -7169,7 +7169,7 @@
 		(property "Value" "1000pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "7c05b4bd-80ef-490f-b3d2-fec851b4bec0")
+			(uuid "53cb8dfd-1c18-4be4-a3c6-51da03647d5b")
 			(effects
 				(font
 					(size 1 1)
@@ -7181,7 +7181,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fbd3372e-f772-4abb-92a6-d6e4baeb8215")
+			(uuid "c2e42f09-0ba3-4310-8b0a-3ba4ce4e6979")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7192,7 +7192,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b0299cdd-eae7-4c41-9246-87ea67b7b1c0")
+			(uuid "e2994577-6ad7-4250-86f2-a15106f36f0b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7332,13 +7332,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "59b2cd9d-e7e9-4c13-a80f-0c9021018e2f")
-		(at -37.185 -156.095)
+		(at -74.95 -178.275)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C60"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "8ed9982e-18c1-41ca-b35a-bbb93feb1515")
+			(uuid "97ce89a5-7b42-4333-9c0d-fc5d340e0eac")
 			(effects
 				(font
 					(size 1 1)
@@ -7349,7 +7349,7 @@
 		(property "Value" "1500pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "e207f921-367b-4655-ba71-2c848eeb2603")
+			(uuid "fc5b529f-807f-4a48-a756-58feaee99f15")
 			(effects
 				(font
 					(size 1 1)
@@ -7361,7 +7361,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1d89e982-f193-4055-a869-d9c1722de70a")
+			(uuid "1f552ebf-2e26-41b7-a432-979ce4f40f24")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7372,7 +7372,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6efc2b7b-9a80-4b34-b8c4-7a2a1eb113c8")
+			(uuid "78c2f7d0-3754-4486-b68d-76649b8e05e4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7512,13 +7512,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5a9a677e-a890-4810-a3c9-a30e746c5b15")
-		(at -5.635 -180.295)
+		(at -43.4 -202.475)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C30"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "64ea098f-9e8e-43ff-bf4d-54dfd5c699a0")
+			(uuid "2d0603f4-1e8a-48f2-833c-9174a6b0d69b")
 			(effects
 				(font
 					(size 1 1)
@@ -7529,7 +7529,7 @@
 		(property "Value" "10pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "d18547f5-5ba5-411d-9ee2-7015c1d0d324")
+			(uuid "fcb40188-79ed-4198-814b-3b1c70fb27f3")
 			(effects
 				(font
 					(size 1 1)
@@ -7541,7 +7541,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a4bc897-b950-4c53-ad2b-12ed54710050")
+			(uuid "56277cc0-ab84-4dad-9fdb-fa84ef85fb3f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7552,7 +7552,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5211c80c-8f5f-41a5-8815-53f5c5004fc4")
+			(uuid "dd6751bf-5ea9-445c-b735-054e200539ed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7670,13 +7670,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5dcf831c-16d1-4836-82f5-89fbe3e156da")
-		(at -0.825 -189.325)
+		(at -38.59 -211.505)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C46"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "39690bfd-77cb-4607-80ce-be7490074c57")
+			(uuid "d8f5d0ac-1bb8-45aa-a140-35f883168fc3")
 			(effects
 				(font
 					(size 1 1)
@@ -7687,7 +7687,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "304bf125-8d35-42d2-a157-49f5a490c24d")
+			(uuid "85a25144-7838-4db9-b00c-3e5163383392")
 			(effects
 				(font
 					(size 1 1)
@@ -7699,7 +7699,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "236c167b-40ad-4417-920b-8b0543617c3a")
+			(uuid "b5aa97b9-afaa-4888-be92-8cb69aa4df94")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7710,7 +7710,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8093653-902c-4976-8333-88340d0f0454")
+			(uuid "596d2903-6832-4e6d-b46c-fdbea7c88d4c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7828,13 +7828,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5fcd380d-06f1-493d-b880-8475b7be9945")
-		(at 8.765 -186.525)
+		(at -29 -208.705)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R4"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "d2891777-437d-4cff-b24e-cab830995376")
+			(uuid "dcf46053-05d5-49ec-918a-bcaa8d29f79d")
 			(effects
 				(font
 					(size 1 1)
@@ -7845,7 +7845,7 @@
 		(property "Value" "100"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "5a93a727-5b83-4240-922f-98571a2fa23e")
+			(uuid "aa00ef77-0349-4dcd-83a8-1c699c21d628")
 			(effects
 				(font
 					(size 1 1)
@@ -7857,7 +7857,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f7c82812-faee-4ee5-bd4d-7a1eb9ae14d3")
+			(uuid "0718349b-8613-4825-9a5a-44a45b8f408c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7868,7 +7868,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "af37a28e-bbef-4d20-a2da-28fe3c8d7219")
+			(uuid "6d0b54d9-d6a3-4baa-ab12-73b7b7139612")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7986,13 +7986,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5fde62d1-fd49-44f0-b788-e6649423a078")
-		(at 3.985 -186.315)
+		(at -33.78 -208.495)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C66"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "1a0b8a0a-86ce-407e-b7b1-de18e7601432")
+			(uuid "f9d23492-922d-46a4-9298-74a7d6dc46ff")
 			(effects
 				(font
 					(size 1 1)
@@ -8003,7 +8003,7 @@
 		(property "Value" "270pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "8125ccf9-3739-498a-b0f4-62a44ab99936")
+			(uuid "74ed1b22-0dd4-4e53-81c8-c47127b34755")
 			(effects
 				(font
 					(size 1 1)
@@ -8015,7 +8015,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9f1aa35e-6dfc-46c2-b4b1-84c6012920ea")
+			(uuid "5f57718d-6f53-4262-b334-7d9dde756304")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8026,7 +8026,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b7e80eac-8494-45b8-bc48-4899677eb265")
+			(uuid "bc77beed-c641-4879-bc41-7017ee168c23")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8144,13 +8144,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "60020e0c-da2d-45fe-814a-2f98ce297229")
-		(at 18.265 -192.425)
+		(at -19.5 -214.605)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R35"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "82173311-3e40-400c-b18b-b38554e73702")
+			(uuid "9349da5a-51b3-4e75-8a1f-dd75278d56dd")
 			(effects
 				(font
 					(size 1 1)
@@ -8161,7 +8161,7 @@
 		(property "Value" "900"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "56767944-842e-4a48-85e8-d90c652657eb")
+			(uuid "09b2fcc5-e128-4ac4-93b1-96bf8000578c")
 			(effects
 				(font
 					(size 1 1)
@@ -8173,7 +8173,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b04ace82-12bb-4656-8ca4-4c7424242830")
+			(uuid "648c3cd3-c530-418b-a797-cdd048135381")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8184,7 +8184,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "94511275-086d-41ea-afa4-eaaad080e18a")
+			(uuid "7e59d3f7-00a8-447b-9a63-fc9443c5af8e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8460,13 +8460,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "65d3bf5f-f6ae-4d21-b1bd-8e3808a86fe1")
-		(at -5.735 -128.175)
+		(at -43.5 -150.355)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R9"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "c5713366-13ac-4c1b-932a-3463abca6bf2")
+			(uuid "001140fc-ca7e-4a66-a88e-034dcaa421da")
 			(effects
 				(font
 					(size 1 1)
@@ -8477,7 +8477,7 @@
 		(property "Value" "10k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "be4dd30b-9eff-446f-893d-fa8f17a0d58d")
+			(uuid "ab58950f-ec00-4e6f-9f4f-84b93cfa81e5")
 			(effects
 				(font
 					(size 1 1)
@@ -8489,7 +8489,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6d9ce907-e853-4031-a800-4fca619885c8")
+			(uuid "8ab0d897-cd2c-41d7-b8fd-eda60c3a3bf2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8500,7 +8500,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "34e92d42-6a1c-4dc0-85f9-faaecd77beba")
+			(uuid "8ce77378-1e7b-4ceb-b538-e316c3a87487")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8618,7 +8618,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "666e094c-78e6-4f51-bd61-4b2f2c754eb0")
-		(at 233.88 -137.55 90)
+		(at 90.375 -160.6875 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C74"
@@ -8776,13 +8776,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6886e896-bea2-4bf8-b377-9b3317b167da")
-		(at 27.765 -192.425)
+		(at -10 -214.605)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R57"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "9de90a3e-f5a1-4070-89e0-6f87f7527aed")
+			(uuid "f4a487bc-5c98-4727-bc7d-09412d90557c")
 			(effects
 				(font
 					(size 1 1)
@@ -8793,7 +8793,7 @@
 		(property "Value" "150k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "54308703-4e48-4abd-9e00-13db6598f7db")
+			(uuid "d54b8cd7-804d-4e0c-83f3-9e1a1c61050b")
 			(effects
 				(font
 					(size 1 1)
@@ -8805,7 +8805,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fba014af-9342-44dc-92f2-e12665b0f76c")
+			(uuid "82a081dd-f5e5-42e5-a612-f73864b93ef5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8816,7 +8816,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "414c5bed-6cce-4adc-afe9-9fafe14e0646")
+			(uuid "37abd33b-55f6-4de6-b5f5-0c56384d7c54")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8934,7 +8934,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6a105bae-0ce4-4ed0-8f69-e443b852fd7c")
-		(at 227.9 -141.25)
+		(at 84.395 -164.3875)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R36"
@@ -9250,13 +9250,13 @@
 	(footprint "Diode_THT:D_5W_P12.70mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "722a2f02-5289-4094-9a94-52a2e6b56c11")
-		(at 24.615 -217.905)
+		(at -53.24 -249.48)
 		(descr "Diode, 5W series, Axial, Horizontal, pin pitch=12.7mm, length*diameter=8.9*3.7mm^2, http://www.diodes.com/_files/packages/8686949.gif")
 		(tags "Diode 5W series Axial Horizontal pin pitch 12.7mm  length 8.9mm diameter 3.7mm")
 		(property "Reference" "D2"
 			(at 6.35 -2.97 0)
 			(layer "F.SilkS")
-			(uuid "de25b2e5-5b00-4b2c-9aad-8ada70d69f80")
+			(uuid "9a2832a0-b446-4e0e-87a8-e7b929122388")
 			(effects
 				(font
 					(size 1 1)
@@ -9267,7 +9267,7 @@
 		(property "Value" "D"
 			(at 6.35 2.97 0)
 			(layer "F.Fab")
-			(uuid "5227fa9a-8353-46e1-8e9b-a4e447f3191d")
+			(uuid "d033b062-9da9-44a9-a68d-642cf0cc743e")
 			(effects
 				(font
 					(size 1 1)
@@ -9279,7 +9279,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8e9bc7a-241c-4225-9091-e3bca36a157d")
+			(uuid "c2db4c8e-617f-445a-9ac4-e1e456913981")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9290,7 +9290,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9ab6884e-f96f-4628-bf20-81ef4bb52b73")
+			(uuid "c7ea7cca-fbfc-4f6d-9c13-0e0252622b8e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9552,13 +9552,13 @@
 	(footprint "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
 		(layer "F.Cu")
 		(uuid "72bde320-dd4f-4135-92df-38f2016c6683")
-		(at -59.455 -204.025)
+		(at -97.22 -226.205)
 		(descr "113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf")
 		(tags "Potentiometer vertical Alps RK09K RK09D Single Snapin")
 		(property "Reference" "RDecay1"
 			(at 6.05 -5.15 0)
 			(layer "F.SilkS")
-			(uuid "1b7ddb8d-18c0-41c8-9f3d-ff26e594d633")
+			(uuid "75f4efd2-579b-4ce7-aa97-e4f016edf7ca")
 			(effects
 				(font
 					(size 1 1)
@@ -9569,7 +9569,7 @@
 		(property "Value" "R_Potentiometer 100k"
 			(at 6.05 10.15 0)
 			(layer "F.Fab")
-			(uuid "ee9a69f3-ee59-480f-a045-15b350ebf299")
+			(uuid "3f59c1d1-81e7-411d-a1b9-3bfd728bf95a")
 			(effects
 				(font
 					(size 1 1)
@@ -9582,7 +9582,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5b4650c7-d2ba-408d-84e7-6ebddcdde951")
+			(uuid "a929950e-8dc9-4df1-84d9-8a0c26c60723")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9595,7 +9595,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e5ff6864-0190-4fd0-b8c7-ffbe172fd228")
+			(uuid "e0ed30e4-e5a4-4732-b6f7-f43862747d96")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9913,7 +9913,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "733798e1-e232-4196-ad9d-532a1ee785bc")
-		(at 219.87 -144.2 -90)
+		(at 76.365 -167.3375 -90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R40"
@@ -10071,13 +10071,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "7500e58b-181e-4639-9ede-9e6e0c9bb625")
-		(at -28.635 -177.395)
+		(at -66.4 -199.575)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C63"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "6da7a2c8-b70f-4a9e-81db-44102a5c6233")
+			(uuid "9b719170-a8a5-47b4-a566-276a7b40a611")
 			(effects
 				(font
 					(size 1 1)
@@ -10088,7 +10088,7 @@
 		(property "Value" "2200pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "47a7f285-bf59-4015-9da0-f3ffe0754e62")
+			(uuid "29166fd8-9010-4b55-b898-25e74804354c")
 			(effects
 				(font
 					(size 1 1)
@@ -10100,7 +10100,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb6913d7-c122-40f5-bc6f-39875f4382f4")
+			(uuid "118ef0cb-cfda-4061-b389-c094105e5972")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10111,7 +10111,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "89f277d7-004c-425b-b884-2d811b857efb")
+			(uuid "c6c10b75-a30c-46e4-a05c-704f69edf5c7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10251,7 +10251,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "75f96136-8f4d-412e-8cc1-3a87dd34eeb4")
-		(at 238.775 -150.4075 180)
+		(at 95.27 -173.545 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R46"
@@ -10409,13 +10409,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "78adcdcc-6d76-4a83-9d10-283c6be38817")
-		(at -0.825 -186.315)
+		(at -38.59 -208.495)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C47"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "25f2b47e-bf93-4969-8261-ae6308ced6f3")
+			(uuid "d56cf22f-9d11-4ba8-946f-dd9453bd6665")
 			(effects
 				(font
 					(size 1 1)
@@ -10426,7 +10426,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "3ad61f64-33e5-49cc-bf51-9ac182e32748")
+			(uuid "0929cacd-6b31-4162-8e23-78317e15fa11")
 			(effects
 				(font
 					(size 1 1)
@@ -10438,7 +10438,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "52004386-1a3f-4d80-b17e-619d29977847")
+			(uuid "2f2f8288-805b-484c-b047-36bd25628a04")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10449,7 +10449,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d0f85e0-f311-4951-b1d7-639bce612a16")
+			(uuid "4f4f7c33-63a2-4ce8-8b6c-d0ffd1e5e4ee")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10567,13 +10567,13 @@
 	(footprint "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
 		(layer "F.Cu")
 		(uuid "7d062c13-b6df-47dc-8632-1794734b4788")
-		(at -69.85 -177.8)
+		(at -107.615 -199.98)
 		(descr "113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf")
 		(tags "Potentiometer vertical Alps RK09K RK09D Single Snapin")
 		(property "Reference" "RSus1"
 			(at 6.05 -5.15 0)
 			(layer "F.SilkS")
-			(uuid "fc825ee6-42db-4c25-b932-f74176181846")
+			(uuid "6a237246-456e-442b-87f5-56d8d81a0336")
 			(effects
 				(font
 					(size 1 1)
@@ -10584,7 +10584,7 @@
 		(property "Value" "R_Potentiometer 100k"
 			(at 6.05 10.15 0)
 			(layer "F.Fab")
-			(uuid "7677f1dd-b5cd-4c46-8e46-71557d4d463b")
+			(uuid "97667dbe-992a-41bd-b974-8fa94bd42d74")
 			(effects
 				(font
 					(size 1 1)
@@ -10597,7 +10597,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fab0061a-5ebc-4fd0-a3ab-46055a52ef83")
+			(uuid "801faa11-01a4-423b-a60e-27f39ca5e6d3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10610,7 +10610,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bae0c340-68c8-45c0-98ce-f2086dec046b")
+			(uuid "37df32c7-9404-40fd-bd01-4d0958489969")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11235,7 +11235,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "7de1e4c6-a49d-4e2b-bda9-7c0d022d4d35")
-		(at 226.33 -132.08 180)
+		(at 82.825 -155.2175 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C3"
@@ -11393,13 +11393,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "7e1b9a82-ec0e-4b9a-bc20-d601f510b98c")
-		(at -5.635 -192.335)
+		(at -43.4 -214.515)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C25"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "8b0b8851-893d-4a25-bc71-7ec9c5e8db1f")
+			(uuid "eb5d45fd-6835-4e5e-953d-472f9b8d3731")
 			(effects
 				(font
 					(size 1 1)
@@ -11410,7 +11410,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "48690d73-8c07-467f-a2a7-2f1e97feeb20")
+			(uuid "eadcf548-2996-4cb9-9c43-7706ba2e9031")
 			(effects
 				(font
 					(size 1 1)
@@ -11422,7 +11422,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "34542500-111e-4900-9910-209ab587452e")
+			(uuid "889ab783-6bef-4f98-8b77-5f5c6259c948")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11433,7 +11433,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "24991e75-da6d-4710-92d1-94c7f815ef99")
+			(uuid "1a933d3e-5dc9-4749-9cc5-4bfa89cf84ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11551,13 +11551,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "7e40fd2e-451b-4faa-bac1-7697dba61760")
-		(at -45.735 -177.395)
+		(at -83.5 -199.575)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C26"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "ab763837-c89b-4f6f-8680-d16ace960de2")
+			(uuid "51a8c265-f266-4f48-89eb-766d1b830614")
 			(effects
 				(font
 					(size 1 1)
@@ -11568,7 +11568,7 @@
 		(property "Value" "2200pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "7b2d4259-940e-431c-8671-93def6588233")
+			(uuid "2e107a75-c4a5-425c-bd57-bbada160e14d")
 			(effects
 				(font
 					(size 1 1)
@@ -11580,7 +11580,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6bfeb05b-6211-4d83-a5e9-1b21492241ad")
+			(uuid "a6a89951-9adc-4db5-9993-e1e6886d7fb4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11591,7 +11591,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1713ad60-ec29-4b58-82d7-632b73768fff")
+			(uuid "04b56fdf-7c2f-4895-b209-19ec83340c2c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11731,13 +11731,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "7e6ba44c-0e91-460c-b8a6-aba59dbe7216")
-		(at 8.765 -189.475)
+		(at -29 -211.655)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R3"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "289f3d26-e030-40c7-903a-97dae7cab033")
+			(uuid "4aa609c6-5d3c-4801-a2eb-9b9da543f10b")
 			(effects
 				(font
 					(size 1 1)
@@ -11748,7 +11748,7 @@
 		(property "Value" "4.7K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "969f80fc-c454-40f6-902a-e0b69f5b3602")
+			(uuid "8175b7d3-320a-4e84-9b60-b1ed3d69ca89")
 			(effects
 				(font
 					(size 1 1)
@@ -11760,7 +11760,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b4b28beb-f1a2-4950-a530-8c94385c4677")
+			(uuid "93070e5c-85f7-4d0c-a8f6-f1d01e9df24f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11771,7 +11771,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bf049fc3-5a1e-407e-9d65-538e2b7ddcc1")
+			(uuid "8ca66149-b3fd-4ed3-9502-0d418e0bbfb3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11889,13 +11889,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "7eeb0da1-eee2-4360-896d-898d524167eb")
-		(at -0.825 -183.305)
+		(at -38.59 -205.485)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C49"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "1e41f9e0-9bd8-4880-a8db-f267fd4d7f15")
+			(uuid "240b9900-ddc5-49f4-907e-06f7f479dd86")
 			(effects
 				(font
 					(size 1 1)
@@ -11906,7 +11906,7 @@
 		(property "Value" "270pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "2ac957ef-d5b5-4946-bfc0-591d34b32deb")
+			(uuid "c6df3541-fcc8-4e65-a517-49708b173a1b")
 			(effects
 				(font
 					(size 1 1)
@@ -11918,7 +11918,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9ba03e41-b7d2-47e9-ac62-5882efe0a46b")
+			(uuid "05d7083e-6190-41b7-98a0-2892cec73b10")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11929,7 +11929,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f1052ef5-e61c-44d0-b230-ba55f040d1c6")
+			(uuid "a6c17634-6398-48a8-bc55-4a37ae3aa87c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12047,13 +12047,13 @@
 	(footprint "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
 		(layer "F.Cu")
 		(uuid "812da666-e999-430a-9019-bd7b415f0d11")
-		(at -59.455 -215.875)
+		(at -97.22 -238.055)
 		(descr "113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf")
 		(tags "Potentiometer vertical Alps RK09K RK09D Single Snapin")
 		(property "Reference" "RAtt1"
 			(at 6.05 -5.15 0)
 			(layer "F.SilkS")
-			(uuid "95cfd4fa-6f89-4fc1-83ba-abc2a8e904cb")
+			(uuid "2b9ed9a9-428e-4db8-ac9b-56ba28c12cd0")
 			(effects
 				(font
 					(size 1 1)
@@ -12064,7 +12064,7 @@
 		(property "Value" "R_Potentiometer 100k"
 			(at 6.05 10.15 0)
 			(layer "F.Fab")
-			(uuid "5a3325a1-19ce-42c5-8371-506c54dcec35")
+			(uuid "622fde9f-fe5b-4bff-85bc-5eb99fc2a701")
 			(effects
 				(font
 					(size 1 1)
@@ -12077,7 +12077,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6633dfd6-ab15-4c80-a3be-497153790189")
+			(uuid "2aa13204-ea6e-4138-a605-a15439da9819")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12090,7 +12090,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e624fe23-60c8-4ea6-ae13-b4a339cb1249")
+			(uuid "99f840dd-5e8b-439f-b37c-839e7ddb6373")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12566,13 +12566,13 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "81c4091d-e9cf-4575-adac-0136af80c1c8")
-		(at 18.215 -211.865)
+		(at -59.64 -243.44)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U10"
 			(at 0 -3.4 0)
 			(layer "F.SilkS")
-			(uuid "0df7f6b6-3d28-4656-8a9b-ea6e423b0474")
+			(uuid "2a2ebcc5-9017-4289-af69-4fb678bdd2f7")
 			(effects
 				(font
 					(size 1 1)
@@ -12583,7 +12583,7 @@
 		(property "Value" "NE5532"
 			(at 0 3.4 0)
 			(layer "F.Fab")
-			(uuid "8f34be53-14fe-4114-a2cc-a5b64ee44fbc")
+			(uuid "64a089a8-869e-48b1-9a09-1f5c58f1ca9b")
 			(effects
 				(font
 					(size 1 1)
@@ -12595,7 +12595,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7bcf8759-31c6-46a0-b7cc-97e10e3e0670")
+			(uuid "ec7af6af-8b70-475f-8154-a2f58a2c23df")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12606,7 +12606,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dbd206dc-6d17-4136-852d-8d583fcc7bd9")
+			(uuid "9b6a3864-7313-4aca-a033-efb0682a0529")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12954,13 +12954,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "823ef08b-8840-40f8-988f-0de92faa985d")
-		(at -45.735 -170.295)
+		(at -83.5 -192.475)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C32"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "050cc5a8-10a7-4edd-92ad-38561537d216")
+			(uuid "986f6e87-1be1-494f-8376-cfba50d7caa5")
 			(effects
 				(font
 					(size 1 1)
@@ -12971,7 +12971,7 @@
 		(property "Value" "1500pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "3a1b4eec-a50e-48f8-b17b-c8e125cd6e85")
+			(uuid "73cb0772-385a-4c80-8efb-d5d05828bbb2")
 			(effects
 				(font
 					(size 1 1)
@@ -12983,7 +12983,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "233c7f54-4256-4128-a690-7ebe048326bc")
+			(uuid "33b45701-8e48-46c2-961f-c8379e96063c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12994,7 +12994,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "711b96ba-b066-4537-b315-2f5eee8139f4")
+			(uuid "fc6c9aab-74fd-49da-91c8-ebe1e2c8c3d3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13134,7 +13134,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8423f2ba-9213-480c-8e81-5bde118084f1")
-		(at 242.535 -149.5075 90)
+		(at 99.03 -172.645 90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R44"
@@ -13292,13 +13292,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "84ccfa5e-e16d-4de4-94b8-9cfc9dcf2730")
-		(at -5.635 -174.275)
+		(at -43.4 -196.455)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C39"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "123ac794-9fd2-47ca-b3c4-ed0dec2aa2a2")
+			(uuid "5bc1fe12-baf8-4876-bb9d-f39764133a81")
 			(effects
 				(font
 					(size 1 1)
@@ -13309,7 +13309,7 @@
 		(property "Value" "270pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "c9cc6292-dce8-4fac-8c5d-24ed93b853f1")
+			(uuid "651b7658-e90c-4a85-827e-592b48becdbf")
 			(effects
 				(font
 					(size 1 1)
@@ -13321,7 +13321,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b819889d-21a2-43a9-bcd3-dd13a2aeb91c")
+			(uuid "148761a1-1fb7-44fd-aab8-4ed2d58932af")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13332,7 +13332,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5173ecfc-2cff-4a73-85fd-ec78ab925e1a")
+			(uuid "6bf4969e-5c19-4c3e-b646-e9710c34707e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14227,13 +14227,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8b9a9737-35fb-4462-bfd4-f19cdc5c3fa7")
-		(at 23.015 -189.475)
+		(at -14.75 -211.655)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R47"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "0c3ac656-65d2-4d17-b78b-31a9a6bc23c2")
+			(uuid "adea1e99-0191-43df-88b2-c14d3bebdc5e")
 			(effects
 				(font
 					(size 1 1)
@@ -14244,7 +14244,7 @@
 		(property "Value" "20K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "77902836-ef6b-484c-9c80-0c8fe8c5d191")
+			(uuid "f5495d24-1c34-4023-936c-c4f3ed7a6af9")
 			(effects
 				(font
 					(size 1 1)
@@ -14256,7 +14256,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "02a57dd6-39f1-451c-95ef-199470799a60")
+			(uuid "4ea6c85e-7c5a-4330-a1b7-5fad3f7a7165")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14267,7 +14267,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dd41d288-eec2-4f58-8e79-ecbdbc973a59")
+			(uuid "4dc68a40-18a7-4781-a080-65556c8af580")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14385,13 +14385,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "8c2724e9-69ca-42c4-8b4e-4ccff56c5f23")
-		(at -28.635 -180.945)
+		(at -66.4 -203.125)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C62"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "cac080ae-528f-42c4-93f5-c90d2d239896")
+			(uuid "f4f0e239-fd61-4e38-9eac-3528bf178e35")
 			(effects
 				(font
 					(size 1 1)
@@ -14402,7 +14402,7 @@
 		(property "Value" "4700pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "89784443-84bb-4c47-bd7d-adbde058bdd9")
+			(uuid "60265ea2-c002-4417-9d2c-437f246aa968")
 			(effects
 				(font
 					(size 1 1)
@@ -14414,7 +14414,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3c032d84-575e-4aed-b934-9d205be1e7d8")
+			(uuid "a17244fd-0f4d-4683-bfc6-0124685f90e1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14425,7 +14425,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d3683b8e-45c8-4c41-90dc-946dfac8f2fc")
+			(uuid "26295c5b-f797-406c-ab40-39afbcde23e3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14565,13 +14565,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8d5641e6-119b-42e4-b8b6-fa91835796e3")
-		(at -15.255 -192.335)
+		(at -53.02 -214.515)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C2"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "67258eb4-7a8e-4720-ba62-1876e336d4e5")
+			(uuid "67259fd8-1e13-49d7-8aad-e9284e0834ea")
 			(effects
 				(font
 					(size 1 1)
@@ -14582,7 +14582,7 @@
 		(property "Value" "10uF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "f42bae05-69f7-45ae-86be-5fcffbb41cc9")
+			(uuid "a7bf6024-1b2f-4ed4-9ec9-3685a2b231b0")
 			(effects
 				(font
 					(size 1 1)
@@ -14594,7 +14594,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4fb7c796-f865-424d-a7cd-36d1d72aac03")
+			(uuid "7036014b-ef77-429a-8bf3-906fa44f8282")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14605,7 +14605,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "75425a18-8af8-4f92-ac3a-858e169abce9")
+			(uuid "a9e8b006-a244-4d83-83d8-cedb5ed62986")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14723,13 +14723,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "901bad63-de0e-4516-828d-cc197c06f442")
-		(at -0.825 -168.255)
+		(at -38.59 -190.435)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C55"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "fc29690f-b4b6-47ec-a87e-d0d2992dd4f6")
+			(uuid "93fac1bd-2421-4738-b163-845398935a96")
 			(effects
 				(font
 					(size 1 1)
@@ -14740,7 +14740,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "d293420e-2491-4e29-963e-1de7789336a3")
+			(uuid "ccf626eb-4419-4fcf-b4fb-c448f6ee8425")
 			(effects
 				(font
 					(size 1 1)
@@ -14752,7 +14752,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "05138fef-4eb5-40f8-a5d9-ff07e7e51731")
+			(uuid "d48a3738-df09-4044-8390-c674aa299d0e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14763,7 +14763,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "501cdace-a5fa-45b8-ba6c-017e0d37a305")
+			(uuid "248d2488-cfc2-4be7-8d37-08a2bc6bd6a3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15039,13 +15039,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "950fc9ea-615d-4c1e-b403-20725b4491b8")
-		(at 27.765 -180.625)
+		(at -10 -202.805)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R61"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "e6794198-4c4b-4032-9f2a-848ee19a7cd5")
+			(uuid "1798c359-0bf3-42ec-b760-8a14b67e49b8")
 			(effects
 				(font
 					(size 1 1)
@@ -15056,7 +15056,7 @@
 		(property "Value" "6.6K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "b43c7275-c67d-4c61-a032-cfcbb8ce5cde")
+			(uuid "001cceda-b210-482e-a5b3-8e2b9c4e8872")
 			(effects
 				(font
 					(size 1 1)
@@ -15068,7 +15068,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e4f23370-75a1-413f-809f-2ecddd79ac95")
+			(uuid "fb5e324b-df11-4cd0-8dcf-7842c1d00969")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15079,7 +15079,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "74d52ef4-235b-4197-9bd5-de6459e7cb15")
+			(uuid "45127a3b-de45-4754-9250-e0efecc0d8f3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15196,13 +15196,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "95b4f665-432e-4c8f-8b54-624e4b3827be")
-		(at -15.255 -189.325)
+		(at -53.02 -211.505)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C5"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "21a1cbaa-0d50-40fc-8cd7-55e5aae6ab6d")
+			(uuid "3e6213c6-49c6-4cc8-a967-51a555ac4740")
 			(effects
 				(font
 					(size 1 1)
@@ -15213,7 +15213,7 @@
 		(property "Value" "100nf"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "138c9f91-9092-4a3d-a5ff-e512fc288f8e")
+			(uuid "71174a97-18c5-426a-a879-420884ec9058")
 			(effects
 				(font
 					(size 1 1)
@@ -15225,7 +15225,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "573e56c3-80f6-4346-baad-42b07556a870")
+			(uuid "9c70192c-0e03-4691-9fa2-85f75d8f5a28")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15236,7 +15236,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d6e93feb-e026-4f9a-9a36-46890e56ddce")
+			(uuid "15a865f9-de82-4357-b97f-e9fd7a4c35cc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15353,13 +15353,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "99871f4c-b288-41ce-b974-882385a636d3")
-		(at 27.765 -186.525)
+		(at -10 -208.705)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R59"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "24688b5a-f037-4b1e-9448-2c53947d3967")
+			(uuid "f66a86a6-ed2f-4912-9549-6539d1dbca8b")
 			(effects
 				(font
 					(size 1 1)
@@ -15370,7 +15370,7 @@
 		(property "Value" "16.5K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "b4d12bab-042e-4b46-a8b4-191ee0907dbc")
+			(uuid "5771b314-be5a-42ac-95c5-7b3b95406196")
 			(effects
 				(font
 					(size 1 1)
@@ -15382,7 +15382,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fe0967bf-224d-4e99-a176-8f9c83d5f4e3")
+			(uuid "83201800-ffe9-4074-82c9-b34b5e0d15ab")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15393,7 +15393,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d878c316-e62c-4a69-98a8-8df1c16786e0")
+			(uuid "45d69b08-f9f2-4717-afab-1224e28948e7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15511,13 +15511,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "99c922b6-4915-4789-9929-772cf16b9262")
-		(at -37.185 -177.395)
+		(at -74.95 -199.575)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C40"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "1c39267d-7756-4e06-aa01-28672fc8af0f")
+			(uuid "c0436b7e-3828-430b-bebc-a4f6b63cb966")
 			(effects
 				(font
 					(size 1 1)
@@ -15528,7 +15528,7 @@
 		(property "Value" "15000pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "6b66cf25-f64e-4167-b814-06a9f11439a9")
+			(uuid "57720b3e-3c7a-4da8-a59b-88738b118073")
 			(effects
 				(font
 					(size 1 1)
@@ -15540,7 +15540,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e80c7ad5-b797-4d67-bc03-294bb8ce62ef")
+			(uuid "16e4cac7-4f57-44b3-a9d9-2acc1ccc571c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15551,7 +15551,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4811e27a-cd7b-423e-884a-9bf7df6b14c4")
+			(uuid "bcf11855-4a5e-4151-93e2-0d7ab2dd702a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15691,13 +15691,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "99d0a006-311e-44c5-bc70-4aefc1d4954e")
-		(at -10.445 -180.295)
+		(at -48.21 -202.475)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C18"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "49b10c45-6742-4e6a-ba73-aa8569fde6c5")
+			(uuid "135bfd29-3e55-4de7-bcbb-688952c62192")
 			(effects
 				(font
 					(size 1 1)
@@ -15708,7 +15708,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "1276e108-0071-4fc2-a139-b8a875bbf209")
+			(uuid "7853df25-e3c9-45c2-a644-a4cf04fed4eb")
 			(effects
 				(font
 					(size 1 1)
@@ -15720,7 +15720,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8bd26e36-e83f-43f2-95b2-4de000edfb76")
+			(uuid "6e56e3c1-f21e-43ff-bd8a-99e1e57ad629")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15731,7 +15731,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f95ad52f-a1e6-4d81-861d-cb0d113d343c")
+			(uuid "b6bc4ac6-4bca-40cf-b80b-143150b8825f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15849,13 +15849,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9c44c940-4be8-4077-9f55-95dba04439f4")
-		(at 3.985 -180.295)
+		(at -33.78 -202.475)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C70"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "755575ce-5e0a-4445-9127-de01777987f7")
+			(uuid "54ca8743-0682-4182-b444-d754ba142455")
 			(effects
 				(font
 					(size 1 1)
@@ -15866,7 +15866,7 @@
 		(property "Value" "100nF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "886d2fd2-c800-4183-8e96-abce5bde7aca")
+			(uuid "c9eb6d22-52b8-4611-95cc-223707985121")
 			(effects
 				(font
 					(size 1 1)
@@ -15878,7 +15878,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fcff8f6c-2b35-4f69-bb1f-61a6f30cba97")
+			(uuid "2df14755-2a24-4983-a1c2-98ad7bd3d927")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15889,7 +15889,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0594a869-20eb-44fb-bf35-438388d2614f")
+			(uuid "8763794f-a1f3-4612-a16f-e4e0ec5d25e7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16007,13 +16007,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9cf85e16-32b7-4bd9-b2de-004a8dc06bdd")
-		(at 18.265 -168.825)
+		(at -19.5 -191.005)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R43"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "595c4e1a-3455-4416-ba10-e7919105dd29")
+			(uuid "f3accd1c-5990-4747-b12f-98029326f9c1")
 			(effects
 				(font
 					(size 1 1)
@@ -16024,7 +16024,7 @@
 		(property "Value" "10K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "f547a650-374b-4474-8ac9-59928878c2b3")
+			(uuid "6f0b5a19-6b7b-4f91-907b-cd59bc96de04")
 			(effects
 				(font
 					(size 1 1)
@@ -16036,7 +16036,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "93a2b419-7966-44fe-a2e4-18d94ff72af4")
+			(uuid "80ba23fc-48ca-49ca-be81-b791c2ff4140")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16047,7 +16047,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6d163f5f-2721-4cbf-a458-0d2aa36cfb41")
+			(uuid "c667b012-c9a9-4d44-8cea-3d5321e47ca7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16164,13 +16164,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9e382028-8acc-40ff-9f36-092af02e7bf3")
-		(at 27.765 -177.675)
+		(at -10 -199.855)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R62"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "db0995fa-cec1-451b-9a5a-71386355d447")
+			(uuid "d3e3263d-2b33-4171-bdb9-d0e86787b9d6")
 			(effects
 				(font
 					(size 1 1)
@@ -16181,7 +16181,7 @@
 		(property "Value" "6.6K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "be7e5b06-0d1e-49df-a400-6c642cf045b4")
+			(uuid "db70d7ef-f0c7-4b7c-ae4e-1c4e49a9dde5")
 			(effects
 				(font
 					(size 1 1)
@@ -16193,7 +16193,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4194b487-2c3f-41f3-884a-33124960eb11")
+			(uuid "ea931323-b5d5-4827-b2d9-4e4b876abbb0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16204,7 +16204,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "11633c6e-cf26-4c88-9200-883807b6caef")
+			(uuid "cb2607aa-a487-4653-aff6-8f2c07f57325")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16479,13 +16479,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9ebb002b-612c-45c5-9ebe-433e9eb603bf")
-		(at -5.635 -171.265)
+		(at -43.4 -193.445)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C42"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "f5edbbf8-b3bc-4e17-a664-b532cf9bf45b")
+			(uuid "5f807008-49e1-4843-8867-9b891c8e36bc")
 			(effects
 				(font
 					(size 1 1)
@@ -16496,7 +16496,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "6bf66245-4f1b-4c72-8b6f-c28ffbee6c55")
+			(uuid "449c3c82-c52b-4505-bb50-657559d32216")
 			(effects
 				(font
 					(size 1 1)
@@ -16508,7 +16508,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b5fe9ade-353a-42bb-b7c1-d2136e81cb26")
+			(uuid "efa78866-66f3-4036-b21f-ea513c62971f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16519,7 +16519,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6b83a7c5-61d3-4808-91e7-e3d43b4672ca")
+			(uuid "2355dd3e-af3b-4b62-bb45-b58e81e97a82")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16637,13 +16637,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a3de72a6-17fe-4f05-9687-256d0062c96d")
-		(at -0.825 -195.345)
+		(at -38.59 -217.525)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C44"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "13fea632-ab14-4441-a152-8984d28be489")
+			(uuid "7cb23de1-1982-465b-a06e-500d14a87fac")
 			(effects
 				(font
 					(size 1 1)
@@ -16654,7 +16654,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "d62fa36c-26e6-4c34-8882-1207c388f4e8")
+			(uuid "ba5b9387-8a70-4278-b6f2-b7f73d776d2a")
 			(effects
 				(font
 					(size 1 1)
@@ -16666,7 +16666,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a04c18f0-9bdf-4825-9736-8e9db226aa74")
+			(uuid "f8a70cde-09ae-46ee-893e-ae60076a2070")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16677,7 +16677,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2430a4da-bb24-4c54-aad1-1e8bf2165985")
+			(uuid "87c655b4-98e6-46b3-90d4-448eea329327")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16953,13 +16953,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "a842c3b7-5068-4ace-99cb-98e82da3e80e")
-		(at -37.185 -170.295)
+		(at -74.95 -192.475)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C48"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "fd477764-9af8-461c-91f8-093beaf2add5")
+			(uuid "4cd0c208-2796-4d5e-a647-5e71f824b683")
 			(effects
 				(font
 					(size 1 1)
@@ -16970,7 +16970,7 @@
 		(property "Value" "1000pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "6817c777-01a6-472d-a7f6-436943878689")
+			(uuid "d96e0211-8b5a-44a1-bdf3-55f2dea72416")
 			(effects
 				(font
 					(size 1 1)
@@ -16982,7 +16982,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e7840559-91b1-4cf0-8622-8135d5ed4d8b")
+			(uuid "4b6c5901-4dce-4e7d-86f7-349a9f04316b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16993,7 +16993,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "796efdb0-652d-4ef0-8200-30d5b4967592")
+			(uuid "1f959495-5047-435c-a243-76d63c9fe11a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17133,7 +17133,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "aa2fccf1-c08a-4b7f-8a27-3fd6c0d69ced")
-		(at 224.62 -150.59)
+		(at 81.115 -173.7275)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R38"
@@ -17291,13 +17291,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "abaf480c-68a9-42a1-b307-3bd231fb0c62")
-		(at 27.765 -183.575)
+		(at -10 -205.755)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R60"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "72454b95-0190-49f2-b7db-d10dd2133d6c")
+			(uuid "7be62899-968b-41b6-9ed6-c4da8ee49462")
 			(effects
 				(font
 					(size 1 1)
@@ -17308,7 +17308,7 @@
 		(property "Value" "6.6K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "c5b30ec0-dda0-49a3-a4eb-a911bffb7759")
+			(uuid "af0942d3-de50-4621-bbd4-d2a3fa8c0e7a")
 			(effects
 				(font
 					(size 1 1)
@@ -17320,7 +17320,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6be13e90-4dd6-4f86-a41b-4aa1cf4e0cc1")
+			(uuid "418f961b-50f5-4e6a-b71d-822e9d27df04")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17331,7 +17331,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "55ba90c8-5816-441a-8165-626256aefd00")
+			(uuid "0ca63efb-a713-4971-b458-f3d3cc8c1a0b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17448,13 +17448,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "b306be53-d870-4777-bf72-1f601713666c")
-		(at -28.635 -170.295)
+		(at -66.4 -192.475)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C65"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "be380b77-1c58-4859-bdb6-be5b98ea058a")
+			(uuid "ffe8027d-3dc1-4d85-a225-631c31c0b326")
 			(effects
 				(font
 					(size 1 1)
@@ -17465,7 +17465,7 @@
 		(property "Value" "1500pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "676f9451-0eaa-43cd-99b5-9f037f92850f")
+			(uuid "50a5a9ce-6d82-4a2d-b529-f6c61a75ae2b")
 			(effects
 				(font
 					(size 1 1)
@@ -17477,7 +17477,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "272c58c5-dc7c-4b3f-a09d-2017ffc7adc4")
+			(uuid "57b5caad-8da4-4401-8932-24ff9cd1d0c0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17488,7 +17488,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8386f594-abb5-41e0-854f-a6ed4a743f7f")
+			(uuid "d08aa144-20d5-48d3-b264-0d81014ffb60")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17628,13 +17628,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b54a0851-a02e-47ca-a0a5-0de2e5db769a")
-		(at -10.445 -174.275)
+		(at -48.21 -196.455)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C20"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "19999e2b-5bd0-4802-ae55-62e8303f6652")
+			(uuid "46cdf0a4-9c56-4c2c-b29f-5dc625b81d38")
 			(effects
 				(font
 					(size 1 1)
@@ -17645,7 +17645,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "61b6f6b9-9f4f-438d-b696-dc730a085c23")
+			(uuid "81bfb6b7-72fd-4c07-9694-ea7bccb10952")
 			(effects
 				(font
 					(size 1 1)
@@ -17657,7 +17657,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d94e088-c81b-440d-ad8e-636cd47091b3")
+			(uuid "d7b74b6f-82bf-4ebe-9ee5-88147594f63a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17668,7 +17668,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84506987-dafb-456e-a311-de8ccb6024a1")
+			(uuid "743dadd7-0a70-47fd-8a3f-8f1a84577ecf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17944,13 +17944,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b8f8fcc8-396a-4c39-ba7f-1b59f607e043")
-		(at -10.445 -168.255)
+		(at -48.21 -190.435)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C23"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "44a2abb0-9aff-4ca7-9106-8a70da87b3a1")
+			(uuid "f2f222b0-51ae-4d03-af47-79a4e60a3352")
 			(effects
 				(font
 					(size 1 1)
@@ -17961,7 +17961,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "5aa82049-828c-486e-8e09-143a5e36d303")
+			(uuid "370692d0-ccfe-4f85-8969-8e9b586ede15")
 			(effects
 				(font
 					(size 1 1)
@@ -17973,7 +17973,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd23b0de-58b3-4ebf-bd0a-b9ec7d7c51b2")
+			(uuid "e6ab3efd-42ac-4d2e-9be8-dbe69de2d343")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17984,7 +17984,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "06063fc8-3849-47d6-9de8-de678a65b1b6")
+			(uuid "a6fff675-1935-4f7f-920e-48fca07f8080")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18102,13 +18102,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b9a2d41b-b47e-464b-93b8-26c991b9c79b")
-		(at 8.765 -195.375)
+		(at -29 -217.555)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "39202646-c0a3-417a-8d06-62f4cebac334")
+			(uuid "eea59e17-9b2e-4faa-8930-4fba3207c590")
 			(effects
 				(font
 					(size 1 1)
@@ -18119,7 +18119,7 @@
 		(property "Value" "10K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "eee6c73d-a7aa-4bd8-87ec-205530e94581")
+			(uuid "57030a01-4a69-4777-b8b1-95c501124921")
 			(effects
 				(font
 					(size 1 1)
@@ -18131,7 +18131,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "194e5039-5620-4673-ba58-7f3a84ff9c04")
+			(uuid "eeab9761-a235-4781-9226-e5736c17ea71")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18142,7 +18142,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "785f7778-dc64-4b96-b05d-cb77d03101c5")
+			(uuid "32ea4f2c-f875-4302-b4ec-0121782507bd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18260,13 +18260,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "bb364546-bf49-4144-b8b9-2b814574ec39")
-		(at 3.985 -189.325)
+		(at -33.78 -211.505)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C61"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "a87d3bfe-66fa-4f81-be3d-cdc4f1ea5b63")
+			(uuid "208d4527-3b95-45a8-9580-f7fb22f37809")
 			(effects
 				(font
 					(size 1 1)
@@ -18277,7 +18277,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "85c3462f-871c-43ed-b116-d4d11bfc9116")
+			(uuid "d6d8ac2d-bb81-4985-8a66-cc84ef85c139")
 			(effects
 				(font
 					(size 1 1)
@@ -18289,7 +18289,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8b783fd1-1666-4183-9939-e0a89288587e")
+			(uuid "11fd4d9b-a6d7-4355-950e-6ce669613ea7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18300,7 +18300,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d704ded8-dc1c-4d79-a5fb-50e0f496da81")
+			(uuid "bff58a4f-a101-4061-a540-d82effdf089c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18418,7 +18418,7 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "bc36d63b-aa15-45b1-a706-b3011268b949")
-		(at 242.42 -139.13375 180)
+		(at 98.915 -162.27125 180)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U8"
@@ -18806,7 +18806,7 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "bc7c4f86-7f71-487b-bcf2-b1894fc80534")
-		(at 228.02 -146.1225)
+		(at 84.515 -169.26)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U3"
@@ -19194,7 +19194,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "bccaf19a-431a-440a-9b70-771e4e1bd664")
-		(at 229.02 -150.58 180)
+		(at 85.515 -173.7175 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R39"
@@ -19352,13 +19352,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "bff5e934-b024-4be0-a6bb-514f16f0efd6")
-		(at -5.635 -189.325)
+		(at -43.4 -211.505)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C27"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "ac32ace6-c617-47a8-9cd4-ba61fa6fe6a6")
+			(uuid "9afe34fe-2bed-4e31-9fa0-e84385b330c3")
 			(effects
 				(font
 					(size 1 1)
@@ -19369,7 +19369,7 @@
 		(property "Value" "270pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "2b81b968-a9f5-440e-95b6-4f8102d9a20f")
+			(uuid "1167d9a2-9ff1-47f0-8caa-bf0be9d7c4ca")
 			(effects
 				(font
 					(size 1 1)
@@ -19381,7 +19381,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1bf2b00a-e186-412a-a874-1f4b51f15091")
+			(uuid "445ea2a5-fa2e-4b3e-9c8d-8900e5b432f4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19392,7 +19392,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "08f583c5-7d26-4c32-98cc-b4d73b9623e5")
+			(uuid "bc258fa6-9ac9-4d2f-8830-28aab7c6ed28")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19510,13 +19510,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "c072be4a-199c-43e8-9d82-eb683ad2f0c2")
-		(at -28.635 -163.195)
+		(at -66.4 -185.375)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C68"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "7684ad21-f34b-4b73-a528-dbedbf0c1adb")
+			(uuid "9bfbf46f-ff81-44d7-ba94-5eb993358406")
 			(effects
 				(font
 					(size 1 1)
@@ -19527,7 +19527,7 @@
 		(property "Value" "4700pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "ed12fc66-37ee-4e0c-921a-70f8fd9cf88d")
+			(uuid "70d26e77-c1ba-42ea-8e84-7405f0aa589f")
 			(effects
 				(font
 					(size 1 1)
@@ -19539,7 +19539,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3a321342-6169-407f-9824-dacb5bbe02dc")
+			(uuid "a35237ea-a06f-410c-80db-5f6318019c4f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19550,7 +19550,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7979fa54-f893-4622-acd0-0b9cb6e8b6c4")
+			(uuid "2b8ceedb-58a5-4139-874b-49d1999c24b4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19690,13 +19690,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "c211d865-c84b-44b0-bd14-c012de80acd7")
-		(at -37.185 -173.845)
+		(at -74.95 -196.025)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C41"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "2f89dceb-293e-4609-9671-7e2f3e70838a")
+			(uuid "e76c1fd5-6bad-4dfa-b4b3-061db29d6e08")
 			(effects
 				(font
 					(size 1 1)
@@ -19707,7 +19707,7 @@
 		(property "Value" "4700pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "b146a12f-8978-4751-92b2-cbfad513f1dd")
+			(uuid "2e89fb54-c643-478e-88c1-b5c77abe8da3")
 			(effects
 				(font
 					(size 1 1)
@@ -19719,7 +19719,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e895440-b71f-477b-ba9e-83528df31b85")
+			(uuid "51486dc1-6174-4c27-9b0d-80f52e388e83")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19730,7 +19730,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd5d9ded-9f7e-43fd-b197-8b3f139caf7b")
+			(uuid "6852c88c-a643-415c-89fc-ec6b9934e26c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19870,13 +19870,13 @@
 	(footprint "Diode_THT:D_5W_P12.70mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c3b90045-c2e8-44b3-83fb-9e2ec678f89e")
-		(at 24.615 -207.405)
+		(at -53.24 -238.98)
 		(descr "Diode, 5W series, Axial, Horizontal, pin pitch=12.7mm, length*diameter=8.9*3.7mm^2, http://www.diodes.com/_files/packages/8686949.gif")
 		(tags "Diode 5W series Axial Horizontal pin pitch 12.7mm  length 8.9mm diameter 3.7mm")
 		(property "Reference" "D4"
 			(at 6.35 -2.97 0)
 			(layer "F.SilkS")
-			(uuid "0310bf19-ef98-4588-a5d5-bd1877de0044")
+			(uuid "809bd97f-1e05-412d-8fa9-c251fd02f50e")
 			(effects
 				(font
 					(size 1 1)
@@ -19887,7 +19887,7 @@
 		(property "Value" "D"
 			(at 6.35 2.97 0)
 			(layer "F.Fab")
-			(uuid "a90267fb-6b74-46cb-a159-e4cd5fdeb182")
+			(uuid "34407364-f923-49a2-a9f4-8bf4018277ec")
 			(effects
 				(font
 					(size 1 1)
@@ -19899,7 +19899,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5c85e067-0567-45a3-844b-d05d7f7ea939")
+			(uuid "49bbdebe-9551-4fb2-aa56-ae14afb6f6e2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19910,7 +19910,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0bab15d0-41a8-40af-a6cb-fb0080e9d768")
+			(uuid "a5e5ea92-f3ff-448c-9b71-d6ea136fe509")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20172,13 +20172,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "c3e2a3b7-57f2-43bc-8c94-6dc78dfcc78d")
-		(at -0.825 -174.275)
+		(at -38.59 -196.455)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C52"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "dfab55ac-13e2-4692-b534-d95f406f0270")
+			(uuid "78cfeebe-ad0e-46c7-b346-c2844d628662")
 			(effects
 				(font
 					(size 1 1)
@@ -20189,7 +20189,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "907ca836-0792-46b7-b477-54f0ebbb552e")
+			(uuid "c4e02866-0106-437e-a5f7-a569834d660b")
 			(effects
 				(font
 					(size 1 1)
@@ -20201,7 +20201,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "65ecc7e9-5bea-42d1-ae27-b36010ca36ef")
+			(uuid "01d1dda8-5766-49d2-a755-dc8d7b0e204e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20212,7 +20212,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9490c037-cbac-4834-b649-e16cda08e60a")
+			(uuid "228659bf-bd46-412f-9b35-93c80bc08ac3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20488,7 +20488,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cacb0e10-6984-488d-9105-f01ddc27b8f5")
-		(at 221.76 -133.5)
+		(at 78.255 -156.6375)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R42"
@@ -20646,13 +20646,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cb96b446-4e76-4d51-a111-047ce583bc67")
-		(at -5.635 -177.285)
+		(at -43.4 -199.465)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C34"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "a2196f5d-8653-4ff8-9d3b-eef451b3a961")
+			(uuid "3f7adddf-d918-4210-a0e6-9df204ab860f")
 			(effects
 				(font
 					(size 1 1)
@@ -20663,7 +20663,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "2c37a800-7988-4267-8917-5189023a42a5")
+			(uuid "b6ec86ae-db81-4861-a00b-38ba432d31a7")
 			(effects
 				(font
 					(size 1 1)
@@ -20675,7 +20675,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c9ef0c7b-68f4-497d-ba02-4d6ed0a4c2eb")
+			(uuid "ff4e130a-8a32-4318-a353-62c542e84828")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20686,7 +20686,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "148e8b8c-1257-482d-b4d8-35d303ea9f7d")
+			(uuid "bc20ce87-d4e1-4594-b4ab-d596be38ad8a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20804,13 +20804,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cbee5cd7-c5fd-4f38-8dba-c46c218d4578")
-		(at -15.255 -195.345)
+		(at -53.02 -217.525)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C1"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "4247ec0f-e767-4aba-ae5a-280194f4ce36")
+			(uuid "c051e578-e8d9-4d77-a6ea-dd9d915df331")
 			(effects
 				(font
 					(size 1 1)
@@ -20821,7 +20821,7 @@
 		(property "Value" "100n"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "a4eaf849-fc3c-44fc-a5ea-fb481b248ea2")
+			(uuid "216f254e-78b3-4695-ac2b-99752d0c910d")
 			(effects
 				(font
 					(size 1 1)
@@ -20833,7 +20833,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e77eaa0d-56a5-4fa3-9073-20615ec44418")
+			(uuid "ecd76b6d-ea4e-4993-9dfc-f26acb166f20")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20844,7 +20844,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f2e5646-39c5-4c08-9a94-367d8d4270fe")
+			(uuid "838d5c09-5eba-48de-affd-a93f70366723")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20962,7 +20962,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cc91fb55-d82e-49f5-8596-2b991e182b4d")
-		(at 217.36 -144.18 90)
+		(at 73.855 -167.3175 90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R37"
@@ -21120,13 +21120,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cccfb532-0307-45b5-9d5b-7505e2ca4fed")
-		(at -5.635 -183.305)
+		(at -43.4 -205.485)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C29"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "7feaf283-75a6-4ddc-8267-3a3f51f53628")
+			(uuid "8b8259c1-eaad-44be-90e9-891d593ba9fe")
 			(effects
 				(font
 					(size 1 1)
@@ -21137,7 +21137,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "68788e17-721f-434b-92dd-b630e1666753")
+			(uuid "1644365c-1d76-47e2-ab5d-9918c539c73d")
 			(effects
 				(font
 					(size 1 1)
@@ -21149,7 +21149,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "29cda01f-6dfb-49ab-a288-3968dab6f472")
+			(uuid "40c78c4d-ac87-4eac-9dda-a40a6a79561f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21160,7 +21160,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b0592ac2-a90d-4c64-ab1c-9844be29b2d9")
+			(uuid "7f87d449-5e96-45f1-b75a-b9e6e3d5ed71")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21278,13 +21278,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cf85bd9b-45ff-434e-82d5-ad8934b74b33")
-		(at -0.825 -192.335)
+		(at -38.59 -214.515)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C45"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "67cd8491-f3f0-405c-af34-92ebd2eb632e")
+			(uuid "37a98c8a-c194-43ba-9eda-d2f9a542883a")
 			(effects
 				(font
 					(size 1 1)
@@ -21295,7 +21295,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "50258898-a88f-4af4-8277-41533dad3123")
+			(uuid "d46243b2-bceb-4452-9547-d3541e025eea")
 			(effects
 				(font
 					(size 1 1)
@@ -21307,7 +21307,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1f576c87-0956-4da4-b613-20e01b3d5745")
+			(uuid "176e88a5-0ff8-4482-8921-779d3e3db20c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21318,7 +21318,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c705e4b4-5e1f-4133-8821-49d64f2b1e99")
+			(uuid "6cd4515d-ebc7-44a4-a846-4eee81787598")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21436,13 +21436,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "d2f74a4a-1429-4326-b27f-6cd2c28095f3")
-		(at 8.765 -180.625)
+		(at -29 -202.805)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R19"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "8ea5988d-9d91-4f41-974e-0a07bdada964")
+			(uuid "db005166-f60c-4a41-953f-58925434f8ee")
 			(effects
 				(font
 					(size 1 1)
@@ -21453,7 +21453,7 @@
 		(property "Value" "220"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "fdc5df8c-437d-4ec7-9d8e-e7d373820b74")
+			(uuid "6176889c-6cd4-4e90-9870-4de5664ff80c")
 			(effects
 				(font
 					(size 1 1)
@@ -21465,7 +21465,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "617d8173-db05-4626-865d-8f79c5fa1765")
+			(uuid "75eff682-80ff-4859-b408-18fd14eec96c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21476,7 +21476,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d845a47b-b462-4767-b7ca-a333aea1100e")
+			(uuid "05d7f9d4-3024-4480-a225-cc951fb1bc98")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21594,13 +21594,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "d7253ea8-f991-4ca4-9cdf-5df9b9ac4358")
-		(at -37.185 -159.645)
+		(at -74.95 -181.825)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C59"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "5ae61eb3-e036-46df-a120-39b1602a1ebb")
+			(uuid "506e5088-4764-4c4d-a3e2-b6b07d80936e")
 			(effects
 				(font
 					(size 1 1)
@@ -21611,7 +21611,7 @@
 		(property "Value" "1500pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "0df9c0e3-6687-4e62-b865-742ebfdfc77c")
+			(uuid "3ca1e851-4e27-4867-95b8-7216ca783356")
 			(effects
 				(font
 					(size 1 1)
@@ -21623,7 +21623,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f9679100-3344-4ff7-948f-7ee58160baea")
+			(uuid "df6688bd-eeb8-4878-a67a-8059685eb3f7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21634,7 +21634,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f2b0f0d-47c7-4149-836c-bd0474f4d47c")
+			(uuid "4e9cd9fd-f79b-483a-a3c8-97248645ee01")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21932,13 +21932,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "dc3fced4-9110-4080-b9cd-df256ad5cb2e")
-		(at -45.735 -163.195)
+		(at -83.5 -185.375)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C35"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "57fbcd4a-ff4a-4b17-93ef-2fbe96be0840")
+			(uuid "880f4ec2-62b7-44a2-bde0-b1be33b1f330")
 			(effects
 				(font
 					(size 1 1)
@@ -21949,7 +21949,7 @@
 		(property "Value" "4700pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "c8a39f68-f0ae-4f03-8899-99f47482ca20")
+			(uuid "30b12a0c-26af-4840-98a6-c2422473e3b2")
 			(effects
 				(font
 					(size 1 1)
@@ -21961,7 +21961,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e3a82aa8-358f-4182-8c9a-fd095f50807b")
+			(uuid "b39efb52-5a62-4da4-9324-481219d4180c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21972,7 +21972,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "25a575a4-3ff1-42b1-a1c3-8bc22eb25be7")
+			(uuid "5c27fa72-4ea1-4392-8f3c-b46f0927b8f3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22112,13 +22112,13 @@
 	(footprint "Package_DIP:DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "df4f10d9-d733-4659-be7b-fd60df3358a6")
-		(at -7.185 -164.705)
+		(at -44.95 -186.885)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U1"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "f9406e61-65e5-43be-b4f3-b6169737f6f1")
+			(uuid "a1e93c42-398b-481d-b84a-ea46a20db6df")
 			(effects
 				(font
 					(size 1 1)
@@ -22129,7 +22129,7 @@
 		(property "Value" "ICM7555xP"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "26c6115c-cdf2-4708-b015-d2678a0fa62d")
+			(uuid "89e284c7-0410-451b-9623-b88567d8cd4c")
 			(effects
 				(font
 					(size 1 1)
@@ -22141,7 +22141,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0fbdfadb-8771-4180-9447-57239f8f44fa")
+			(uuid "80f0c52a-f192-478d-9869-8354e49a02b8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22152,7 +22152,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ae6f44c7-abb1-4cc2-ad9e-887062e35c83")
+			(uuid "e1eeb38e-4704-4293-8e92-fdab985e3bf5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22317,7 +22317,7 @@
 			)
 		)
 		(point
-			(at -3.375 -160.895)
+			(at -41.14 -183.075)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "e268a98f-93cc-404d-8ac1-f0b6c12e29bd")
@@ -22585,7 +22585,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "e19c012b-fea0-460f-accb-47e83db3293e")
-		(at 222.61 -143.0725 90)
+		(at 79.105 -166.21 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C7"
@@ -22743,13 +22743,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "e1eed195-b4a4-427d-b721-f61fa7f48a3f")
-		(at -45.735 -173.845)
+		(at -83.5 -196.025)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C31"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "3be409ef-9d46-4f28-ad7d-3d97b8fe9388")
+			(uuid "9ab088d6-27a1-4eda-86e8-4a535ff7e826")
 			(effects
 				(font
 					(size 1 1)
@@ -22760,7 +22760,7 @@
 		(property "Value" "2200pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "018cfac0-0df7-4899-8d8f-d46aed252c2d")
+			(uuid "0aea8522-c696-4d1a-aa14-3357b0bde9ab")
 			(effects
 				(font
 					(size 1 1)
@@ -22772,7 +22772,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1b4e3d62-b04f-430b-b581-f3d0ad8c64bc")
+			(uuid "90f10a63-752b-4d65-b6f9-de39e1f84c6c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22783,7 +22783,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "610e3544-e8e8-4b21-a5ca-5a0274241b2d")
+			(uuid "fe171487-6536-4d4a-9ec7-cc53817d1103")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22923,13 +22923,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "e235ceba-d3a6-4141-aeae-88f8d7101509")
-		(at 8.765 -192.425)
+		(at -29 -214.605)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R2"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "d5f5b291-aa42-4b85-9ee5-1bde32633434")
+			(uuid "6613c5eb-3d8e-4644-a51e-deaa3fea5c7a")
 			(effects
 				(font
 					(size 1 1)
@@ -22940,7 +22940,7 @@
 		(property "Value" "100"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "a196404d-61e2-48cc-aced-058e3e087518")
+			(uuid "a4f24877-1368-4a44-987a-2641fc679cd2")
 			(effects
 				(font
 					(size 1 1)
@@ -22952,7 +22952,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a3648e54-de6a-420c-bcd7-82a5f156ef36")
+			(uuid "02623f7b-4446-41d3-bba7-05b7b30eb035")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22963,7 +22963,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "874457c4-72a4-4549-a2c8-48ea64b0e17a")
+			(uuid "7133e688-0054-41b5-b02e-9ec828105040")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23081,7 +23081,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "e2d17368-d18e-4546-888b-8873c06def02")
-		(at 221.79 -135.95)
+		(at 78.285 -159.0875)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R41"
@@ -23556,13 +23556,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "e597551a-f9e6-4ed5-8b91-82ab274cd766")
-		(at -28.635 -173.845)
+		(at -66.4 -196.025)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C64"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "05eba89f-997e-4478-810e-5e48a41b6a63")
+			(uuid "bc304abd-b5e9-49f4-9d92-e2f2a2118766")
 			(effects
 				(font
 					(size 1 1)
@@ -23573,7 +23573,7 @@
 		(property "Value" "2200pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "54cc3a96-416d-4c7e-a643-e763b7c15825")
+			(uuid "4dc8d013-06c5-404b-a991-f5dc6cd262aa")
 			(effects
 				(font
 					(size 1 1)
@@ -23585,7 +23585,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0267a4d5-1ea8-48b8-838c-ee6d2720afd5")
+			(uuid "cb35a0f7-a6f9-42a0-a202-6f571d6d8817")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23596,7 +23596,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "55350879-14f3-4d06-bfd7-0cca0052b8a8")
+			(uuid "df67c092-16d2-471c-b2c7-572fdf0969fd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23736,7 +23736,7 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "e6a98711-ddfc-4ea7-bb08-463ed09ef141")
-		(at 248.14 -149.8425)
+		(at 104.635 -172.98)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U7"
@@ -24124,13 +24124,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "e8056659-6314-4112-85c7-40d95489f10d")
-		(at 3.985 -195.345)
+		(at -33.78 -217.525)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C56"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "bb965e05-3467-4595-bcd3-17926e393bc5")
+			(uuid "a5100193-3ee9-445c-8503-cf8480f30653")
 			(effects
 				(font
 					(size 1 1)
@@ -24141,7 +24141,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "33318910-0d4b-4d19-a1c6-37bd8e09a59b")
+			(uuid "624bff21-0570-40b3-a547-5ddb7734886e")
 			(effects
 				(font
 					(size 1 1)
@@ -24153,7 +24153,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "177ebc43-1ebd-4841-a6a5-53bd4d9b8138")
+			(uuid "5d672c3a-476c-4ff1-beb6-99944634a1bc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24164,7 +24164,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e1a01eb7-3b9a-4983-a3c4-4656bc4d5b29")
+			(uuid "0eb55123-0eb5-4b83-afc1-8930404b4431")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24282,13 +24282,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "ebad9f8a-d467-4222-a799-4fcfd6875cce")
-		(at -37.185 -163.195)
+		(at -74.95 -185.375)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C58"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "fa052ba7-9ebd-4ab7-9a17-998525bfa29d")
+			(uuid "f9d1e14e-b299-434c-8202-cb3282cd16f7")
 			(effects
 				(font
 					(size 1 1)
@@ -24299,7 +24299,7 @@
 		(property "Value" "2200pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "bc0428a8-6042-4cf6-b8b3-fdaa689180fd")
+			(uuid "70f2399c-4320-4c3c-a93a-ddc0c8ab5ab3")
 			(effects
 				(font
 					(size 1 1)
@@ -24311,7 +24311,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a33d9a4-bb9f-454b-ab35-9963fc3190d8")
+			(uuid "c83ecaa2-6b55-4578-b0c4-1484a5fff48c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24322,7 +24322,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fe513c79-78cc-494f-a927-ca5306454b94")
+			(uuid "ba628c2a-9bcd-41bb-85c3-e00674a895d0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24462,13 +24462,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "edbc8323-472c-49a2-b7fe-41bf7c7b0e1c")
-		(at -0.825 -180.295)
+		(at -38.59 -202.475)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C50"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "22887e06-e241-41c2-bee7-a797e1894a45")
+			(uuid "a9ee49c6-d0ea-417e-84cd-98532c9066f4")
 			(effects
 				(font
 					(size 1 1)
@@ -24479,7 +24479,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "a66ffd03-0fb9-420c-a183-ab53640ebe35")
+			(uuid "e2637267-9ff5-4e69-92fc-c32c9a19c4ff")
 			(effects
 				(font
 					(size 1 1)
@@ -24491,7 +24491,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "30141558-4369-4b71-89e3-e0e1738db687")
+			(uuid "f3816ab9-3e06-49f0-9a9a-95f5024b7907")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24502,7 +24502,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "93c1eab0-98c2-4c19-9edd-194d26cba9d8")
+			(uuid "c3b6c81d-515d-463a-a8c4-d0c0aa7fede7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24620,7 +24620,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "eea74b64-b933-48b4-a744-7a58bd83985d")
-		(at 155.79 -163.87 180)
+		(at 160.205 -163.825 180)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J5"
@@ -25200,13 +25200,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f5973ab7-0314-4406-b187-c92507866107")
-		(at 3.985 -183.305)
+		(at -33.78 -205.485)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C69"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "2cc3ddf2-0667-4166-aac0-5c92ee099661")
+			(uuid "b576b9f2-525c-4c07-aba2-4d53464ddca6")
 			(effects
 				(font
 					(size 1 1)
@@ -25217,7 +25217,7 @@
 		(property "Value" "180pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "7779229c-0669-4a0f-ba8c-5b10daf3b399")
+			(uuid "f341fbc5-5199-4d74-97a0-82d756d9ef3d")
 			(effects
 				(font
 					(size 1 1)
@@ -25229,7 +25229,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3e788899-d1dd-4d8e-a6a4-bd287e9a1652")
+			(uuid "66906544-d73c-4777-bb9a-9aa9be10cbf7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25240,7 +25240,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "816d2789-98f0-418a-a99e-082b3323ad16")
+			(uuid "8784dfb9-5c00-4451-82d7-6b1a50fb0616")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25358,7 +25358,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f653f9e5-537c-4117-9369-4c32d4f2ed0f")
-		(at 242.13 -143.32625 180)
+		(at 98.625 -166.46375 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R51"
@@ -25516,13 +25516,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f6ad4d3f-bd09-4dc4-a6b2-033f5e11534d")
-		(at -10.445 -177.285)
+		(at -48.21 -199.465)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C19"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "4f60caf8-469e-4a6e-aa2f-6a5d69a29c02")
+			(uuid "a7f0e86e-463f-41e9-bd79-3a4313ab9cef")
 			(effects
 				(font
 					(size 1 1)
@@ -25533,7 +25533,7 @@
 		(property "Value" "22pF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "8732ea09-c1dc-4a98-be37-d0fb85dc5b1c")
+			(uuid "f074de52-919b-4d21-a5bd-329ad675f3c2")
 			(effects
 				(font
 					(size 1 1)
@@ -25545,7 +25545,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6c242282-0224-4d71-82d5-259d2660dec3")
+			(uuid "20ce91ff-95b4-4603-97b3-040d5e5c6fdf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25556,7 +25556,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "338ba39f-6639-4c79-8182-a7a9a40f7327")
+			(uuid "98f1fe43-0356-47ca-9646-033472cf73da")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25674,13 +25674,13 @@
 	(footprint "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
 		(layer "F.Cu")
 		(uuid "f78ff439-d444-4634-bab8-1cd4ad1d0a07")
-		(at -59.455 -192.175)
+		(at -97.22 -214.355)
 		(descr "113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf")
 		(tags "Potentiometer vertical Alps RK09K RK09D Single Snapin")
 		(property "Reference" "RRel1"
 			(at 6.05 -5.15 0)
 			(layer "F.SilkS")
-			(uuid "8bd1b42e-889b-4372-bdcd-6c3376ccb449")
+			(uuid "52da6a2f-1c1d-4d06-8030-0fc6f3605062")
 			(effects
 				(font
 					(size 1 1)
@@ -25691,7 +25691,7 @@
 		(property "Value" "R_Potentiometer 100k"
 			(at 6.05 10.15 0)
 			(layer "F.Fab")
-			(uuid "d15704e3-61e4-4430-9e5b-050a1e8954b5")
+			(uuid "278e08c5-f6b1-4e27-b910-c12dc22b201c")
 			(effects
 				(font
 					(size 1 1)
@@ -25704,7 +25704,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "90fa35f7-a83e-45cd-89d8-11704b864180")
+			(uuid "9bdb26cc-ba8a-4a37-9bf9-83cfbf63165d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25717,7 +25717,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bac0ad06-a257-4641-964f-1ca6a6be4375")
+			(uuid "c770a8b2-659a-442b-97ed-d66c7e80ada2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26035,13 +26035,13 @@
 	(footprint "Diode_THT:D_5W_P12.70mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f8433418-a76e-4036-bc4c-b5181093168a")
-		(at 24.615 -223.155)
+		(at -53.24 -254.73)
 		(descr "Diode, 5W series, Axial, Horizontal, pin pitch=12.7mm, length*diameter=8.9*3.7mm^2, http://www.diodes.com/_files/packages/8686949.gif")
 		(tags "Diode 5W series Axial Horizontal pin pitch 12.7mm  length 8.9mm diameter 3.7mm")
 		(property "Reference" "D1"
 			(at 6.35 -2.97 0)
 			(layer "F.SilkS")
-			(uuid "5f07fba7-a6d7-4500-b669-9d1d2dbe613b")
+			(uuid "51dcc6ac-9e22-43e4-b6c6-d4ec5ec755fb")
 			(effects
 				(font
 					(size 1 1)
@@ -26052,7 +26052,7 @@
 		(property "Value" "D"
 			(at 6.35 2.97 0)
 			(layer "F.Fab")
-			(uuid "c3bc86f9-ea64-439a-8d35-0e8ad5901ad5")
+			(uuid "16a87a3c-db72-40f8-80ad-0aca781d02ff")
 			(effects
 				(font
 					(size 1 1)
@@ -26064,7 +26064,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "da5e9ff4-83e2-4f42-958d-49679f5d0fc2")
+			(uuid "b8d7f171-e1cd-48fd-be2a-ff9469324873")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26075,7 +26075,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aadedbdb-cc09-4fc3-bb61-f0ebfbee6ceb")
+			(uuid "9a8138ca-10c7-48c5-b71d-abe3cfd704b5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26337,13 +26337,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f9041002-a010-4a3a-a3ba-58cc5dc4a701")
-		(at 27.765 -174.725)
+		(at -10 -196.905)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R63"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "6a5a5c36-b5a5-49cd-b3d4-450cb0dfa1f6")
+			(uuid "76afb0ef-6ff8-44a5-a9b8-2ef9992872ec")
 			(effects
 				(font
 					(size 1 1)
@@ -26354,7 +26354,7 @@
 		(property "Value" "6.6K"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "b5fc9930-5f7e-4a00-8b6e-7b4397c123a1")
+			(uuid "4f8d1ea1-202f-4a22-9952-a608b7efab12")
 			(effects
 				(font
 					(size 1 1)
@@ -26366,7 +26366,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8c818f76-f3e1-44b5-9a5f-70755dcafa92")
+			(uuid "5a830704-2752-4f67-bf2b-d2904160f391")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26377,7 +26377,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f532bfe7-8732-4d54-ab51-64e417c000ed")
+			(uuid "a7f4c2ae-0a61-480c-99ec-5fb1f3ab0e0e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26494,13 +26494,13 @@
 	(footprint "Package_DIP:DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "fa7d6bcd-4ecf-4f81-9656-28e03407aed6")
-		(at 18.98 -161.84)
+		(at -18.785 -184.02)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U9"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "d9ebeb2b-0500-41ec-b8b9-497b14c22347")
+			(uuid "115f275d-a41b-43ad-b0ac-749b1188fd05")
 			(effects
 				(font
 					(size 1 1)
@@ -26511,7 +26511,7 @@
 		(property "Value" "CA3080"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "8a0283cd-dcba-48ab-84e2-1c2d09ce9cc7")
+			(uuid "05eb23eb-2e13-4447-ab5d-4dd87cf89b05")
 			(effects
 				(font
 					(size 1 1)
@@ -26523,7 +26523,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cb827cda-bee3-46b3-b68b-80bc0991c203")
+			(uuid "859e8aba-7ecf-4441-898b-328f20b57d17")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26534,7 +26534,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3e4d408c-dc9d-4a88-9e68-65db53aedbc6")
+			(uuid "dbfc2b10-c1d0-4297-8404-66910f98768e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26699,7 +26699,7 @@
 			)
 		)
 		(point
-			(at 22.79 -158.03)
+			(at -14.975 -180.21)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "315db787-38a5-4391-998d-740b99e84882")
@@ -26808,13 +26808,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "faa6e857-50fc-4dac-a144-8bc871cd5fa9")
-		(at 27.765 -189.475)
+		(at -10 -211.655)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R58"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "839e121f-f47f-4fc1-b575-0fa8eeaef3a2")
+			(uuid "8b2592a2-85fd-48ae-80f0-1beb3c6bca7d")
 			(effects
 				(font
 					(size 1 1)
@@ -26825,7 +26825,7 @@
 		(property "Value" "1k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "f8025b6f-1d37-4308-a101-5c7d33386988")
+			(uuid "4de3e160-87ce-4533-bca5-f1f837444eee")
 			(effects
 				(font
 					(size 1 1)
@@ -26837,7 +26837,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "515f2305-3be7-498e-bc86-c012eced8ae5")
+			(uuid "0b721756-33ab-4f07-bfb2-8c55cf80b3b7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26848,7 +26848,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "602e1d4a-56a5-43d8-852f-f7071acf0a7b")
+			(uuid "f4e1019c-271a-4b98-a3b7-d4e2c859847e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26966,13 +26966,13 @@
 	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "fc756430-7d61-48cd-b2de-32453a8652b7")
-		(at -37.185 -166.745)
+		(at -74.95 -188.925)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2mm Capacitor")
 		(property "Reference" "C53"
 			(at 2.5 -2.25 0)
 			(layer "F.SilkS")
-			(uuid "a3011ba7-c39b-417c-b7c5-e3a1cb884aa0")
+			(uuid "fc28e3ed-7ea3-4729-a540-effdd94282ff")
 			(effects
 				(font
 					(size 1 1)
@@ -26983,7 +26983,7 @@
 		(property "Value" "2200pF"
 			(at 2.5 2.25 0)
 			(layer "F.Fab")
-			(uuid "e84e0c6e-dd0e-4b10-9bf7-a79b3b6c61a8")
+			(uuid "1aea8975-aad0-45c2-b72c-8c1319b7f967")
 			(effects
 				(font
 					(size 1 1)
@@ -26995,7 +26995,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dda6698b-171e-42a3-a870-0081c6918d87")
+			(uuid "d546c8b2-9d59-4e9c-a9d2-bad9282d0142")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27006,7 +27006,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e1613344-5dad-4378-98b2-4c86a1cfe9db")
+			(uuid "ca8ed467-3087-49c0-8c1e-2cda87e38806")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27146,7 +27146,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "fdc1426a-ee9f-4542-91ba-468e37a3d4e4")
-		(at 243.98 -134.33625 180)
+		(at 100.475 -157.47375 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R49"
@@ -28935,7 +28935,7 @@
 		(property "Reference" "Key15"
 			(at -2.54 2.794 90)
 			(layer "B.SilkS")
-			(uuid "35d4dd76-bbd8-4d61-b52a-411157bbeb72")
+			(uuid "abb87562-84c8-42a0-afda-096874ca029e")
 			(effects
 				(font
 					(size 1 1)
@@ -28947,7 +28947,7 @@
 		(property "Value" "SignaalSelector2"
 			(at -2.54 -12.954 90)
 			(layer "B.Fab")
-			(uuid "88f381cf-0764-4cc1-ae34-83ecf0805cf3")
+			(uuid "dbcd7456-b34b-41ba-bd11-253adbcc8c06")
 			(effects
 				(font
 					(size 1 1)
@@ -28961,7 +28961,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d1097ba4-b425-437a-92e0-1f49f15a0d42")
+			(uuid "6bf28861-d073-4920-a736-24aca9b92f81")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28975,7 +28975,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "eeed9441-f756-4df5-aca3-a846737a0c66")
+			(uuid "49b96dc1-21be-4a9f-9459-776571e7d083")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33940,8 +33940,8 @@
 		)
 	)
 	(gr_rect
-		(start 51.02 -229.44)
-		(end 276.49 -89.41)
+		(start 12.125 -229.44)
+		(end 286.6 -89.41)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -33951,88 +33951,88 @@
 		(uuid "d84be642-71b9-400f-b01e-013711dbeef0")
 	)
 	(segment
-		(start 222.76 -135.9)
-		(end 222.81 -135.95)
+		(start 79.255 -159.0375)
+		(end 79.305 -159.0875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "")
 		(uuid "3921fdbd-e945-4d05-b4f5-e4da15321f79")
 	)
 	(segment
-		(start 222.79 -135.95)
-		(end 225.57 -135.95)
+		(start 79.285 -159.0875)
+		(end 82.065 -159.0875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "")
 		(uuid "593da682-fea1-4c3f-adf8-c7b8471c27f0")
 	)
 	(segment
-		(start 222.79 -133.53)
-		(end 222.76 -133.5)
+		(start 79.285 -156.6675)
+		(end 79.255 -156.6375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "")
 		(uuid "72bcc1a8-cc6e-4b25-9e38-7303ac3bd206")
 	)
 	(segment
-		(start 225.57 -135.95)
-		(end 225.585 -135.965)
+		(start 82.065 -159.0875)
+		(end 82.08 -159.1025)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "")
 		(uuid "e05d83bf-b8b1-43e1-bf70-8d1a9b2b26cd")
 	)
 	(segment
-		(start 222.79 -135.95)
-		(end 222.79 -133.53)
+		(start 79.285 -159.0875)
+		(end 79.285 -156.6675)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "")
 		(uuid "fe20094f-0e55-42ee-b9b2-23e060597440")
 	)
 	(segment
-		(start 245.665 -151.7475)
-		(end 245.595 -151.8175)
+		(start 102.16 -174.885)
+		(end 102.09 -174.955)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_IN")
 		(uuid "1d4fbe2c-d11f-4c5f-90a1-29586a60d747")
 	)
 	(segment
-		(start 245.655 -152.1375)
-		(end 245.665 -152.1275)
+		(start 102.15 -175.275)
+		(end 102.16 -175.265)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_IN")
 		(uuid "5c120983-0610-4263-ba5d-cc947502c358")
 	)
 	(segment
-		(start 245.655 -153.0075)
-		(end 245.655 -152.1375)
+		(start 102.15 -176.145)
+		(end 102.15 -175.275)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_IN")
 		(uuid "6fb1b5fe-e2e7-447e-a4fc-c46bd98982b3")
 	)
 	(segment
-		(start 245.665 -152.1275)
-		(end 245.665 -151.7475)
+		(start 102.16 -175.265)
+		(end 102.16 -174.885)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_IN")
 		(uuid "b332ece6-ead7-487b-b675-49b8a732cc65")
 	)
 	(segment
-		(start 246.795 -154.1475)
-		(end 245.655 -153.0075)
+		(start 103.29 -177.285)
+		(end 102.15 -176.145)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_IN")
 		(uuid "f2a13251-7fca-44da-8ddb-876ef057ca71")
 	)
 	(segment
-		(start 227.3675 -132.08)
-		(end 231.84 -132.08)
+		(start 83.8625 -155.2175)
+		(end 88.335 -155.2175)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34047,8 +34047,8 @@
 		(uuid "09ab5be8-4c48-4ca7-8230-85a0d9b61c98")
 	)
 	(segment
-		(start 222.61 -142.035)
-		(end 222.595 -142.035)
+		(start 79.105 -165.1725)
+		(end 79.09 -165.1725)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34079,8 +34079,8 @@
 		(uuid "182aaae8-5ea0-4cee-8a17-0e5c85f43182")
 	)
 	(segment
-		(start 234.02 -141.255)
-		(end 234.055 -141.22)
+		(start 90.515 -164.3925)
+		(end 90.55 -164.3575)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34119,16 +34119,16 @@
 		(uuid "33bee86d-51fb-4999-a254-b6536f97a6c8")
 	)
 	(segment
-		(start 233.74 -143.8)
-		(end 233.72 -143.78)
+		(start 90.235 -166.9375)
+		(end 90.215 -166.9175)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "3645df33-476c-464d-b966-65cf33e3a18f")
 	)
 	(segment
-		(start 231.84 -132.08)
-		(end 233.6 -133.84)
+		(start 88.335 -155.2175)
+		(end 90.095 -156.9775)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34151,16 +34151,16 @@
 		(uuid "4c153114-9562-4a8c-91ab-058ae4f92f1a")
 	)
 	(segment
-		(start 244.895 -139.76875)
-		(end 244.8975 -139.76625)
+		(start 101.39 -162.90625)
+		(end 101.3925 -162.90375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "4c628b13-2e36-437a-9496-5274c3bc4859")
 	)
 	(segment
-		(start 234.055 -143.445)
-		(end 233.72 -143.78)
+		(start 90.55 -166.5825)
+		(end 90.215 -166.9175)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34183,8 +34183,8 @@
 		(uuid "697f0258-a228-4a88-9670-437b0244adf6")
 	)
 	(segment
-		(start 232.785 -134.695)
-		(end 233.64 -133.84)
+		(start 89.28 -157.8325)
+		(end 90.135 -156.9775)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34199,8 +34199,8 @@
 		(uuid "734591d6-094b-425c-b96d-4edf841e29f8")
 	)
 	(segment
-		(start 234.04 -143.87)
-		(end 234.02 -143.85)
+		(start 90.535 -167.0075)
+		(end 90.515 -166.9875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34215,32 +34215,32 @@
 		(uuid "8382bc00-8517-4b4a-9dc7-0516b85d9ddb")
 	)
 	(segment
-		(start 234.02 -143.85)
-		(end 234.02 -141.255)
+		(start 90.515 -166.9875)
+		(end 90.515 -164.3925)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "87c1e1d2-9b27-4af0-a71e-f7c428da4476")
 	)
 	(segment
-		(start 234.04 -145.945)
-		(end 234.04 -143.87)
+		(start 90.535 -169.0825)
+		(end 90.535 -167.0075)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "88a3ff1f-a731-4ae8-a01a-9906dbd6ceaf")
 	)
 	(segment
-		(start 222.595 -142.035)
-		(end 221.01 -140.45)
+		(start 79.09 -165.1725)
+		(end 77.505 -163.5875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "94274890-1db4-4e2b-8241-fd33dec651d1")
 	)
 	(segment
-		(start 233.88 -134.08)
-		(end 233.64 -133.84)
+		(start 90.375 -157.2175)
+		(end 90.135 -156.9775)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34279,8 +34279,8 @@
 		(uuid "a5db1720-1cf7-4e95-b9f5-c312ed87b64d")
 	)
 	(segment
-		(start 230.535 -134.695)
-		(end 232.785 -134.695)
+		(start 87.03 -157.8325)
+		(end 89.28 -157.8325)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34303,8 +34303,8 @@
 		(uuid "b7a16564-26dc-4dd4-8130-8cf03696877a")
 	)
 	(segment
-		(start 219.87 -141.59)
-		(end 221.01 -140.45)
+		(start 76.365 -164.7275)
+		(end 77.505 -163.5875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34319,8 +34319,8 @@
 		(uuid "c1ccb31a-6a1e-431b-b0e2-d8a0ad23a992")
 	)
 	(segment
-		(start 233.6 -133.84)
-		(end 233.64 -133.84)
+		(start 90.095 -156.9775)
+		(end 90.135 -156.9775)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34351,16 +34351,16 @@
 		(uuid "ddf050b1-d8fb-4048-bffd-b0b78a7bd538")
 	)
 	(segment
-		(start 233.88 -136.5125)
-		(end 233.88 -134.08)
+		(start 90.375 -159.65)
+		(end 90.375 -157.2175)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "ec846a6b-9451-499d-be6c-383dc86239f2")
 	)
 	(segment
-		(start 219.87 -143.2)
-		(end 219.87 -141.59)
+		(start 76.365 -166.3375)
+		(end 76.365 -164.7275)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
@@ -34471,7 +34471,7 @@
 		(uuid "6254a032-4301-4712-9a2c-3cc4aa1e737d")
 	)
 	(via
-		(at 221.01 -140.45)
+		(at 77.505 -163.5875)
 		(size 1.6)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
@@ -34495,7 +34495,7 @@
 		(uuid "8b92436c-3a30-4d73-b8aa-92e0600e3158")
 	)
 	(via
-		(at 234.02 -143.85)
+		(at 90.515 -166.9875)
 		(size 1.6)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
@@ -34511,7 +34511,7 @@
 		(uuid "a2be8cca-5ad0-4f1b-abf4-159c23540a67")
 	)
 	(via
-		(at 233.64 -133.84)
+		(at 90.135 -156.9775)
 		(size 1.6)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
@@ -34551,6 +34551,22 @@
 		(uuid "ea757973-e7b2-4a7a-a61a-5fb8927ed695")
 	)
 	(segment
+		(start 101.395 -164.17125)
+		(end 101.39 -164.17625)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "VSS")
+		(uuid "3c9e64b6-de40-42aa-8643-5c7636f82b73")
+	)
+	(segment
+		(start 101.405 -164.16125)
+		(end 101.39 -164.17625)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "VSS")
+		(uuid "6ee27755-4162-4c0b-8baf-3e96bf3f0c40")
+	)
+	(segment
 		(start 127.915 -132.83)
 		(end 126.695 -131.61)
 		(width 1)
@@ -34559,16 +34575,16 @@
 		(uuid "094dd960-cbcd-414a-a150-82fd6d972d41")
 	)
 	(segment
-		(start 230.54 -138.5)
-		(end 230.535 -138.505)
+		(start 87.035 -161.6375)
+		(end 87.03 -161.6425)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "+5V")
 		(uuid "0ed37e16-93b4-4778-b74f-1f7aab803229")
 	)
 	(segment
-		(start 230.5025 -148.02)
-		(end 230.495 -148.0275)
+		(start 86.9975 -171.1575)
+		(end 86.99 -171.165)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "+5V")
@@ -34583,8 +34599,8 @@
 		(uuid "21b0f7c5-e3b6-4add-b5f7-00c11f0a2b61")
 	)
 	(segment
-		(start 233.88 -138.5875)
-		(end 233.7925 -138.5)
+		(start 90.375 -161.725)
+		(end 90.2875 -161.6375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "+5V")
@@ -34599,8 +34615,8 @@
 		(uuid "3ee46f5c-9015-4a0e-8644-80f9b60f8cfd")
 	)
 	(segment
-		(start 234.04 -148.02)
-		(end 230.5025 -148.02)
+		(start 90.535 -171.1575)
+		(end 86.9975 -171.1575)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "+5V")
@@ -34615,8 +34631,8 @@
 		(uuid "9e03c9bc-0e21-482b-a8a7-4263051e655e")
 	)
 	(segment
-		(start 233.7925 -138.5)
-		(end 230.54 -138.5)
+		(start 90.2875 -161.6375)
+		(end 87.035 -161.6375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "+5V")
@@ -34639,148 +34655,44 @@
 		(uuid "3dbaf39e-681b-4f0a-ab0f-38e268514158")
 	)
 	(segment
-		(start 231.95 -141.25)
-		(end 231.98 -141.22)
+		(start 88.445 -164.3875)
+		(end 88.475 -164.3575)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B-+)")
 		(uuid "02465fa9-3f37-4545-989c-f254dcbc7974")
 	)
 	(segment
-		(start 228.9 -141.25)
-		(end 230.5 -142.85)
+		(start 85.395 -164.3875)
+		(end 86.995 -165.9875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B-+)")
 		(uuid "589d4a00-aeb2-4ca7-b176-f6290468c267")
 	)
 	(segment
-		(start 230.5 -142.85)
-		(end 230.5 -144.2125)
+		(start 86.995 -165.9875)
+		(end 86.995 -167.35)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B-+)")
 		(uuid "b6d1049c-4b93-4908-9435-5a90edbabb6d")
 	)
 	(segment
-		(start 230.5 -144.2125)
-		(end 230.495 -144.2175)
+		(start 86.995 -167.35)
+		(end 86.99 -167.355)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B-+)")
 		(uuid "c1082e34-9a83-4eec-91b2-ddf067d03f40")
 	)
 	(segment
-		(start 228.9 -141.25)
-		(end 231.95 -141.25)
+		(start 85.395 -164.3875)
+		(end 88.445 -164.3875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B-+)")
 		(uuid "cfebfe27-2eef-4337-9653-83d0b2e54f0b")
-	)
-	(segment
-		(start 225.32 -132.0525)
-		(end 225.2925 -132.08)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "-5V")
-		(uuid "1bfb7044-c4e9-48c4-a61c-6565de9ac06d")
-	)
-	(segment
-		(start 222.7175 -144.2175)
-		(end 222.61 -144.11)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "-5V")
-		(uuid "3d70e917-6a28-4eec-aa9e-6fff2214b421")
-	)
-	(segment
-		(start 225.32 -130.13)
-		(end 225.32 -132.0525)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "-5V")
-		(uuid "6c6d0c5c-1844-4bfc-a115-0c88e30f1623")
-	)
-	(segment
-		(start 225.2925 -134.4025)
-		(end 225.585 -134.695)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "-5V")
-		(uuid "96bb2100-1527-4579-808c-885476f0c16a")
-	)
-	(segment
-		(start 225.545 -144.2175)
-		(end 225.545 -142.375)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "-5V")
-		(uuid "9ee4622b-767f-4f01-95dd-df6f11370d2a")
-	)
-	(segment
-		(start 225.2925 -132.08)
-		(end 225.2925 -134.4025)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "-5V")
-		(uuid "cf74f1f0-c253-4daf-84fb-11f6567d9a1a")
-	)
-	(segment
-		(start 225.545 -144.2175)
-		(end 222.7175 -144.2175)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "-5V")
-		(uuid "d6e35156-0161-40e2-8e23-30e6470a009d")
-	)
-	(segment
-		(start 225.545 -142.375)
-		(end 224.81 -141.64)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "-5V")
-		(uuid "eeb92233-c401-4b22-a123-09e4c7fd5b08")
-	)
-	(via
-		(at 225.32 -130.13)
-		(size 1.6)
-		(drill 0.8)
-		(layers "F.Cu" "B.Cu")
-		(net "-5V")
-		(uuid "2ee38370-9b0f-4043-858e-bf813f6dfd25")
-	)
-	(via
-		(at 224.81 -141.64)
-		(size 1.6)
-		(drill 0.8)
-		(layers "F.Cu" "B.Cu")
-		(net "-5V")
-		(uuid "a885e295-0aeb-462f-97b6-d84010688192")
-	)
-	(segment
-		(start 224.07 -140.9)
-		(end 224.81 -141.64)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "-5V")
-		(uuid "039a41c4-8acc-4d31-86be-c93d3bb6e98f")
-	)
-	(segment
-		(start 225.32 -130.13)
-		(end 224.07 -131.38)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "-5V")
-		(uuid "89aa62e6-1fe6-42c9-b8bf-d9ac7a2a8bd1")
-	)
-	(segment
-		(start 224.07 -131.38)
-		(end 224.07 -140.9)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "-5V")
-		(uuid "d3810b8d-c3d1-43b9-9510-6b04eafa1852")
 	)
 	(segment
 		(start 242.83 -102.885)
@@ -34815,14 +34727,6 @@
 		(uuid "b8c98521-fd02-44b6-9072-e91c1fb6e4eb")
 	)
 	(segment
-		(start 237.15 -113.235)
-		(end 242.83 -107.555)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key11A-B)")
-		(uuid "cc100cfe-ae65-4447-9fd1-f94e6ce40001")
-	)
-	(segment
 		(start 242.83 -107.555)
 		(end 242.83 -102.885)
 		(width 0.5)
@@ -34831,72 +34735,72 @@
 		(uuid "cc3b901d-e64e-48b4-8ad6-2c871f07040d")
 	)
 	(segment
-		(start 239.945 -141.83125)
-		(end 239.945 -141.03875)
+		(start 96.44 -164.96875)
+		(end 96.44 -164.17625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_IN")
 		(uuid "14fb54bd-ad1c-4959-9a55-1b590f2711f5")
 	)
 	(segment
-		(start 241.13 -143.32625)
-		(end 240.37 -142.56625)
+		(start 97.625 -166.46375)
+		(end 96.865 -165.70375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_IN")
 		(uuid "49ecbc3c-c5d2-4a3a-ab17-fd42d2d0ff6f")
 	)
 	(segment
-		(start 239.94 -141.83625)
-		(end 239.945 -141.83125)
+		(start 96.435 -164.97375)
+		(end 96.44 -164.96875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_IN")
 		(uuid "70898edb-47c3-4982-8f25-cc8110869819")
 	)
 	(segment
-		(start 240.37 -142.56625)
-		(end 240.35 -142.56625)
+		(start 96.865 -165.70375)
+		(end 96.845 -165.70375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_IN")
 		(uuid "c60c3d00-44a1-479c-a947-884ebcd63519")
 	)
 	(segment
-		(start 239.94 -142.15625)
-		(end 239.94 -141.83625)
+		(start 96.435 -165.29375)
+		(end 96.435 -164.97375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_IN")
 		(uuid "cedd0506-c193-4204-adb9-026001ade8cd")
 	)
 	(segment
-		(start 240.35 -142.56625)
-		(end 239.94 -142.15625)
+		(start 96.845 -165.70375)
+		(end 96.435 -165.29375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_IN")
 		(uuid "d96d66e9-ead6-42dc-a4f5-ae284cc57d6f")
 	)
 	(segment
-		(start 248.795 -154.1475)
-		(end 248.795 -149.7375)
+		(start 105.29 -177.285)
+		(end 105.29 -172.875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_OUT")
 		(uuid "61a38b54-2ea7-4b37-a0a7-84a2029606d1")
 	)
 	(segment
-		(start 248.795 -149.7375)
-		(end 249.325 -149.2075)
+		(start 105.29 -172.875)
+		(end 105.82 -172.345)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_OUT")
 		(uuid "cba1fb26-64c2-4a54-ac84-69bfdf6c8ba1")
 	)
 	(segment
-		(start 249.325 -149.2075)
-		(end 250.615 -149.2075)
+		(start 105.82 -172.345)
+		(end 107.11 -172.345)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C2_VCF_OUT")
@@ -34911,52 +34815,68 @@
 		(uuid "44c7ed6d-e995-41f2-9c9e-462e18c60c3a")
 	)
 	(segment
-		(start 155.53 -168.69)
-		(end 155.79 -168.95)
+		(start 159.945 -168.645)
+		(end 160.205 -168.905)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/SYNC")
 		(uuid "13828e4e-84a5-495a-9e8f-7da368b16b96")
 	)
 	(segment
-		(start 143.09 -166.51)
-		(end 143.09 -162.352894)
+		(start 155.175 -162.65)
+		(end 155.175 -168.2)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/SYNC")
-		(uuid "4a567ad6-eea5-4842-80bb-3afc352472a2")
+		(uuid "16a62110-6a2b-43ed-8bd7-be51448c9622")
 	)
 	(segment
-		(start 136.08 -168.93)
-		(end 140.67 -168.93)
+		(start 159.76 -169.35)
+		(end 160.205 -168.905)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/SYNC")
-		(uuid "6b395833-fb86-4303-aed2-c10cae9ea674")
+		(uuid "3a18d108-110c-4f6f-a7ce-07e0a8aed7be")
 	)
 	(segment
-		(start 144.077894 -161.365)
-		(end 151.925001 -161.365)
+		(start 155.175 -168.2)
+		(end 156.325 -169.35)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/SYNC")
-		(uuid "7390abe4-fd27-496f-8cfc-37da23d0bae7")
+		(uuid "53e975a8-ece2-42fa-a058-16f6c4c44158")
 	)
 	(segment
-		(start 140.67 -168.93)
-		(end 143.09 -166.51)
+		(start 143.95 -160.675)
+		(end 153.2 -160.675)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/SYNC")
-		(uuid "7ddd3032-c8eb-46aa-9063-88cf7b38fcaf")
+		(uuid "894c78d7-3834-4928-8cab-56e609e5b978")
 	)
 	(segment
-		(start 143.09 -162.352894)
-		(end 144.077894 -161.365)
+		(start 156.325 -169.35)
+		(end 159.76 -169.35)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/SYNC")
-		(uuid "a7bae7bf-e386-43e7-b125-37deff5af4bd")
+		(uuid "984dfa00-b7ac-43c5-bee0-ac592eec0e0b")
+	)
+	(segment
+		(start 142.1 -167.5)
+		(end 142.1 -162.525)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SYNC")
+		(uuid "a09bab79-3fdb-443f-a917-b67ba02dff80")
+	)
+	(segment
+		(start 153.2 -160.675)
+		(end 155.175 -162.65)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SYNC")
+		(uuid "aedb4f58-c4a3-4a77-85a9-0f1c817ea5ac")
 	)
 	(segment
 		(start 185.62 -126.71)
@@ -34967,36 +34887,76 @@
 		(uuid "c42df0f8-71c4-478f-92dd-7f747e44dfbd")
 	)
 	(segment
-		(start 143.59 -162.56)
-		(end 144.285 -161.865)
+		(start 140.67 -168.93)
+		(end 142.1 -167.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/SCLK_DAC")
-		(uuid "297650e6-c03b-465f-8863-6863130a611b")
+		(net "/SYNC")
+		(uuid "dddd9800-816e-4988-bfc8-223a9d534448")
 	)
 	(segment
-		(start 144.285 -161.865)
-		(end 151.717894 -161.865)
+		(start 136.08 -168.93)
+		(end 140.67 -168.93)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/SCLK_DAC")
-		(uuid "336a08a8-bffc-4863-9027-426735d38112")
+		(net "/SYNC")
+		(uuid "def17d4a-1295-4d99-a3aa-232349c56c65")
 	)
 	(segment
-		(start 143.59 -169.38)
-		(end 143.59 -162.56)
+		(start 142.1 -162.525)
+		(end 143.95 -160.675)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SYNC")
+		(uuid "f912fc4a-2e3b-428f-833a-53780c0d44c3")
+	)
+	(segment
+		(start 143.025 -163.125)
+		(end 144.575 -161.575)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/SCLK_DAC")
-		(uuid "94ce327e-95b1-468a-b9d1-7acb02ff0ab3")
+		(uuid "1bac7eb6-bf7c-4c3d-924e-6019897b4228")
+	)
+	(segment
+		(start 152.1 -161.575)
+		(end 154.075 -163.55)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SCLK_DAC")
+		(uuid "23a33a13-46e5-406d-be02-39c317388261")
+	)
+	(segment
+		(start 143.025 -169.945)
+		(end 143.025 -163.125)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SCLK_DAC")
+		(uuid "52b1ea27-0242-4779-a479-017b188290c6")
 	)
 	(segment
 		(start 141.5 -171.47)
-		(end 143.59 -169.38)
+		(end 143.025 -169.945)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/SCLK_DAC")
-		(uuid "f7b0214f-e602-4889-b2cd-169cd69c776e")
+		(uuid "57341f88-274c-4b4c-8ec3-541c30f8c95d")
+	)
+	(segment
+		(start 144.575 -161.575)
+		(end 152.1 -161.575)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SCLK_DAC")
+		(uuid "5efc191d-44a9-440e-8ce9-7542b0552f8c")
+	)
+	(segment
+		(start 154.075 -163.55)
+		(end 154.075 -169.225)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SCLK_DAC")
+		(uuid "868cde1e-43a9-4cfb-b7c2-f838ccc7a2d3")
 	)
 	(segment
 		(start 136.08 -171.47)
@@ -35004,7 +34964,23 @@
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/SCLK_DAC")
-		(uuid "fc5ede55-4424-4631-93d6-289cdcf29763")
+		(uuid "a0775a6c-f112-47c5-aedd-78c08a45b1c4")
+	)
+	(segment
+		(start 154.075 -169.225)
+		(end 156.295 -171.445)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SCLK_DAC")
+		(uuid "e5799273-99dd-47c3-ad8c-1ea37c89212c")
+	)
+	(segment
+		(start 156.295 -171.445)
+		(end 160.205 -171.445)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/SCLK_DAC")
+		(uuid "e5fadf3e-347f-4760-991a-1bc8e56803bc")
 	)
 	(segment
 		(start 176.72 -128.45)
@@ -35021,14 +34997,6 @@
 		(layer "F.Cu")
 		(net "Net-(Key15A-B)")
 		(uuid "5372ceea-e31c-4689-88c4-8d500979087c")
-	)
-	(segment
-		(start 68.9 -135.275)
-		(end 61.43 -127.805)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key15A-B)")
-		(uuid "608e4c5a-1511-4f04-bb3e-f03e67bca346")
 	)
 	(segment
 		(start 61.43 -123.025)
@@ -35071,14 +35039,6 @@
 		(uuid "1d8680d0-9ea5-4df2-88e9-fbfa63981acc")
 	)
 	(segment
-		(start 219.82 -112.535)
-		(end 224.7 -107.655)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key10A-B)")
-		(uuid "22afbe59-2647-493b-86d4-0dcdaa210ea9")
-	)
-	(segment
 		(start 224.7 -102.895)
 		(end 224.75 -102.845)
 		(width 0.5)
@@ -35111,72 +35071,176 @@
 		(uuid "96dae7c6-6884-4980-8d2b-61f22c44d7a2")
 	)
 	(segment
-		(start 217.36 -140.66)
-		(end 219.515 -138.505)
+		(start 73.855 -163.7975)
+		(end 76.01 -161.6425)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Sum Up OUT")
 		(uuid "1fdaa4b4-2bb5-4833-9ed8-d95220a6b883")
 	)
 	(segment
-		(start 226.9 -141.25)
-		(end 226.9 -141.24)
+		(start 83.395 -164.3875)
+		(end 83.395 -164.3775)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Sum Up OUT")
 		(uuid "3068ce5d-ac04-44a3-b067-b45ff95e9bf2")
 	)
 	(segment
-		(start 219.515 -138.505)
-		(end 225.585 -138.505)
+		(start 76.01 -161.6425)
+		(end 82.08 -161.6425)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Sum Up OUT")
 		(uuid "505217ae-3784-40f4-84c6-766272c6edfd")
 	)
 	(segment
-		(start 225.585 -137.235)
-		(end 225.585 -138.505)
+		(start 82.08 -160.3725)
+		(end 82.08 -161.6425)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Sum Up OUT")
 		(uuid "74a9b75a-ddb4-47ed-b812-6daf5ac19844")
 	)
 	(segment
-		(start 225.585 -139.925)
-		(end 225.585 -138.505)
+		(start 82.08 -163.0625)
+		(end 82.08 -161.6425)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Sum Up OUT")
 		(uuid "bd1e6ce0-5b52-4cb0-b974-c2f5ba8c9abd")
 	)
 	(segment
-		(start 226.9 -141.24)
-		(end 225.585 -139.925)
+		(start 83.395 -164.3775)
+		(end 82.08 -163.0625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Sum Up OUT")
 		(uuid "d1b80651-9b1d-44f1-8398-d4aace80f49e")
 	)
 	(segment
-		(start 226.9 -141.16)
-		(end 226.9 -141.25)
+		(start 83.395 -164.2975)
+		(end 83.395 -164.3875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Sum Up OUT")
 		(uuid "d55d774a-2556-4892-8127-daedfae89285")
 	)
 	(segment
-		(start 217.36 -143.18)
-		(end 217.36 -140.66)
+		(start 73.855 -166.3175)
+		(end 73.855 -163.7975)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Sum Up OUT")
 		(uuid "f36e6611-9493-4e15-a677-b2803a6e4ef7")
 	)
 	(segment
-		(start 230.535 -135.965)
-		(end 230.535 -137.235)
+		(start 81.815 -155.19)
+		(end 81.7875 -155.2175)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "-5V")
+		(uuid "1bfb7044-c4e9-48c4-a61c-6565de9ac06d")
+	)
+	(segment
+		(start 79.2125 -167.355)
+		(end 79.105 -167.2475)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "-5V")
+		(uuid "3d70e917-6a28-4eec-aa9e-6fff2214b421")
+	)
+	(segment
+		(start 81.815 -153.2675)
+		(end 81.815 -155.19)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "-5V")
+		(uuid "6c6d0c5c-1844-4bfc-a115-0c88e30f1623")
+	)
+	(segment
+		(start 81.7875 -157.54)
+		(end 82.08 -157.8325)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "-5V")
+		(uuid "96bb2100-1527-4579-808c-885476f0c16a")
+	)
+	(segment
+		(start 82.04 -167.355)
+		(end 82.04 -165.5125)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "-5V")
+		(uuid "9ee4622b-767f-4f01-95dd-df6f11370d2a")
+	)
+	(segment
+		(start 81.7875 -155.2175)
+		(end 81.7875 -157.54)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "-5V")
+		(uuid "cf74f1f0-c253-4daf-84fb-11f6567d9a1a")
+	)
+	(segment
+		(start 82.04 -167.355)
+		(end 79.2125 -167.355)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "-5V")
+		(uuid "d6e35156-0161-40e2-8e23-30e6470a009d")
+	)
+	(segment
+		(start 82.04 -165.5125)
+		(end 81.305 -164.7775)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "-5V")
+		(uuid "eeb92233-c401-4b22-a123-09e4c7fd5b08")
+	)
+	(via
+		(at 81.815 -153.2675)
+		(size 1.6)
+		(drill 0.8)
+		(layers "F.Cu" "B.Cu")
+		(net "-5V")
+		(uuid "2ee38370-9b0f-4043-858e-bf813f6dfd25")
+	)
+	(via
+		(at 81.305 -164.7775)
+		(size 1.6)
+		(drill 0.8)
+		(layers "F.Cu" "B.Cu")
+		(net "-5V")
+		(uuid "a885e295-0aeb-462f-97b6-d84010688192")
+	)
+	(segment
+		(start 80.565 -164.0375)
+		(end 81.305 -164.7775)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "-5V")
+		(uuid "039a41c4-8acc-4d31-86be-c93d3bb6e98f")
+	)
+	(segment
+		(start 81.815 -153.2675)
+		(end 80.565 -154.5175)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "-5V")
+		(uuid "89aa62e6-1fe6-42c9-b8bf-d9ac7a2a8bd1")
+	)
+	(segment
+		(start 80.565 -154.5175)
+		(end 80.565 -164.0375)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "-5V")
+		(uuid "d3810b8d-c3d1-43b9-9510-6b04eafa1852")
+	)
+	(segment
+		(start 87.03 -159.1025)
+		(end 87.03 -160.3725)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U6B--)")
@@ -35527,14 +35591,6 @@
 		(uuid "003218c4-a7fb-493b-8b0c-f0a669c025fe")
 	)
 	(segment
-		(start 128.5 -96.505)
-		(end 128.5 -93.945)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "061d158e-ec86-44e9-90a2-c86cdfa22b8b")
-	)
-	(segment
 		(start 214.46 -91.745)
 		(end 232.65 -91.745)
 		(width 0.5)
@@ -35549,14 +35605,6 @@
 		(layer "B.Cu")
 		(net "+3.3V")
 		(uuid "0fe87173-37f6-4221-902f-52ca2e9bc5a7")
-	)
-	(segment
-		(start 181.5 -97.925)
-		(end 182.92 -96.505)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "17e78a81-dfa0-454e-9fe3-31104dfd4e3e")
 	)
 	(segment
 		(start 112.53 -91.745)
@@ -35615,30 +35663,6 @@
 		(uuid "39dd94f6-711a-4142-bcb3-ca914cbc90f6")
 	)
 	(segment
-		(start 92.14 -93.895)
-		(end 94.29 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "3c07b221-38a9-4dd0-bb12-14ab9787bdfd")
-	)
-	(segment
-		(start 74.08 -96.495)
-		(end 74.08 -93.945)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "3f675cc4-fdef-4532-89cb-27b194d5c670")
-	)
-	(segment
-		(start 59.97 -93.475)
-		(end 61.7 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "40bc8b80-bc0c-4572-bb45-ea59c8d8d37f")
-	)
-	(segment
 		(start 76.28 -91.745)
 		(end 69.33 -91.745)
 		(width 0.5)
@@ -35655,44 +35679,12 @@
 		(uuid "4adbd483-6e48-425d-a027-f5b3c47b61a7")
 	)
 	(segment
-		(start 95.17 -113.405)
-		(end 110.34 -98.235)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "4ae69ec3-df3a-40eb-ada8-888ffe884cae")
-	)
-	(segment
-		(start 219.23 -96.515)
-		(end 214.46 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "4c3aa6c5-6a12-48d7-9397-7f12465e9347")
-	)
-	(segment
-		(start 232.65 -91.745)
-		(end 248.07 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "502b928c-a39b-41cb-92f4-e2fab2274cb9")
-	)
-	(segment
 		(start 113.51 -91.745)
 		(end 105.57 -91.745)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "+3.3V")
 		(uuid "578b45f3-e06c-4107-b545-2d6d0b9d643b")
-	)
-	(segment
-		(start 146.7 -96.535)
-		(end 146.7 -93.895)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "57f6cd2a-17f8-48dc-902e-9add2f781ada")
 	)
 	(segment
 		(start 166.85 -91.745)
@@ -35703,14 +35695,6 @@
 		(uuid "5afcf351-1a2b-4d5d-9e87-035dd7c89b51")
 	)
 	(segment
-		(start 77 -113.385)
-		(end 92.14 -98.245)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "62d8c3f4-7c91-409b-b608-5d2c02d54371")
-	)
-	(segment
 		(start 141.89 -91.745)
 		(end 130.7 -91.745)
 		(width 0.5)
@@ -35719,44 +35703,12 @@
 		(uuid "63120d91-8c02-44e2-bc04-74568b4eb3e1")
 	)
 	(segment
-		(start 74.08 -93.945)
-		(end 76.28 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "68b675d5-79bb-4bf5-a540-cdd5074068a4")
-	)
-	(segment
-		(start 110.34 -93.935)
-		(end 112.53 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "77189390-e266-44f2-9d8c-3f63b9865c22")
-	)
-	(segment
 		(start 214.46 -91.745)
 		(end 196.17 -91.745)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "+3.3V")
 		(uuid "80d9e607-5bfc-4838-8907-d7491f45be5f")
-	)
-	(segment
-		(start 58.89 -113.405)
-		(end 74.08 -98.215)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "81ba6b90-17d6-433e-98ac-15808e08b73a")
-	)
-	(segment
-		(start 110.34 -98.235)
-		(end 110.34 -96.515)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "85c7abdd-e38f-4e56-9bdd-6d1cd3053d2d")
 	)
 	(segment
 		(start 105.57 -91.745)
@@ -35775,14 +35727,6 @@
 		(uuid "921a1652-68a4-49c1-a491-e4c0c83a42f8")
 	)
 	(segment
-		(start 200.92 -96.495)
-		(end 196.17 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "94870d1e-016a-4ca9-8128-a7e99fa37f04")
-	)
-	(segment
 		(start 69.33 -91.745)
 		(end 61.7 -91.745)
 		(width 0.5)
@@ -35799,52 +35743,12 @@
 		(uuid "a27916fd-232c-4826-ae15-ed37af9e4089")
 	)
 	(segment
-		(start 182.92 -96.505)
-		(end 178.16 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "a5ebd723-8627-4d30-bdbd-5bec6ada71f3")
-	)
-	(segment
-		(start 146.7 -93.895)
-		(end 148.85 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "ae600b63-b256-4d3e-a3c0-4565ad583d04")
-	)
-	(segment
-		(start 164.81 -96.475)
-		(end 164.81 -93.955)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "cba9d75e-fdaa-49ce-896e-711d2931ff62")
-	)
-	(segment
-		(start 237.36 -96.455)
-		(end 232.65 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "d1b8b28c-4b02-47a1-91ac-26c876cc9f78")
-	)
-	(segment
 		(start 94.29 -91.745)
 		(end 87.37 -91.745)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "+3.3V")
 		(uuid "d61de652-ec58-40de-9b07-0cd4e1df7138")
-	)
-	(segment
-		(start 92.14 -98.245)
-		(end 92.14 -96.515)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "d635be6f-96e3-4bca-83d7-9a0a157b1c26")
 	)
 	(segment
 		(start 146.7 -96.535)
@@ -35863,76 +35767,12 @@
 		(uuid "d90e7610-cd9b-47f9-a1b3-c34c0a25b492")
 	)
 	(segment
-		(start 128.5 -93.945)
-		(end 130.7 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "db8e956a-f507-493a-9c63-7fbf83db288b")
-	)
-	(segment
-		(start 92.14 -96.515)
-		(end 92.14 -93.895)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "de046405-ada8-410c-977a-71297de527ae")
-	)
-	(segment
-		(start 74.08 -98.215)
-		(end 74.08 -96.495)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "df3e52d1-7df9-4d67-857d-7b8eeef24e63")
-	)
-	(segment
-		(start 110.34 -96.515)
-		(end 110.34 -93.935)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "e7639559-7b3f-4d01-9a98-72ddcce0ec2f")
-	)
-	(segment
-		(start 248.07 -91.745)
-		(end 248.09 -91.725)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "e91590bd-52ef-4d2f-80cb-29e5651342cc")
-	)
-	(segment
 		(start 160.12 -91.785)
 		(end 160.12 -91.745)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "+3.3V")
 		(uuid "ea4c0827-3409-48d6-a107-b4e09929c5b1")
-	)
-	(segment
-		(start 248.09 -91.725)
-		(end 253.69 -91.725)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "eb393ead-1173-4afc-b1e5-eea43dd2046c")
-	)
-	(segment
-		(start 164.81 -93.955)
-		(end 167.02 -91.745)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "ee52259b-4610-453c-99d1-f41b528230ff")
-	)
-	(segment
-		(start 181.5 -110.255)
-		(end 181.5 -97.925)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+3.3V")
-		(uuid "fa6900be-f0e6-4a13-8602-864c1c5b094b")
 	)
 	(segment
 		(start 237.36 -96.475)
@@ -35949,14 +35789,6 @@
 		(layer "F.Cu")
 		(net "Net-(Key14A-B)")
 		(uuid "1bd4fa0b-7dbe-4961-b2a4-d2fbf9f5269d")
-	)
-	(segment
-		(start 79.58 -127.765)
-		(end 86.39 -134.575)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key14A-B)")
-		(uuid "31f78d88-01b9-45ea-96e7-4be3903aa037")
 	)
 	(segment
 		(start 174.18 -131.005)
@@ -35991,14 +35823,6 @@
 		(uuid "d9c11208-0d62-46e1-9c4d-73d0c662ba33")
 	)
 	(segment
-		(start 98.49 -108.435)
-		(end 97.72 -107.665)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key3A-B)")
-		(uuid "2fda964b-5067-4189-a678-efa4ef0a011f")
-	)
-	(segment
 		(start 146.24 -128.45)
 		(end 146.24 -115.895)
 		(width 0.5)
@@ -36021,14 +35845,6 @@
 		(layer "F.Cu")
 		(net "Net-(Key3A-B)")
 		(uuid "6c367d5a-7c2f-445c-beae-f16889ae8dad")
-	)
-	(segment
-		(start 108.819999 -108.435)
-		(end 98.49 -108.435)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key3A-B)")
-		(uuid "6fbf1c94-d043-4809-8e7c-fb1b14d2d55a")
 	)
 	(segment
 		(start 146.24 -115.895)
@@ -36055,96 +35871,96 @@
 		(uuid "eb13d7fb-1759-4606-92ec-02e784dea01c")
 	)
 	(segment
-		(start 226.8775 -145.4875)
-		(end 225.545 -145.4875)
+		(start 83.3725 -168.625)
+		(end 82.04 -168.625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A-+)")
 		(uuid "3d130f2d-59fb-4716-ae2d-2d9b12b4f623")
 	)
 	(segment
-		(start 227.98 -146.59)
-		(end 226.8775 -145.4875)
+		(start 84.475 -169.7275)
+		(end 83.3725 -168.625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A-+)")
 		(uuid "b6594238-f701-4111-8916-83d90ddd712e")
 	)
 	(segment
-		(start 227.98 -150.54)
-		(end 227.98 -146.59)
+		(start 84.475 -173.6775)
+		(end 84.475 -169.7275)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A-+)")
 		(uuid "bf94de13-f627-49f9-bdcd-a3f42cbdd8c3")
 	)
 	(segment
-		(start 225.545 -145.4875)
-		(end 220.1575 -145.4875)
+		(start 82.04 -168.625)
+		(end 76.6525 -168.625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A-+)")
 		(uuid "cabfad71-c6b1-4a5c-a62f-539b319f5783")
 	)
 	(segment
-		(start 228.02 -150.58)
-		(end 227.98 -150.54)
+		(start 84.515 -173.7175)
+		(end 84.475 -173.6775)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A-+)")
 		(uuid "ddb69d91-53b4-470e-bdaa-b80d76a2ea09")
 	)
 	(segment
-		(start 220.1575 -145.4875)
-		(end 219.87 -145.2)
+		(start 76.6525 -168.625)
+		(end 76.365 -168.3375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A-+)")
 		(uuid "e41c20bf-c44e-4216-a915-2c14dd1a3c04")
 	)
 	(segment
-		(start 245.645 -150.4575)
-		(end 245.665 -150.4775)
+		(start 102.14 -173.595)
+		(end 102.16 -173.615)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_OUT")
 		(uuid "2a443139-1c85-4326-b3fc-8bcd37f828c7")
 	)
 	(segment
-		(start 245.66 -150.4725)
-		(end 245.665 -150.4775)
+		(start 102.155 -173.61)
+		(end 102.16 -173.615)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_OUT")
 		(uuid "2bdc368f-5875-4304-bda7-f3c2df5f29a9")
 	)
 	(segment
-		(start 242.535 -150.5075)
-		(end 242.585 -150.4575)
+		(start 99.03 -173.645)
+		(end 99.08 -173.595)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_OUT")
 		(uuid "472c8f98-6027-401d-8788-f1cbf3b6bd9d")
 	)
 	(segment
-		(start 242.585 -150.4575)
-		(end 245.645 -150.4575)
+		(start 99.08 -173.595)
+		(end 102.14 -173.595)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_OUT")
 		(uuid "759a399a-51a6-45ac-a5ed-bfe13884c561")
 	)
 	(segment
-		(start 242.435 -150.4075)
-		(end 242.535 -150.5075)
+		(start 98.93 -173.545)
+		(end 99.03 -173.645)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_OUT")
 		(uuid "c45783a6-e1a3-4b98-9b27-abd9a31408d9")
 	)
 	(segment
-		(start 239.775 -150.4075)
-		(end 242.435 -150.4075)
+		(start 96.27 -173.545)
+		(end 98.93 -173.545)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/C1_VCF_OUT")
@@ -36175,14 +35991,6 @@
 		(uuid "3e3348f4-d9fb-48df-80d5-ba57832d203c")
 	)
 	(segment
-		(start 97.69 -127.785)
-		(end 103.78 -133.875)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key13A-B)")
-		(uuid "7371c96b-da93-44c4-9250-1934f287d7e2")
-	)
-	(segment
 		(start 97.71 -127.765)
 		(end 97.69 -127.785)
 		(width 0.5)
@@ -36199,36 +36007,20 @@
 		(uuid "b2c329a5-a378-42db-8fc2-2da1d8ef1406")
 	)
 	(segment
-		(start 225.62 -150.59)
-		(end 225.62 -148.1025)
+		(start 82.115 -173.7275)
+		(end 82.115 -171.24)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Output Offset")
 		(uuid "30ce4258-cca6-4905-9f37-6288dfc94928")
 	)
 	(segment
-		(start 225.62 -148.1025)
-		(end 225.545 -148.0275)
+		(start 82.115 -171.24)
+		(end 82.04 -171.165)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Output Offset")
 		(uuid "717f5c7b-8aa7-45d8-9f0f-dab0662b9f6f")
-	)
-	(segment
-		(start 244.9 -141.03375)
-		(end 244.895 -141.03875)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "VSS")
-		(uuid "3c9e64b6-de40-42aa-8643-5c7636f82b73")
-	)
-	(segment
-		(start 244.91 -141.02375)
-		(end 244.895 -141.03875)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "VSS")
-		(uuid "6ee27755-4162-4c0b-8baf-3e96bf3f0c40")
 	)
 	(segment
 		(start 153.82 -109.355)
@@ -36237,14 +36029,6 @@
 		(layer "F.Cu")
 		(net "Net-(Key6A-B)")
 		(uuid "4867031e-7659-4a4f-bd7c-ead016bddb37")
-	)
-	(segment
-		(start 152.18 -107.715)
-		(end 153.82 -109.355)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key6A-B)")
-		(uuid "7d579eeb-4e7e-440d-abce-f0f5336d59f0")
 	)
 	(segment
 		(start 153.82 -128.41)
@@ -36271,16 +36055,16 @@
 		(uuid "fa799da5-a928-4fc4-bda8-78beac0e6c65")
 	)
 	(segment
-		(start 244.98 -134.33625)
-		(end 244.98 -137.14375)
+		(start 101.475 -157.47375)
+		(end 101.475 -160.28125)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(R47-Pad2)")
 		(uuid "a4e57b75-bbfa-4c47-84a9-3b640c83e655")
 	)
 	(segment
-		(start 244.98 -137.14375)
-		(end 244.895 -137.22875)
+		(start 101.475 -160.28125)
+		(end 101.39 -160.36625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(R47-Pad2)")
@@ -36327,14 +36111,6 @@
 		(uuid "96741153-1805-4b1f-a13f-69ae4bf7332b")
 	)
 	(segment
-		(start 202.47 -111.835)
-		(end 206.57 -107.735)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key9A-B)")
-		(uuid "b15366de-ca79-4b7b-8026-b52f8f607e8c")
-	)
-	(segment
 		(start 161.48 -128.45)
 		(end 161.48 -116.025)
 		(width 0.5)
@@ -36375,14 +36151,6 @@
 		(uuid "424077f6-6359-4cab-be6d-c4e6300940a1")
 	)
 	(segment
-		(start 134.1 -107.825)
-		(end 135.22 -108.945)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key5A-B)")
-		(uuid "54a9873f-bc42-466e-9013-9ce9ad915752")
-	)
-	(segment
 		(start 151.32 -115.895)
 		(end 151.32 -128.45)
 		(width 0.5)
@@ -36399,48 +36167,48 @@
 		(uuid "9fa6d2b2-810b-4fdb-8a72-99e372654264")
 	)
 	(segment
-		(start 217.36 -147.24)
-		(end 217.36 -145.18)
+		(start 73.855 -170.3775)
+		(end 73.855 -168.3175)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A--)")
 		(uuid "5f729221-498e-4dad-9424-3e584814f400")
 	)
 	(segment
-		(start 223.62 -150.59)
-		(end 220.71 -150.59)
+		(start 80.115 -173.7275)
+		(end 77.205 -173.7275)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A--)")
 		(uuid "69fc5280-6d45-480a-9ad9-9ab173ee17f8")
 	)
 	(segment
-		(start 225.545 -146.7575)
-		(end 224.3325 -146.7575)
+		(start 82.04 -169.895)
+		(end 80.8275 -169.895)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A--)")
 		(uuid "73afa783-b2ea-4226-8da0-687b490fa323")
 	)
 	(segment
-		(start 224.3325 -146.7575)
-		(end 223.62 -147.47)
+		(start 80.8275 -169.895)
+		(end 80.115 -170.6075)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A--)")
 		(uuid "83d5a6c5-77dd-4157-81e6-8110489393cc")
 	)
 	(segment
-		(start 220.71 -150.59)
-		(end 217.36 -147.24)
+		(start 77.205 -173.7275)
+		(end 73.855 -170.3775)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A--)")
 		(uuid "8a5d7a44-712c-4e89-9c39-8dae2717eba8")
 	)
 	(segment
-		(start 223.62 -147.47)
-		(end 223.62 -150.59)
+		(start 80.115 -170.6075)
+		(end 80.115 -173.7275)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3A--)")
@@ -36511,132 +36279,116 @@
 		(uuid "e08641ff-a8e2-47b5-9938-57a89401f8b2")
 	)
 	(segment
-		(start 81.03 -109.135)
-		(end 79.53 -107.635)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key2A-B)")
-		(uuid "e5d67f91-c481-4096-8485-aef4f261ac2b")
-	)
-	(segment
-		(start 242.98 -137.88125)
-		(end 243.5975 -138.49875)
+		(start 99.475 -161.01875)
+		(end 100.0925 -161.63625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U8A--)")
 		(uuid "3b17d372-b4dc-4f9b-bcf4-f97907c53871")
 	)
 	(segment
-		(start 243.13 -143.32625)
-		(end 243.02 -143.21625)
+		(start 99.625 -166.46375)
+		(end 99.515 -166.35375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U8A--)")
 		(uuid "50d3e4e7-e397-476e-8cc2-da2487899c46")
 	)
 	(segment
-		(start 243.02 -143.21625)
-		(end 243.02 -139.07625)
+		(start 99.515 -166.35375)
+		(end 99.515 -162.21375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U8A--)")
 		(uuid "5f5cf6c4-cae1-4e4d-b0a6-d8d7e84bdaf4")
 	)
 	(segment
-		(start 243.5975 -138.49875)
-		(end 244.895 -138.49875)
+		(start 100.0925 -161.63625)
+		(end 101.39 -161.63625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U8A--)")
 		(uuid "7147572b-c49f-4684-b5df-52f92363caac")
 	)
 	(segment
-		(start 242.98 -134.33625)
-		(end 242.98 -137.88125)
+		(start 99.475 -157.47375)
+		(end 99.475 -161.01875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U8A--)")
 		(uuid "9317ea22-5676-42a7-a712-401a5aff9809")
 	)
 	(segment
-		(start 243.02 -139.07625)
-		(end 243.5975 -138.49875)
+		(start 99.515 -162.21375)
+		(end 100.0925 -161.63625)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U8A--)")
 		(uuid "f55d0410-abad-4512-87fb-3bb6fe93b634")
 	)
 	(segment
-		(start 230.495 -146.7575)
-		(end 230.505 -146.7475)
+		(start 86.99 -169.895)
+		(end 87 -169.885)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B--)")
 		(uuid "3af5f3a3-88c4-416b-9dd0-27166b12c681")
 	)
 	(segment
-		(start 230.495 -145.4875)
-		(end 230.495 -146.7575)
+		(start 86.99 -168.625)
+		(end 86.99 -169.895)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B--)")
 		(uuid "494811c4-ab83-4c59-87da-e6b4be707a2b")
 	)
 	(segment
-		(start 228.72 -147.1)
-		(end 229.0625 -146.7575)
+		(start 85.215 -170.2375)
+		(end 85.5575 -169.895)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B--)")
 		(uuid "529b27a6-182d-4045-b0c8-2b6cac75a400")
 	)
 	(segment
-		(start 230.02 -150.41)
-		(end 228.72 -149.11)
+		(start 86.515 -173.5475)
+		(end 85.215 -172.2475)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B--)")
 		(uuid "98b21f8e-38ea-4a54-85b4-9a160eec8682")
 	)
 	(segment
-		(start 229.0625 -146.7575)
-		(end 230.495 -146.7575)
+		(start 85.5575 -169.895)
+		(end 86.99 -169.895)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B--)")
 		(uuid "befdf1a1-1050-41bc-9d84-4d3f6771e7a3")
 	)
 	(segment
-		(start 230.495 -146.7575)
-		(end 230.5225 -146.73)
+		(start 86.99 -169.895)
+		(end 87.0175 -169.8675)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B--)")
 		(uuid "d76f367b-25a0-440c-9595-cf78bc1380b9")
 	)
 	(segment
-		(start 230.02 -150.58)
-		(end 230.02 -150.41)
+		(start 86.515 -173.7175)
+		(end 86.515 -173.5475)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B--)")
 		(uuid "f67e52e2-ddd7-4094-9772-50229e133d9b")
 	)
 	(segment
-		(start 228.72 -149.11)
-		(end 228.72 -147.1)
+		(start 85.215 -172.2475)
+		(end 85.215 -170.2375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U3B--)")
 		(uuid "f8ce9a45-111e-421d-bc28-32a61a00a2d9")
-	)
-	(segment
-		(start 188.43 -107.845)
-		(end 185.14 -111.135)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key8A-B)")
-		(uuid "2137e2d1-6857-4692-bd62-4abae23d4514")
 	)
 	(segment
 		(start 188.43 -107.665)
@@ -36719,14 +36471,6 @@
 		(uuid "6d8e0dbb-e3c4-4380-846d-077ecc21b9e6")
 	)
 	(segment
-		(start 167.48 -110.435)
-		(end 170.27 -107.645)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key7A-B)")
-		(uuid "f272581d-4c45-49f0-9481-105aef9e2794")
-	)
-	(segment
 		(start 170.27 -102.885)
 		(end 170.31 -102.845)
 		(width 0.5)
@@ -36735,16 +36479,16 @@
 		(uuid "f7007da1-fc60-4b4b-ba86-bd41c567a741")
 	)
 	(segment
-		(start 219.24 -135.95)
-		(end 217.3 -134.01)
+		(start 75.735 -159.0875)
+		(end 73.795 -157.1475)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Dac out 1")
 		(uuid "5fe70254-106e-422c-aba7-aeb59bc1bed1")
 	)
 	(segment
-		(start 220.79 -135.95)
-		(end 219.24 -135.95)
+		(start 77.285 -159.0875)
+		(end 75.735 -159.0875)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/Dac out 1")
@@ -36757,14 +36501,6 @@
 		(layer "F.Cu")
 		(net "Net-(Key12A-B)")
 		(uuid "25fbe02c-0506-4024-8fd5-29750902bda3")
-	)
-	(segment
-		(start 254.56 -113.935)
-		(end 261 -107.495)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key12A-B)")
-		(uuid "339bd83e-55d1-4603-9911-45a365bdb600")
 	)
 	(segment
 		(start 171.2398 -113.935)
@@ -36797,14 +36533,6 @@
 		(layer "F.Cu")
 		(net "Net-(Key12A-B)")
 		(uuid "e43478df-00b4-40bd-be4b-837e033b5f02")
-	)
-	(segment
-		(start 63.59 -109.835)
-		(end 61.44 -107.685)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key1A-B)")
-		(uuid "0977b969-533e-4eb4-983e-c2e0f1d50900")
 	)
 	(segment
 		(start 61.44 -107.685)
@@ -36861,14 +36589,6 @@
 		(layer "F.Cu")
 		(net "Net-(Key1A-B)")
 		(uuid "a436e438-8850-4a2f-9bd0-cacf10d97ee9")
-	)
-	(segment
-		(start 117.86 -109.645)
-		(end 115.87 -107.655)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(Key4A-B)")
-		(uuid "032e534d-0bfc-456c-b8a3-a93343be8088")
 	)
 	(segment
 		(start 115.87 -107.655)
