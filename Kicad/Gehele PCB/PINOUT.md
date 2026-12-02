@@ -2,19 +2,27 @@ PINOUT VCO-SYNTH (ESP32-S3 N16R8)
 Alle pinnen staan ook in main/pinnen.h
  
  
+VOEDING
+ 
+5V0      via schakelaar SW2 naar +5V
+3V3      +3.3V voor de rest van het circuit
+GND      GND
+ 
+ 
 DAC'S (2x DAC80501)
  
-GPIO48   SCLK, naar DAC 1 en DAC 2
-GPIO47   SDIN DAC 1
-GPIO0    SDIN DAC 2, niet op BOOT drukken tijdens het spelen
-GPIO21   SYNC, naar DAC 1 en DAC 2
+GPIO48   SCLK, naar DAC 1 en DAC 2              (net SCLK_DAC)
+GPIO47   SDIN DAC 1                             (net SDIN_1)
+GPIO4    SDIN DAC 2                             (net SDIN_2)
+GPIO21   SYNC, naar DAC 1 en DAC 2              (net SYNC)
 3V3      VDD van beide DAC's
 GND      GND en SPI2C van beide DAC's
  
  
 GATE
  
-GPIO4    gate naar de envelope generator, hoog zolang er een toets is ingedrukt
+GPIO1    gate naar de envelope generator, hoog zolang er een toets is ingedrukt   (net Input)
+GPIO2    omgekeerde gate, laag zolang er een toets is ingedrukt                   (net Ninput)
  
  
 SCHERM (ST7735)
@@ -29,31 +37,36 @@ GND      GND
  
  
 TOETSEN
+Actief hoog: schakelaar naar 3V3, 10k pull-down naar GND
  
-GPIO14   toets 0   C
-GPIO13   toets 1   C#
-GPIO12   toets 2   D
-GPIO11   toets 3   D#
+GPIO12   toets 0   C
+GPIO14   toets 1   C#
+GPIO11   toets 2   D
+GPIO13   toets 3   D#
 GPIO10   toets 4   E
 GPIO9    toets 5   F
-GPIO46   toets 6   F#   niet indrukken tijdens het opstarten
-GPIO3    toets 7   G    niet indrukken tijdens het opstarten
-GPIO8    toets 8   G#
-GPIO18   toets 9   A
-GPIO17   toets 10  A#
-GPIO16   toets 11  B
+GPIO18   toets 6   F#
+GPIO46   toets 7   G    niet indrukken tijdens het opstarten
+GPIO17   toets 8   G#
+GPIO3    toets 9   A    niet indrukken tijdens het opstarten
+GPIO16   toets 10  A#
+GPIO8    toets 11  B
  
  
 KNOPPEN
+Actief hoog: schakelaar naar 3V3, 10k pull-down naar GND
  
-GPIO15   octaaf
-GPIO7    golfvorm VCO 1
-GPIO6    golfvorm VCO 2
-GPIO1    reserve
+GPIO6    octaaf
+GPIO5    golfvorm VCO 1
+GPIO7    golfvorm VCO 2
  
  
 POTMETER
  
-GPIO5    loper, de uiteinden naar 3V3 en GND
+GPIO15   loper, uiteinde 1 naar GND, uiteinde 3 via R35 (900 ohm) naar 3V3
          verdeelt het volume tussen VCO 1 en VCO 2
  
+ 
+NIET GEBRUIKT
+ 
+GPIO0, GPIO19, GPIO20, GPIO35, GPIO36, GPIO37, GPIO43, GPIO44, GPIO45

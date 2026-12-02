@@ -76,7 +76,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "text_on_edge_cuts|54356000|69950000|4dd9a15e-e190-434a-9009-a8bd3f7bb494|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -783,7 +788,7 @@
         "uuid": "2f633eb7-57cd-4a2e-a971-ae8796edfe65"
       }
     ],
-    "used_designators": "#PWR12-19,#PWR33,#PWR41,#PWR43-65,C3-5,C7,C9,C11-76,D3,J6-7,Q1-4,R5-18,R52,R54-64,RV1,Release1,SW1-3,U5,U9-10",
+    "used_designators": "#PWR12-19,#PWR33,#PWR41,#PWR43-65,C3-5,C7,C9,C11-76,D3,J6-7,J9,Q1-4,R5-18,R52,R54-64,RV1,Release1,SW1-3,U5,U9-10",
     "variants": []
   },
   "sheets": [

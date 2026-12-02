@@ -799,6 +799,187 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x04_Pin"
 			(pin_names
 				(offset 1.016)
@@ -1909,6 +2090,184 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_Small_0_1"
+				(rectangle
+					(start -1.524 0.6858)
+					(end 1.524 0.3048)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.524 -0.3048)
+					(end 1.524 -0.6858)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.524) (xy -0.762 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.27) (xy -1.016 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Polarized_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.8542)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.8542)
 					(name ""
 						(effects
 							(font
@@ -6694,6 +7053,18 @@
 		)
 		(uuid "07c202d1-17e0-41c9-bdb0-a45f830b13de")
 	)
+	(text "Pinnen\n"
+		(exclude_from_sim no)
+		(at 691.134 212.09 0)
+		(effects
+			(font
+				(size 5 5)
+				(thickness 1)
+				(bold yes)
+			)
+		)
+		(uuid "0a3b5061-39c3-4a13-9db3-895fb8e1a250")
+	)
 	(text "10K"
 		(exclude_from_sim no)
 		(at 99.06 301.244 0)
@@ -7059,6 +7430,12 @@
 		(uuid "1e970a6f-fd6f-4826-8978-7c16998cd0d5")
 	)
 	(junction
+		(at 693.42 250.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1fc9a867-496f-4aad-a0f4-02acd275c88f")
+	)
+	(junction
 		(at 783.59 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7153,6 +7530,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38666216-7778-40d5-9ee1-3779865c40d8")
+	)
+	(junction
+		(at 693.42 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38afddaa-f12e-40d1-a128-b1cf02f7e458")
 	)
 	(junction
 		(at 783.59 160.02)
@@ -7887,6 +8270,12 @@
 		(uuid "e4663ff9-2429-4f21-9ebd-d5f14e02c524")
 	)
 	(junction
+		(at 694.69 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6a88dd1-af35-4293-89d6-3fb7d6f194fc")
+	)
+	(junction
 		(at 105.41 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8069,6 +8458,16 @@
 	(no_connect
 		(at 585.47 295.91)
 		(uuid "f99c0284-a669-4964-82ef-794aa95f2ab3")
+	)
+	(wire
+		(pts
+			(xy 675.64 92.71) (xy 685.8 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0012ee4a-16c9-4ebd-ae35-3f1308da6961")
 	)
 	(wire
 		(pts
@@ -8732,6 +9131,16 @@
 	)
 	(wire
 		(pts
+			(xy 690.88 237.49) (xy 694.69 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ccf4366-c2a6-49ab-aaea-978990f18cf7")
+	)
+	(wire
+		(pts
 			(xy 30.48 285.75) (xy 33.02 285.75)
 		)
 		(stroke
@@ -9092,6 +9501,16 @@
 	)
 	(wire
 		(pts
+			(xy 675.64 95.25) (xy 680.72 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29a3554e-b378-4bd0-a8ac-d5971523accf")
+	)
+	(wire
+		(pts
 			(xy 111.76 345.44) (xy 120.65 345.44)
 		)
 		(stroke
@@ -9179,6 +9598,16 @@
 			(type default)
 		)
 		(uuid "2cfa4f82-fcf6-44b9-bfba-4f6a42fb310d")
+	)
+	(wire
+		(pts
+			(xy 690.88 226.06) (xy 693.42 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ef57b97-dab2-4277-a1f4-bbab028bbc13")
 	)
 	(wire
 		(pts
@@ -9282,7 +9711,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 38.1) (xy 106.68 39.37)
+			(xy 106.68 38.1) (xy 106.68 40.64)
 		)
 		(stroke
 			(width 0)
@@ -9309,16 +9738,6 @@
 			(type default)
 		)
 		(uuid "39b5cb1f-c318-43ce-b8c4-20057bb362b1")
-	)
-	(wire
-		(pts
-			(xy 680.72 92.71) (xy 680.72 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39e88f9b-a2b1-4e08-b914-0d653922b78e")
 	)
 	(wire
 		(pts
@@ -9532,16 +9951,6 @@
 	)
 	(wire
 		(pts
-			(xy 675.64 95.25) (xy 679.45 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45ee6694-ec17-4d69-aee1-f2fe0932d59b")
-	)
-	(wire
-		(pts
 			(xy 807.72 83.82) (xy 811.53 83.82)
 		)
 		(stroke
@@ -9702,16 +10111,6 @@
 	)
 	(wire
 		(pts
-			(xy 675.64 92.71) (xy 680.72 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f4a5f90-1577-41ca-904f-b683c9be32f9")
-	)
-	(wire
-		(pts
 			(xy 292.1 208.28) (xy 292.1 200.66)
 		)
 		(stroke
@@ -9769,6 +10168,16 @@
 			(type default)
 		)
 		(uuid "5199a464-47f9-400a-8985-03d5827a8df2")
+	)
+	(wire
+		(pts
+			(xy 693.42 247.65) (xy 693.42 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a13156-509a-477f-92bb-9f0461483dbe")
 	)
 	(wire
 		(pts
@@ -10082,6 +10491,26 @@
 	)
 	(wire
 		(pts
+			(xy 690.88 240.03) (xy 694.69 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f250c81-f070-4cd8-a2c7-dc604c41ed66")
+	)
+	(wire
+		(pts
+			(xy 693.42 228.6) (xy 693.42 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f4c4619-40e5-4cf4-841d-18a0f86a6135")
+	)
+	(wire
+		(pts
 			(xy 142.24 181.61) (xy 142.24 186.69)
 		)
 		(stroke
@@ -10212,6 +10641,16 @@
 	)
 	(wire
 		(pts
+			(xy 685.8 92.71) (xy 685.8 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6548966c-d512-48a5-866c-797127fb2388")
+	)
+	(wire
+		(pts
 			(xy 81.28 184.15) (xy 119.38 184.15)
 		)
 		(stroke
@@ -10239,6 +10678,16 @@
 			(type default)
 		)
 		(uuid "671dccd8-24b7-49e0-8b61-51191bb7e5b2")
+	)
+	(wire
+		(pts
+			(xy 690.88 228.6) (xy 693.42 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "678860fa-9ddf-4ae9-816d-46c70a3f48a8")
 	)
 	(wire
 		(pts
@@ -10449,6 +10898,16 @@
 			(type default)
 		)
 		(uuid "70d43868-9d3e-4ee4-8d76-0340bfd65ba9")
+	)
+	(wire
+		(pts
+			(xy 694.69 237.49) (xy 694.69 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7173db23-894c-4c7b-933b-82bf6b8c8019")
 	)
 	(wire
 		(pts
@@ -10692,7 +11151,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 48.26) (xy 106.68 46.99)
+			(xy 106.68 45.72) (xy 106.68 48.26)
 		)
 		(stroke
 			(width 0)
@@ -10849,6 +11308,16 @@
 			(type default)
 		)
 		(uuid "7fbee791-7e4b-4f6e-8bd8-bc1c3df58376")
+	)
+	(wire
+		(pts
+			(xy 678.18 115.57) (xy 678.18 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8060f8a8-27e5-4c98-aeef-a06238fa4058")
 	)
 	(wire
 		(pts
@@ -11122,16 +11591,6 @@
 	)
 	(wire
 		(pts
-			(xy 678.18 90.17) (xy 678.18 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c735638-322c-4b23-959f-0353bdf7ba9e")
-	)
-	(wire
-		(pts
 			(xy 127 303.53) (xy 133.35 303.53)
 		)
 		(stroke
@@ -11192,6 +11651,16 @@
 	)
 	(wire
 		(pts
+			(xy 693.42 250.19) (xy 694.69 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f69389d-70a5-4fa6-b9ce-c1815d565727")
+	)
+	(wire
+		(pts
 			(xy 130.81 82.55) (xy 130.81 90.17)
 		)
 		(stroke
@@ -11239,6 +11708,16 @@
 			(type default)
 		)
 		(uuid "9220455f-8406-44c1-b23c-cc13ce14a153")
+	)
+	(wire
+		(pts
+			(xy 690.88 250.19) (xy 693.42 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9221c656-ca9e-469b-8a86-7793b6fc61f5")
 	)
 	(wire
 		(pts
@@ -11462,6 +11941,16 @@
 	)
 	(wire
 		(pts
+			(xy 675.64 115.57) (xy 678.18 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a103a914-b2bd-4aa5-82dc-1d2666384a3d")
+	)
+	(wire
+		(pts
 			(xy 111.76 337.82) (xy 120.65 337.82)
 		)
 		(stroke
@@ -11632,6 +12121,16 @@
 	)
 	(wire
 		(pts
+			(xy 693.42 226.06) (xy 694.69 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8d11da1-af3e-47cd-9340-c9e2590a4e74")
+	)
+	(wire
+		(pts
 			(xy 581.66 266.7) (xy 586.74 266.7)
 		)
 		(stroke
@@ -11679,16 +12178,6 @@
 			(type default)
 		)
 		(uuid "ab34ce66-9cc2-4016-b743-4c239e1f66ec")
-	)
-	(wire
-		(pts
-			(xy 685.8 115.57) (xy 685.8 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab8a99d3-5bed-4fa3-8895-8e177d9a3847")
 	)
 	(wire
 		(pts
@@ -12192,6 +12681,16 @@
 	)
 	(wire
 		(pts
+			(xy 694.69 240.03) (xy 698.5 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c792bafe-f84a-404b-87e3-d379db7d712f")
+	)
+	(wire
+		(pts
 			(xy 265.43 76.2) (xy 262.89 76.2)
 		)
 		(stroke
@@ -12242,7 +12741,7 @@
 	)
 	(wire
 		(pts
-			(xy 679.45 95.25) (xy 679.45 125.73)
+			(xy 679.45 90.17) (xy 679.45 125.73)
 		)
 		(stroke
 			(width 0)
@@ -12392,6 +12891,16 @@
 	)
 	(wire
 		(pts
+			(xy 680.72 95.25) (xy 680.72 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a10611-3ba9-4987-b30a-fc7de330ab2a")
+	)
+	(wire
+		(pts
 			(xy 793.75 114.3) (xy 795.02 114.3)
 		)
 		(stroke
@@ -12449,6 +12958,16 @@
 			(type default)
 		)
 		(uuid "d3464add-3b9e-4383-a626-6de423a6a1e7")
+	)
+	(wire
+		(pts
+			(xy 690.88 247.65) (xy 693.42 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3588124-53ed-437b-b470-be00c4f7ae10")
 	)
 	(wire
 		(pts
@@ -13022,7 +13541,7 @@
 	)
 	(wire
 		(pts
-			(xy 675.64 90.17) (xy 678.18 90.17)
+			(xy 675.64 90.17) (xy 679.45 90.17)
 		)
 		(stroke
 			(width 0)
@@ -13279,16 +13798,6 @@
 			(type default)
 		)
 		(uuid "f6a41f6b-ee61-462c-b26c-4381b79b1483")
-	)
-	(wire
-		(pts
-			(xy 675.64 115.57) (xy 685.8 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6fd21c1-dd89-45c7-af99-ed15ee3fcbf1")
 	)
 	(wire
 		(pts
@@ -15138,6 +15647,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized_Small")
+		(at 106.68 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "078dacb7-10e6-49d2-a4bd-2936e40afaa2")
+		(property "Reference" "C5"
+			(at 109.22 41.3638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 109.22 43.9038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 106.68 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor, small symbol"
+			(at 106.68 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8ef5052f-2c88-4d46-b464-e9ad578c97a7")
+		)
+		(pin "1"
+			(uuid "69c28fcd-ffc9-4676-82a7-ad6b2cd768e8")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:-5V")
 		(at 325.12 88.9 180)
 		(unit 1)
@@ -16826,6 +17417,84 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 694.69 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19ec9424-d6ef-43f4-aba8-e6566d1d7b6e")
+		(property "Reference" "#PWR048"
+			(at 694.69 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 694.69 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 694.69 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 694.69 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 694.69 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8315cdce-7666-4b20-8ce4-c4f6088e2fa2")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -23556,6 +24225,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 685.8 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b5035e0-8215-497d-b9f3-44e0fc0e6450")
+		(property "Reference" "J7"
+			(at 686.435 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 686.435 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 685.8 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 685.8 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1bd79e07-ec27-43a2-8904-1c444c08a0a4")
+		)
+		(pin "1"
+			(uuid "0a977f9d-7f59-466a-a3f5-312624e61a32")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 182.88 186.69 0)
 		(unit 1)
@@ -26465,6 +27214,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 694.69 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a10339ea-12c8-4f26-a988-ef71c646d92a")
+		(property "Reference" "#PWR052"
+			(at 694.69 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 694.69 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 694.69 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 694.69 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 694.69 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2363984b-f414-4ee4-a84b-84786d5b3df9")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 337.82 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -27278,6 +28105,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 685.8 247.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab015187-0109-4c3b-ab13-5c7b54b0eb4e")
+		(property "Reference" "J9"
+			(at 686.435 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 686.435 245.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 685.8 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 685.8 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ba15f4ec-8816-430b-82b8-ac6a1c9d8499")
+		)
+		(pin "1"
+			(uuid "1f71990e-f9c9-43ee-a5e1-53a47a3be43a")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VDD")
 		(at 66.04 284.48 0)
 		(unit 1)
@@ -27744,6 +28651,84 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:-5V")
+		(at 698.5 240.03 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b395b1b1-fa2c-47b3-af27-435a29888212")
+		(property "Reference" "#PWR051"
+			(at 698.5 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-5V"
+			(at 698.5 245.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-5V\""
+			(at 698.5 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35766af5-1b7e-4650-a6a9-a4090657b754")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -29675,88 +30660,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 106.68 43.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cc798679-658f-4ea6-90b0-e50f144f8130")
-		(property "Reference" "C2"
-			(at 110.49 41.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100uF"
-			(at 110.49 44.4499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
-			(at 105.7148 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 106.68 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d8523b8c-58b7-4507-b6ec-258a723f2d59")
-		)
-		(pin "1"
-			(uuid "54bf8645-6bec-48d5-b965-2dc7cf2d7e5d")
-		)
-		(instances
-			(project "Gehele PCB"
-				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 789.94 99.06 90)
 		(unit 1)
@@ -30255,6 +31158,86 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 685.8 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d290cda8-0361-41ae-9d64-d36ed4203368")
+		(property "Reference" "J6"
+			(at 686.435 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 686.435 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 685.8 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 685.8 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "244bc16c-96b3-4f2f-a9cd-5573c7ee75f7")
+		)
+		(pin "1"
+			(uuid "2673f30a-1e04-4080-a70b-fb69faafa386")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J6")
 					(unit 1)
 				)
 			)
