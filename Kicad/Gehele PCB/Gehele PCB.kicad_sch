@@ -10242,6 +10242,16 @@
 	)
 	(wire
 		(pts
+			(xy 431.8 29.21) (xy 431.8 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d4e21f9-b571-4eeb-8b27-62039019a428")
+	)
+	(wire
+		(pts
 			(xy 50.8 345.44) (xy 57.15 345.44)
 		)
 		(stroke
@@ -10279,6 +10289,16 @@
 			(type default)
 		)
 		(uuid "4fc2aa29-3323-4b33-867f-c09bd8d70c9e")
+	)
+	(wire
+		(pts
+			(xy 431.8 78.74) (xy 431.8 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "504bdecf-9e3c-4da0-b388-cda08ce7a29c")
 	)
 	(wire
 		(pts
@@ -12462,6 +12482,16 @@
 	)
 	(wire
 		(pts
+			(xy 431.8 39.37) (xy 431.8 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0ae7e91-d370-404a-9cfd-cbf573494c79")
+	)
+	(wire
+		(pts
 			(xy 184.15 354.33) (xy 191.77 354.33)
 		)
 		(stroke
@@ -12692,6 +12722,16 @@
 	)
 	(wire
 		(pts
+			(xy 431.8 59.69) (xy 431.8 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf2ac615-872b-4d09-b6a0-fdf2bbc5d49a")
+	)
+	(wire
+		(pts
 			(xy 106.68 289.56) (xy 106.68 300.99)
 		)
 		(stroke
@@ -12699,6 +12739,16 @@
 			(type default)
 		)
 		(uuid "bfc8df2b-f3e5-4487-a029-eae59f8dc298")
+	)
+	(wire
+		(pts
+			(xy 431.8 49.53) (xy 431.8 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c09e0520-67c0-40e0-98b4-4460e75f25c1")
 	)
 	(wire
 		(pts
@@ -13982,6 +14032,16 @@
 	)
 	(wire
 		(pts
+			(xy 431.8 68.58) (xy 431.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6c83209-048a-4393-a0fd-fffe557d87a2")
+	)
+	(wire
+		(pts
 			(xy 176.53 345.44) (xy 184.15 345.44)
 		)
 		(stroke
@@ -14159,6 +14219,16 @@
 			(justify left bottom)
 		)
 		(uuid "077b6126-f6d8-44df-a197-a0465531f7bf")
+	)
+	(label "Sum Up OUT"
+		(at 431.8 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "089f8552-3372-4e57-9d2a-b44c8df1d855")
 	)
 	(label "Input"
 		(at 74.93 49.53 0)
@@ -14560,6 +14630,16 @@
 		)
 		(uuid "6d8286b6-2bec-42d7-a722-dc0f7e7b828d")
 	)
+	(label "VCA_OUT"
+		(at 431.8 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6fddce8e-e496-461c-9fda-761443223297")
+	)
 	(label "Dac out 2"
 		(at 585.47 261.62 0)
 		(effects
@@ -14599,6 +14679,16 @@
 			(justify left bottom)
 		)
 		(uuid "7b07b354-21c4-49b7-8d30-5483aee73c4f")
+	)
+	(label "Vout_VCF"
+		(at 431.8 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b4358d7-aab7-48f7-ae41-177eff2e40b9")
 	)
 	(label "A0"
 		(at 628.65 100.33 180)
@@ -14809,6 +14899,16 @@
 			(justify left bottom)
 		)
 		(uuid "9dbc93f3-1fe0-4af2-b81d-a855f0f421d2")
+	)
+	(label "Output Offset"
+		(at 431.8 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ed3652e-84d4-4c15-948e-2d264d9dc904")
 	)
 	(label "SCLK_DAC"
 		(at 628.65 95.25 180)
@@ -15080,6 +15180,16 @@
 		)
 		(uuid "e6445ed4-d388-4c48-9e9f-f264ddbb0ac1")
 	)
+	(label "Output envelope"
+		(at 431.8 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e90ce1c5-cdbd-4ed4-ad18-066a95c68a17")
+	)
 	(label "C2_3"
 		(at 111.76 351.79 0)
 		(effects
@@ -15089,6 +15199,16 @@
 			(justify left bottom)
 		)
 		(uuid "e90edca2-4945-43fe-8dfe-b5ec264746eb")
+	)
+	(label "Output Offset"
+		(at 431.8 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec02a2a3-8991-4346-9970-a9bda73b41ad")
 	)
 	(label "THRES"
 		(at 106.68 38.1 180)
@@ -18952,6 +19072,86 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 426.72 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28435270-c912-4c51-aec8-d36b0becd4a7")
+		(property "Reference" "J13"
+			(at 427.355 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 427.355 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 426.72 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 426.72 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "62bf1bcc-6cea-42aa-be07-9a8061b2e951")
+		)
+		(pin "1"
+			(uuid "cb0aa349-f080-41f2-8a57-65ab53023495")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -27135,6 +27335,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 426.72 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "977bdb4c-a939-4162-9658-acacb7694ac4")
+		(property "Reference" "J11"
+			(at 427.355 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 427.355 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 426.72 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 426.72 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "186110e6-8dde-4c1d-acb3-e8eb9bf63112")
+		)
+		(pin "1"
+			(uuid "ed705446-38c5-4b04-8b9e-f08e8b5c6a75")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 191.77 358.14 0)
 		(unit 1)
@@ -28835,6 +29115,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 426.72 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae5fb2f7-f8cb-4481-9f92-424fafabdad8")
+		(property "Reference" "J15"
+			(at 427.355 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 427.355 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 426.72 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 426.72 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "60546347-6f55-421b-a5fd-8fb08327ffa5")
+		)
+		(pin "1"
+			(uuid "a4e81937-46af-43a5-8bd0-14343fab9925")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:-5V")
 		(at 45.72 185.42 180)
 		(unit 1)
@@ -28906,6 +29266,86 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 426.72 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aee0535b-bc7a-4472-adc3-c94a0aa7b610")
+		(property "Reference" "J12"
+			(at 427.355 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 427.355 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 426.72 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 426.72 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "de52e7a6-e73a-460b-b9e8-c1a05fc2fddc")
+		)
+		(pin "1"
+			(uuid "9ccf3606-99ee-43ca-9993-e15105e98361")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -31144,6 +31584,86 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 426.72 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd3d709b-c7dd-4ab0-864d-b846dfbb7f46")
+		(property "Reference" "J14"
+			(at 427.355 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 427.355 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 426.72 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 426.72 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b40df0bf-7f60-405b-b838-85af9cc48a07")
+		)
+		(pin "1"
+			(uuid "16727f6d-7140-40dc-8ff8-1c414ad99859")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -34089,6 +34609,86 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 426.72 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eed82651-b5fd-4f95-8112-fccdd81c4838")
+		(property "Reference" "J10"
+			(at 427.355 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 427.355 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 426.72 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 426.72 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fbe3c6ce-4776-46a0-a29b-214c2d4d27e6")
+		)
+		(pin "1"
+			(uuid "abb0d880-bc7b-4278-a592-d188945b9359")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "J10")
 					(unit 1)
 				)
 			)
