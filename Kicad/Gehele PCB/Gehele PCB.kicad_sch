@@ -7198,16 +7198,6 @@
 		)
 		(uuid "1acd3dff-36cd-45db-9e10-8582ceaed536")
 	)
-	(text "footprint checken, is nu dip8 standaard"
-		(exclude_from_sim no)
-		(at 235.204 200.406 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "2616504c-c8e5-49a3-bd76-24dea9097861")
-	)
 	(text "RESET"
 		(exclude_from_sim no)
 		(at 642.874 257.048 0)
