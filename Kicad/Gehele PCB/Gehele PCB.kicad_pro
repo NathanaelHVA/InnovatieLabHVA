@@ -76,12 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "text_on_edge_cuts|54356000|69950000|4dd9a15e-e190-434a-9009-a8bd3f7bb494|00000000-0000-0000-0000-000000000000",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -555,7 +550,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../ProductionFIles/pcb_geheel_gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
