@@ -555,7 +555,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../ProductionFIles/geheel_pcb_gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
