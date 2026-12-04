@@ -7579,6 +7579,12 @@
 		(uuid "2619c249-19b8-4a76-aabd-5add63c34806")
 	)
 	(junction
+		(at 78.74 300.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "275dffb2-183f-4a58-afe9-9c8e159e1ce5")
+	)
+	(junction
 		(at 64.77 354.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7907,12 +7913,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79bef30f-be7e-4e42-ad93-00fdb293d156")
-	)
-	(junction
-		(at 78.74 300.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a07024a-6e45-48fc-af11-6f865576dd9b")
 	)
 	(junction
 		(at 60.96 90.17)
@@ -8618,16 +8618,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 300.99) (xy 95.25 300.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "003867dc-d82d-4306-b92d-d8d208384eb3")
-	)
-	(wire
-		(pts
 			(xy 71.12 318.77) (xy 78.74 318.77)
 		)
 		(stroke
@@ -9105,16 +9095,6 @@
 			(type default)
 		)
 		(uuid "16afc70b-8c73-4666-825b-9ecd54108c6b")
-	)
-	(wire
-		(pts
-			(xy 62.23 201.93) (xy 66.04 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17108baf-50f0-4be0-ab55-54404ab5aa5f")
 	)
 	(wire
 		(pts
@@ -10065,16 +10045,6 @@
 			(type default)
 		)
 		(uuid "4415186c-cbe4-41fc-9af3-eaa3f8be35c5")
-	)
-	(wire
-		(pts
-			(xy 78.74 300.99) (xy 82.55 300.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "444249e4-5f26-44df-8241-a5fbade46d69")
 	)
 	(wire
 		(pts
@@ -11288,6 +11258,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 300.99) (xy 78.74 318.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "787b1666-7713-4dac-ae71-f2ccabece60e")
+	)
+	(wire
+		(pts
 			(xy 271.78 152.4) (xy 278.13 152.4)
 		)
 		(stroke
@@ -12178,16 +12158,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 300.99) (xy 78.74 318.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0b3e849-8a00-4631-8dfa-263e78b79ed9")
-	)
-	(wire
-		(pts
 			(xy 675.64 115.57) (xy 678.18 115.57)
 		)
 		(stroke
@@ -12555,6 +12525,16 @@
 			(type default)
 		)
 		(uuid "b1477661-2368-45de-a8bc-2329b3d2c4b0")
+	)
+	(wire
+		(pts
+			(xy 124.46 177.8) (xy 124.46 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b217536f-41a8-4438-a3a7-3fe494205a4a")
 	)
 	(wire
 		(pts
@@ -13135,6 +13115,16 @@
 			(type default)
 		)
 		(uuid "ceb124f0-d6a8-4735-abcb-35ae43863301")
+	)
+	(wire
+		(pts
+			(xy 53.34 201.93) (xy 58.42 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ced51e02-ab8c-459c-9b28-02d6bd0a1340")
 	)
 	(wire
 		(pts
@@ -14108,6 +14098,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 177.8) (xy 124.46 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8398ad6-b0b1-432e-b10a-46a3a7a2fac4")
+	)
+	(wire
+		(pts
 			(xy 585.47 290.83) (xy 600.71 290.83)
 		)
 		(stroke
@@ -14245,6 +14245,16 @@
 			(type default)
 		)
 		(uuid "fe893a6b-9811-423b-add5-96dafab18f4e")
+	)
+	(wire
+		(pts
+			(xy 93.98 300.99) (xy 95.25 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feaeecb3-a8ee-4e02-9800-bd05553d47c0")
 	)
 	(label "C1_3"
 		(at 233.68 287.02 0)
@@ -14427,7 +14437,7 @@
 		(uuid "2317b553-54e4-4e05-8259-78bb5d5fa2d1")
 	)
 	(label "Output envelope"
-		(at 62.23 201.93 180)
+		(at 53.34 201.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15318,7 +15328,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 86.36 300.99 90)
+		(at 82.55 300.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15328,7 +15338,7 @@
 		(dnp no)
 		(uuid "0027ff97-059e-47ec-990c-b298dd3f2ef4")
 		(property "Reference" "R46"
-			(at 86.36 298.958 90)
+			(at 82.55 298.958 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15338,7 +15348,7 @@
 			)
 		)
 		(property "Value" "14.14K"
-			(at 86.36 303.276 90)
+			(at 82.55 303.276 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15348,7 +15358,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 86.36 302.768 90)
+			(at 82.55 302.768 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15359,7 +15369,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 300.99 0)
+			(at 82.55 300.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15370,7 +15380,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 86.36 300.99 0)
+			(at 82.55 300.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17754,6 +17764,88 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 120.65 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "187f3884-ffa8-4eef-8828-9378d1e537dc")
+		(property "Reference" "R60"
+			(at 123.19 172.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "16.5K"
+			(at 123.19 175.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 118.872 173.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 120.65 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "13b0b37a-8fac-4f8a-9927-a614199d8d9c")
+		)
+		(pin "1"
+			(uuid "1b3c0d67-54d8-4094-8367-8cae254fa381")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "R60")
 					(unit 1)
 				)
 			)
@@ -27374,7 +27466,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 170.18 0)
+		(at 124.46 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27385,7 +27477,7 @@
 		(fields_autoplaced yes)
 		(uuid "974aea49-7b26-482f-930d-ce76b78a4d1b")
 		(property "Reference" "#PWR044"
-			(at 120.65 176.53 0)
+			(at 124.46 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27396,7 +27488,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 175.26 0)
+			(at 124.46 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27406,7 +27498,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 170.18 0)
+			(at 124.46 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27417,7 +27509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 170.18 0)
+			(at 124.46 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27428,7 +27520,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 170.18 0)
+			(at 124.46 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27852,6 +27944,85 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "Key8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 62.23 201.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9de40ec1-4157-4299-a5f0-c32f232ad1ec")
+		(property "Reference" "R10"
+			(at 62.23 198.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.6K"
+			(at 62.484 199.898 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 62.23 203.708 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 62.23 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "703423e4-c49b-4f7f-9719-a3af0b35d487")
+		)
+		(pin "1"
+			(uuid "2d656b90-ca18-4e22-b0a3-b0790b585325")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -35376,6 +35547,85 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 90.17 300.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa586904-8a98-4140-b798-0f87c096b5d0")
+		(property "Reference" "R52"
+			(at 90.17 298.958 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "14.14K"
+			(at 90.17 303.276 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 90.17 302.768 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 90.17 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9234bd93-fb12-4b4d-b64e-5c1185811ce9")
+		)
+		(pin "1"
+			(uuid "62ca7905-c4e5-4050-9987-c2c469ddc764")
+		)
+		(instances
+			(project "Gehele PCB"
+				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
+					(reference "R52")
 					(unit 1)
 				)
 			)
