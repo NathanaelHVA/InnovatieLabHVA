@@ -9,14 +9,16 @@ VOEDING
 GND      GND
  
  
-DAC'S (2x DAC80501)
+DAC'S (2x DAC-printje met DAC80502, alleen kanaal A; de code heet dac80501)
  
 GPIO48   SCLK, naar DAC 1 en DAC 2              (net SCLK_DAC)
 GPIO47   SDIN DAC 1                             (net SDIN_1)
 GPIO4    SDIN DAC 2                             (net SDIN_2)
 GPIO21   SYNC, naar DAC 1 en DAC 2              (net SYNC)
-3V3      VDD van beide DAC's
++5V      VDD van beide DAC's (J1/J4 pin 1)
 GND      GND en SPI2C van beide DAC's
+         Op het DAC-printje trekt R2 (10k) SYNC naar GND: tijdens het opstarten van de
+         ESP luistert de DAC naar SCLK. De firmware doet daarom eerst een soft reset.
  
  
 GATE
@@ -27,12 +29,15 @@ GPIO2    omgekeerde gate, laag zolang er een toets is ingedrukt                 
  
 SCHERM (ST7735)
  
-GPIO42   SCK
-GPIO41   SDA
-GPIO40   CS
-GPIO39   A0
-GPIO38   RESET
-3V3      VCC en LED
+Connector J3. Op de print lopen J3-pin 4/5/6 naar de nets CS/A0/RESET, maar het
+scherm heeft op die pinnen A0/RESET/CS. Dat wordt in de firmware opgelost:
+
+GPIO42   SCK     J3 pin 2
+GPIO41   SDA     J3 pin 3
+GPIO40   A0      J3 pin 4   (net heet CS op de print)
+GPIO39   RESET   J3 pin 5   (net heet A0 op de print)
+GPIO38   CS      J3 pin 6   (net heet RESET op de print)
+3V3      VCC (J3 pin 8) en LED via R19 220 ohm (J3 pin 1)
 GND      GND
  
  
@@ -51,6 +56,9 @@ GPIO17   toets 8   G#
 GPIO3    toets 9   A    niet indrukken tijdens het opstarten
 GPIO16   toets 10  A#
 GPIO8    toets 11  B
+ 
+Let op: met SYNTH_180 = 1 in main/pinnen.h (synth ondersteboven) is de volgorde
+omgekeerd: GPIO12 = B, GPIO14 = A#, GPIO11 = A ... GPIO8 = C.
  
  
 KNOPPEN

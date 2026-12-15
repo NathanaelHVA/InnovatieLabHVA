@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
-Circuit: C:\InnovatieLabHVA\Ltspice\vcf.net
-Start Time: Tue Nov 24 12:08:19 2026
+Circuit: C:\GIT\InnovatieLabHVA\Ltspice\vcf.net
+Start Time: Tue Dec  8 19:09:19 2026
 solver = Normal
 Maximum thread count: 22
 tnom = 27
@@ -27,9 +27,9 @@ Direct Newton iteration for .op point succeeded.
 .step rq=25118.8643150958
 .step rq=39810.7170553498
 .step rq=50000
-Total elapsed time: 0.304 seconds.
+Total elapsed time: 2.032 seconds.
 
 Files loaded:
-C:\InnovatieLabHVA\Ltspice\vcf.net
-C:\Users\Natha\AppData\Local\LTspice\lib\sub\UniversalOpAmp1.lib
+C:\GIT\InnovatieLabHVA\Ltspice\vcf.net
+C:\Users\Natha\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
 

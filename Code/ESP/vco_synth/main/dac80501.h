@@ -7,7 +7,8 @@
  * dus beide DAC's krijgen in één frame van 24 klokpulsen tegelijk een nieuwe waarde.
  *
  * Bedrading: zie pinnen.h (DAC_PIN_SCLK, DAC_PIN_SDIN1, DAC_PIN_SDIN2, DAC_PIN_SYNC).
- *   SPI2C-pin van elke DAC naar GND (SPI-mode), VDD van de DAC's op 3V3.
+ *   SPI2C-pin van elke DAC naar GND (SPI-mode). Op de DAC-printjes zit een DAC80502
+ *   (alleen kanaal A gebruikt), met VDD op +5V (J1/J4 pin 1 van de hoofdprint).
  *
  * Frame van 24 bit: SYNC laag, 8 bit registeradres + 16 bit data, SYNC hoog.
  * Data verandert bij de stijgende flank van SCLK, de DAC leest bij de dalende (SPI mode 1).

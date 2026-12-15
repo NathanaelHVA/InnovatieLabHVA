@@ -70,8 +70,17 @@ void dac80501_init(void)
 
     esp_rom_delay_us(1000);                             // de DAC heeft 250 us POR-tijd nodig
 
-    // Soft reset: wist alles wat er tijdens het opstarten van de ESP (zwevende SCLK/SYNC) in de DAC terechtkwam
-  
+    // Soft reset: wist alles wat er tijdens het opstarten van de ESP in de DAC terechtkwam.
+    // Op het DAC-printje trekt R2 (10k) SYNC naar GND, dus zolang de ESP opstart luistert de DAC
+    // naar ruis op SCLK. Die ruis kan een register verkeerd zetten (uitgang uit, andere gain),
+    // en de DAC houdt dat vast zolang hij 5 V heeft, ook als alleen de ESP herstart.
+    dac80501_write_reg2(DAC_REG_TRIGGER, DAC_SOFT_RESET, DAC_SOFT_RESET);
+    esp_rom_delay_us(1000);                             // ruim de tijd geven om opnieuw te beginnen
+
+    // Daarna pas instellen: gain/referentie (zie dac80501.h) en midscale = stilte
+    dac80501_write_reg2(DAC_REG_GAIN, DAC_GAIN_WAARDE, DAC_GAIN_WAARDE);
+    esp_rom_delay_us(1);
+    dac80501_write2(0x8000, 0x8000);
 }
 
 // In IRAM: snel, en geen last van flash-cache-missers tijdens het versturen

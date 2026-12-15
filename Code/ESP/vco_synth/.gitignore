@@ -1,0 +1,3 @@
+# ESP-IDF build-uitvoer: wordt bij elke build opnieuw gemaakt
+build/
+sdkconfig.old

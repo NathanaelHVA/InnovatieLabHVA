@@ -10,7 +10,7 @@ typedef struct {
     int16_t procent2;   // de rest: 100 - procent
 } adc_meting_t;
 
-void         adc_init(void);   // ADC1, potmeter op POT_GPIO (zie pinnen.h)
+void         adc_init(void);   // potmeter op POT_GPIO (zie pinnen.h); eenheid en kanaal volgen uit de pin
 int16_t      adc_lees(void);   // één ruwe conversie
 adc_meting_t adc_meet(void);   // meting + omrekening naar procenten
 

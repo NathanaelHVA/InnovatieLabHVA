@@ -7,9 +7,16 @@
 #define GOLF1_BIT       13
 #define GOLF2_BIT       14
 
+// toets_gpio[i] = de pin die noot i speelt (0 = C .. 11 = B)
 static const int toets_gpio[AANTAL_TOETSEN] = {
+#if SYNTH_180
+    // synth ondersteboven: volgorde omgekeerd, de toets die C was speelt nu B, D wordt A, enz.
+    TOETS11_GPIO, TOETS10_GPIO, TOETS9_GPIO, TOETS8_GPIO, TOETS7_GPIO, TOETS6_GPIO,
+    TOETS5_GPIO,  TOETS4_GPIO,  TOETS3_GPIO, TOETS2_GPIO, TOETS1_GPIO, TOETS0_GPIO,
+#else
     TOETS0_GPIO, TOETS1_GPIO, TOETS2_GPIO, TOETS3_GPIO, TOETS4_GPIO,  TOETS5_GPIO,
     TOETS6_GPIO, TOETS7_GPIO, TOETS8_GPIO, TOETS9_GPIO, TOETS10_GPIO, TOETS11_GPIO,
+#endif
 };
 
 static uint8_t  octaaf         = 0;

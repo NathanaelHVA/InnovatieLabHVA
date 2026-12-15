@@ -15,7 +15,7 @@ static adc_channel_t             kanaal;
 void adc_init(void)
 {
     adc_unit_t unit;
-    ESP_ERROR_CHECK(adc_oneshot_io_to_channel(POT_GPIO, &unit, &kanaal));   // GPIO1 -> ADC1 kanaal 0
+    ESP_ERROR_CHECK(adc_oneshot_io_to_channel(POT_GPIO, &unit, &kanaal));   // ADC-eenheid en kanaal bij POT_GPIO
 
     adc_oneshot_unit_init_cfg_t ucfg = { .unit_id = unit };
     ESP_ERROR_CHECK(adc_oneshot_new_unit(&ucfg, &adc));

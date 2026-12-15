@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
-Circuit: C:\InnovatieLabHVA\Ltspice\Envelope Generator werkend.net
-Start Time: Mon Nov 30 17:45:15 2026
+Circuit: C:\GIT\InnovatieLabHVA\Ltspice\Envelope Generator werkend.net
+Start Time: Wed Dec  9 12:01:29 2026
 solver = Normal
 Maximum thread count: 22
 tnom = 27
@@ -54,10 +54,10 @@ Gmin = 3.59098e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.512 seconds.
+Total elapsed time: 0.659 seconds.
 
 Files loaded:
-C:\InnovatieLabHVA\Ltspice\Envelope Generator werkend.net
+C:\GIT\InnovatieLabHVA\Ltspice\Envelope Generator werkend.net
 C:\Users\Natha\AppData\Local\LTspice\lib\cmp\standard.dio
 C:\Users\Natha\AppData\Local\LTspice\lib\sub\LTC5.lib
 C:\Users\Natha\AppData\Local\LTspice\lib\sub\NE555.sub

@@ -7198,15 +7198,15 @@
 		)
 		(uuid "1acd3dff-36cd-45db-9e10-8582ceaed536")
 	)
-	(text "RESET"
+	(text "A0"
 		(exclude_from_sim no)
-		(at 642.874 257.048 0)
+		(at 645.414 251.714 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "3943fbe9-1930-4824-847b-2c4198469f92")
+		(uuid "330ff6d1-7b91-45e2-899f-ff2d2aa690ee")
 	)
 	(text "potmeter footprint checken, 10/15\n"
 		(exclude_from_sim no)
@@ -7308,7 +7308,7 @@
 	)
 	(text "CS"
 		(exclude_from_sim no)
-		(at 642.366 251.968 0)
+		(at 643.89 256.794 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7327,16 +7327,6 @@
 			)
 		)
 		(uuid "9236c069-3309-4a2b-80bc-1b1c1cfe2d1a")
-	)
-	(text "deze moet nog aangesloten worden"
-		(exclude_from_sim no)
-		(at 829.31 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "99cbf48d-1eab-4be6-9069-6ddaed2ea4b5")
 	)
 	(text "ENVELOPE GENERATOR\n"
 		(exclude_from_sim no)
@@ -7361,6 +7351,16 @@
 			)
 		)
 		(uuid "bbfb6617-a77a-4c02-91ca-581cd996414b")
+	)
+	(text "RESET"
+		(exclude_from_sim no)
+		(at 647.192 254.762 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cb85efdc-449f-48dd-ab96-7c34746825b8")
 	)
 	(text "TFT\n"
 		(exclude_from_sim no)
@@ -7395,16 +7395,6 @@
 			)
 		)
 		(uuid "ec8e09e9-e671-4f28-984d-83c6a808fcb4")
-	)
-	(text "A0"
-		(exclude_from_sim no)
-		(at 642.366 254.508 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f0fd8254-f561-47b5-b71a-4e76d5af85fb")
 	)
 	(text "SDA"
 		(exclude_from_sim no)
@@ -8077,12 +8067,6 @@
 		(uuid "a9cef1db-8b43-4b8d-9f97-ab11b4d1d9ee")
 	)
 	(junction
-		(at 325.12 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ab9aea10-f485-45ed-ba12-d1a6c066dac0")
-	)
-	(junction
 		(at 64.77 337.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8291,12 +8275,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0129595-1299-4c90-a758-a0a1d238ac04")
-	)
-	(junction
-		(at 325.12 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d1021d72-ebb6-44d6-8ad1-2ec41c6d4762")
 	)
 	(junction
 		(at 105.41 170.18)
@@ -14266,16 +14244,6 @@
 		)
 		(uuid "04c35e7d-babd-454b-960c-200e8057d25a")
 	)
-	(label "A0"
-		(at 652.78 255.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "077b6126-f6d8-44df-a197-a0465531f7bf")
-	)
 	(label "Sum Up OUT"
 		(at 431.8 59.69 0)
 		(effects
@@ -14706,6 +14674,16 @@
 		)
 		(uuid "6fddce8e-e496-461c-9fda-761443223297")
 	)
+	(label "A0"
+		(at 652.78 252.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ff2a41c-5993-40fc-8b4d-fa2b75bddadb")
+	)
 	(label "Dac out 2"
 		(at 585.47 261.62 0)
 		(effects
@@ -14715,6 +14693,16 @@
 			(justify left bottom)
 		)
 		(uuid "75ad7b4a-cf2a-4ae5-b133-3e32089eddd4")
+	)
+	(label "CS"
+		(at 652.78 257.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78220618-65ae-447a-8790-aa35fe160000")
 	)
 	(label "C2_4"
 		(at 233.68 307.34 0)
@@ -14865,6 +14853,16 @@
 			(justify left bottom)
 		)
 		(uuid "8db2c787-9922-4d90-9d3a-005a42c94a91")
+	)
+	(label "RESET"
+		(at 652.78 255.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e729828-ef8c-4b2d-8660-189dd07b31cf")
 	)
 	(label "F#"
 		(at 676.91 123.19 0)
@@ -15295,26 +15293,6 @@
 			(justify left bottom)
 		)
 		(uuid "f608f39f-8668-4063-9082-b4495a1b1120")
-	)
-	(label "CS"
-		(at 652.78 252.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f83214c4-dc95-4d01-a688-bfa75b437b43")
-	)
-	(label "RESET"
-		(at 652.78 257.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f98a03af-0c8f-49ab-87ed-bf44721f03e1")
 	)
 	(label "C2_3"
 		(at 233.68 304.8 0)
@@ -17455,7 +17433,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 96.52 281.94 90)
+		(at 96.52 281.94 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21500,106 +21479,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:NE5532")
-		(at 327.66 80.01 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "44c72978-2af9-47cf-8d1c-507f31a5e817")
-		(property "Reference" "U3"
-			(at 326.39 78.7399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "NE5532"
-			(at 326.39 81.2799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 327.66 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ne5532.pdf"
-			(at 327.66 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Low-Noise Operational Amplifiers, DIP-8/SOIC-8"
-			(at 327.66 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "90f97445-c639-4172-ac35-e3f40b7ce45f")
-		)
-		(pin "5"
-			(uuid "ba29101a-b2bc-4822-8a7b-7e0603c079d3")
-		)
-		(pin "2"
-			(uuid "b40e0eaf-cc6e-4480-ba66-493fafdacc62")
-		)
-		(pin "1"
-			(uuid "3de7d660-d4fc-42d2-b545-0655a39cdc8b")
-		)
-		(pin "6"
-			(uuid "a4b50fe5-6ff2-473c-bc0f-e658c1136a66")
-		)
-		(pin "8"
-			(uuid "8b650e63-0dbf-4642-b008-a2c1945cd8d9")
-		)
-		(pin "7"
-			(uuid "d269d266-d20f-4a03-bebb-4ae01881bb6a")
-		)
-		(pin "4"
-			(uuid "4a3bc9ca-4121-4030-8c4d-eb864e835140")
-		)
-		(instances
-			(project "Gehele PCB"
-				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
-					(reference "U3")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 586.74 267.97 0)
 		(unit 1)
@@ -25042,103 +24921,6 @@
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "#PWR045")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:NE5532")
-		(at 255.27 76.2 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7e68fd07-87c3-4805-a219-6f2fa8e17d23")
-		(property "Reference" "U3"
-			(at 257.302 72.898 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NE5532"
-			(at 256.794 70.866 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 255.27 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ne5532.pdf"
-			(at 255.27 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Low-Noise Operational Amplifiers, DIP-8/SOIC-8"
-			(at 255.27 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "90f97445-c639-4172-ac35-e3f40b7ce460")
-		)
-		(pin "5"
-			(uuid "ba29101a-b2bc-4822-8a7b-7e0603c079d4")
-		)
-		(pin "2"
-			(uuid "b40e0eaf-cc6e-4480-ba66-493fafdacc63")
-		)
-		(pin "1"
-			(uuid "3de7d660-d4fc-42d2-b545-0655a39cdc8c")
-		)
-		(pin "6"
-			(uuid "a4b50fe5-6ff2-473c-bc0f-e658c1136a67")
-		)
-		(pin "8"
-			(uuid "8b650e63-0dbf-4642-b008-a2c1945cd8da")
-		)
-		(pin "7"
-			(uuid "d269d266-d20f-4a03-bebb-4ae01881bb6b")
-		)
-		(pin "4"
-			(uuid "4a3bc9ca-4121-4030-8c4d-eb864e835141")
-		)
-		(instances
-			(project "Gehele PCB"
-				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
-					(reference "U3")
-					(unit 2)
 				)
 			)
 		)
@@ -32800,85 +32582,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 789.94 152.4 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d7d4a5f9-398a-4c7e-8be4-c3db69341692")
-		(property "Reference" "R30"
-			(at 789.94 148.59 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 789.94 150.368 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 789.94 154.178 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 789.94 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 789.94 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "67f55870-849d-4e50-8a9a-8a157d07379a")
-		)
-		(pin "1"
-			(uuid "ecdd6d4b-27f8-4f66-abb3-c23942b590f0")
-		)
-		(instances
-			(project "Gehele PCB"
-				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 321.31 72.39 90)
 		(unit 1)
@@ -34797,103 +34500,6 @@
 			(project "Gehele PCB"
 				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
 					(reference "R31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:NE5532")
-		(at 289.56 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eea82724-1cfa-4b7c-be9f-48a752da5fb7")
-		(property "Reference" "U3"
-			(at 291.846 44.958 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NE5532"
-			(at 291.084 42.926 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 289.56 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ne5532.pdf"
-			(at 289.56 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Low-Noise Operational Amplifiers, DIP-8/SOIC-8"
-			(at 289.56 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "90f97445-c639-4172-ac35-e3f40b7ce461")
-		)
-		(pin "5"
-			(uuid "ba29101a-b2bc-4822-8a7b-7e0603c079d5")
-		)
-		(pin "2"
-			(uuid "b40e0eaf-cc6e-4480-ba66-493fafdacc64")
-		)
-		(pin "1"
-			(uuid "3de7d660-d4fc-42d2-b545-0655a39cdc8d")
-		)
-		(pin "6"
-			(uuid "a4b50fe5-6ff2-473c-bc0f-e658c1136a68")
-		)
-		(pin "8"
-			(uuid "8b650e63-0dbf-4642-b008-a2c1945cd8db")
-		)
-		(pin "7"
-			(uuid "d269d266-d20f-4a03-bebb-4ae01881bb6c")
-		)
-		(pin "4"
-			(uuid "4a3bc9ca-4121-4030-8c4d-eb864e835142")
-		)
-		(instances
-			(project "Gehele PCB"
-				(path "/2f633eb7-57cd-4a2e-a971-ae8796edfe65"
-					(reference "U3")
 					(unit 1)
 				)
 			)
